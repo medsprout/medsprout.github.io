@@ -1,0 +1,344 @@
+@ y09 | Defense Mechanisms | كيف يحمي الـ ego صاحبه من القلق | self
+> 4 أجزاء حسب مستوى النضج: التعريف مع الـ pathological defenses، ثم الـ immature، ثم الـ neurotic، ثم الـ mature.
+# p1 | Defense mechanisms وPathological level | 4-22
+~ Defenses are tools of the ==ego== against anxiety {5}
+~ They give ==temporary relief==, not a solution {7}
+~ ==Projection==: my own feeling, placed in someone else {11}
+~ ==Denial==: rejecting a fact despite clear evidence {13}
+~ ==Splitting==: all good or all bad, no grey area {17}
+## ما هي الـ defense mechanisms؟ {5, 10}
+عمليات نفسية ==unconscious== يستعملها الـ ==ego== ليقلل القلق، ويحمي الشخص من أفكار ومشاعر ورغبات لا يقبلها. سببها الصراع بين ==طلبات الـ id== و==قيود الـ superego==.
+- تحمي الـ self-esteem والاستقرار العاطفي.
+- قد تغيّر ==رؤية الشخص للواقع==.
+- قد تكون ==adaptive أو maladaptive==.
+- تظهر عند الأصحاء أيضًا، خصوصًا وقت الـ stress الشديد. وجودها وحده ==لا يعني مرضًا نفسيًا==.
+## كيف تعمل؟ {7}
+موقف ضاغط ← anxiety or conflict ← الـ ego يستعمل defense ← ==راحة مؤقتة==.
+الـ defense لا يحل المشكلة بالضرورة. هو يغيّر ==كيف يشعر الشخص بالمشكلة وكيف يستجيب لها==.
+## طبقات العقل عند Freud {4}
+| الطبقة | ماذا فيها؟
+| ==Conscious== | Thoughts, perceptions
+| ==Preconscious== | Memories, knowledge
+| ==Unconscious== | Fears, desires, repressed memories
+## متى تصبح مشكلة؟ {6}
+الـ less adaptive defenses أكثر عند ==الأطفال==. وعند البالغين يرتبط الاستعمال الزائد بـ depression وanxiety وbipolar وalcohol abuse وeating disorders وpersonality disorders (narcissistic, schizotypal, borderline).
+## المستويات الأربعة {8-9}
+| المستوى | الصفة | الأمثلة
+| 1. ==Pathological== | تغيير كبير للواقع أو فقدان الصلة به | Denial, projection, distortion, splitting
+| 2. ==Immature== | أقل تكيفًا، مع صعوبات في العلاقات | Acting out, regression, passive aggression, fantasy, somatization, introjection, hypochondriasis
+| 3. ==Neurotic== | تبقى الصلة بالواقع غالبًا | Displacement, dissociation, reaction formation, repression, isolation of affect, rationalization, intellectualization
+| 4. ==Mature== | Adaptive and reality-oriented | Altruism, humor, sublimation, suppression
+* جدول slide 8 يضع projection وdenial مع الـ immature، لكن شجرة slide 9 وشرح Level 1 يضعانهما مع الـ pathological. النوع الأشد اسمه delusional projection وpsychotic denial. في الامتحان اختر ==pathological==، إلا إذا كان الخيار الوحيد المناسب هو immature.
+## Level 1: Pathological (primitive) defenses {10-18}
+فيها ==تغيير كبير للواقع== أو رفض له. قد تظهر عند شخص سليم في stress شديد، لكن استعمالها ==الدائم والجامد== يرتبط بـ personality pathology.
+| الـ defense | ماذا يفعل الشخص؟ | مثال
+| ==Projection== | ينسب ==شعوره هو== إلى شخص آخر | يكره زميله، ويقول إن زميله يكرهه
+| ==Denial== | يرفض ==حقيقة واضحة== رغم الدليل | "ليس عندي سرطان، الأطباء مخطئون"
+| ==Distortion== | يغيّر ==صورة الواقع== لتناسب ما يريد | رسب مرات كثيرة، ويعتقد أنه أذكى من الجميع
+| ==Splitting== | يرى الناس ==جيدين تمامًا أو سيئين تمامًا== | "أفضل طبيب"، ثم "أسوأ طبيب" بعد خلاف صغير
+## علاقتها بالأمراض {11, 15, 18, 21-22}
+- ==Projection==: قد تؤدي إلى paranoid interpretations. إذا أصبح الاعتقاد ثابتًا، مثل "جاري يخطط لقتلي"، فهو ==delusional projection==.
+- ==Distortion==: شائع في anorexia nervosa وbulimia nervosa وbody dysmorphic disorder، فالمريض يرى ==جسمه بصورة غير صحيحة==.
+- ==Splitting==: يرتبط بـ ==borderline personality disorder==.
+! طالب رسب: إذا أعطى ==عذرًا== فقط فهذا rationalization. وإذا آمن بأنه أذكى من الجميع وأن الامتحان لا يقدر على قياس ذكائه فهذا ==distortion== (slide 21).
+* في سؤال slide 20 رأى الطالب نتيجته ويصر على أنها لم تُعلن. الجواب هناك psychotic denial، مع أن الشرح نفسه يقول إن الـ denial العادي شيء مختلف. إذا وجدت denial بين الخيارات فاخترها، وإذا لم تجد إلا psychotic denial فهي الجواب.
+=> شعوري عند غيري = projection. "لا توجد مشكلة" = denial. واقع معدّل ليناسبني = distortion. أبيض أو أسود = splitting.
+Q C2 11 ~ A woman is {very jealous of her sister} but finds this feeling shameful. She keeps telling her friends, "{My sister is jealous of me}." Which defense is she using?
++ Projection
+- Introjection // العكس: تأخذ صفات غيرها إلى نفسها
+- Displacement // تنقل الشعور إلى هدف أكثر أمانًا
+- Reaction formation // تُظهر عكس شعورها
+- Splitting // الناس جيدون تمامًا أو سيئون تمامًا
+= نسبت ==شعورها هي== إلى أختها = ==projection==.
+Q C2 13 ~ A man has seen {his biopsy report and two scans that show cancer}. He tells his family, "{I am not ill}," and refuses to come back. Which defense is this?
++ Denial
+- Repression // ذكرى مؤلمة تخرج من الوعي
+- Suppression // يعرف المشكلة ويؤجلها بقصد
+- Intellectualization // يتكلم عن الأرقام ويتجنب الشعور
+- Projection // ينسب شعوره إلى شخص آخر
+= رفض ==حقيقة واضحة== رغم الدليل = ==denial==.
+Q C2 15 ~ A {severely underweight} girl with anorexia nervosa looks in the mirror and {sees an overweight body}. This altered view of reality is called:
++ Distortion
+- Somatization // الضيق النفسي يظهر كأعراض في الجسم
+- Hypochondriasis // خوف زائد من مرض خطير
+- Splitting // الناس جيدون تمامًا أو سيئون تمامًا
+- Projection // ينسب شعوره إلى شخص آخر
+= تغيير ==صورة الواقع==، وهنا صورة الجسم = ==distortion==.
+Q C2 17 ~ On Monday a patient calls her doctor "{perfect, the best in the world}." On Tuesday he arrives ten minutes late, and she calls him "{useless, the worst doctor ever}." Which defense explains this change?
++ Splitting
+- Projection // تنسب شعورها إلى شخص آخر
+- Rationalization // عذر يبدو منطقيًا
+- Reaction formation // تُظهر عكس شعورها الحقيقي
+- Regression // ترجع إلى سلوك مرحلة أصغر
+= ==جيد تمامًا ثم سيئ تمامًا== بلا منطقة وسط = ==splitting==.
+Q M2 7 ~ A defense mechanism lowers distress mainly by changing:
++ How the person experiences the problem
+- The event that started the problem // لا تحل المشكلة نفسها بالضرورة
+- The drives that come from the id // الـ id يبقى كما هو
+- The moral rules held by the superego // الـ superego يبقى كما هو
+- The way other people treat the person // تعمل داخل الشخص نفسه
+= الـ defense يغيّر ==الشعور بالمشكلة والاستجابة لها==، والراحة ==مؤقتة==.
+Q D1 5 ~ Which part of the personality uses defense mechanisms to control anxiety?
++ Ego
+- Id // مصدر الرغبات
+- Superego // مصدر القيود الأخلاقية
+- Conscience // جزء من الـ superego
+- Collective unconscious // من نظرية Jung
+= الـ ==ego== يقع بين ==طلبات الـ id== و==قيود الـ superego==.
+Q X2 5,10 ~ Defense mechanisms have all of the following characteristics EXCEPT:
++ They are seen only in mental illness
+- They reduce psychological anxiety // صفة صحيحة
+- They usually operate unconsciously // صفة صحيحة
+- They may alter the view of reality // صفة صحيحة
+- They can be adaptive or maladaptive // صفة صحيحة
+= تظهر عند ==الأصحاء أيضًا==، خصوصًا وقت الـ stress.
+N أبيض أو أسود بلا منطقة وسط ; Splitting ; 17
+N يكره زميله ويقول إن زميله يكرهه ; Projection ; 11
+N الـ defense المرتبط بصورة الجسم في anorexia nervosa ; Distortion ; 15
+N اعتقاد ثابت بأن الجار يخطط لقتله ; Delusional projection ; 22
+N أكثر personality disorder يرتبط بالـ splitting ; Borderline ; 18
+# p2 | Immature defenses | 23-45
+~ ==Acting out==: feelings come out as actions, not words {24}
+~ ==Passive aggression==: anger shown by delay {28}
+~ ==Regression==: back to an earlier stage {32}
+~ ==Somatization== = symptoms, ==hypochondriasis== = worry {38}
+~ ==Introjection== is the reverse of projection {36}
+## لماذا اسمها immature؟ {23}
+تقلل القلق بطرق ==غير مناسبة== في التفكير أو الشعور أو السلوك، مثل تجنب المسؤولية وصعوبة التحكم في المشاعر. قد تظهر عند الأصحاء وقت الـ stress.
+## الأنواع السبعة {24-37}
+| الـ defense | ماذا يفعل الشخص؟ | مثال
+| ==Acting out== | يعبّر ==بالفعل لا بالكلام== | مراهق يشعر بالرفض، فيبدأ بالشجار والسلوك الخطر
+| ==Passive aggression== | يعبّر عن غضبه ==بشكل غير مباشر== | موظف غاضب من مديره، فيؤخر العمل وينجزه بشكل سيئ
+| ==Regression== | يرجع إلى ==سلوك مرحلة أصغر== | طفل يتبول في فراشه بعد ولادة أخيه
+| ==Fantasy== | يهرب إلى ==الخيال== | يرسب، ثم يتخيل ساعات أنه طبيب مشهور
+| ==Somatization== | الضيق النفسي يصبح ==أعراضًا في الجسم== | ألم في البطن قبل كل امتحان
+| ==Hypochondriasis== | ==ينشغل بالخوف== من مرض خطير | كل صداع خفيف يعني عنده brain tumor
+| ==Introjection== | يأخذ ==صفات غيره أو كلامه== ويجعلها جزءًا منه | كان أبوه يقول له "أنت فاشل"، فصار يرى نفسه فاشلًا
+## Somatization أم Hypochondriasis؟ {26, 34, 38}
+^ Somatization ; الجسم يتألم ; warn ; المشكلة هي ==العرض نفسه==: ألم أو غثيان، بلا سبب طبي كافٍ، ويظهر مع الـ stress.
+^ Hypochondriasis ; الفكرة تقلق ; bad ; المشكلة هي ==الخوف من مرض خطير==. العرض بسيط، لكن المريض يطلب الطمأنة مرات كثيرة.
+! أعراض الـ somatization ==حقيقية عند المريض==. لا تقل له إنه يتخيل.
+## Acting out أم Passive aggression؟ {24, 28}
+^ Acting out ; سلوك واضح ; bad ; شجار أو تكسير أو سلوك خطر بدل الكلام عن المشاعر.
+^ Passive aggression ; مقاومة خفية ; warn ; ==تأخير ونسيان وقلة تعاون== وسخرية، بلا مواجهة.
+## Projection أم Introjection؟ {36}
+^ Projection ; من الداخل إلى الخارج ; n ; شعوري أنا ==أضعه في غيري==.
+^ Introjection ; من الخارج إلى الداخل ; n ; صفة غيري ==آخذها إلى نفسي==.
+* slide 36 يصف الـ introjection بكلمة primitive، وهي الكلمة المستعملة لـ Level 1. لكن الشجرة والعنوان يضعانها في Level 2، فاختر ==immature==.
+=> ألم = somatization، وخوف من مرض = hypochondriasis. سلوك عنيف = acting out، وتأخير مقصود = passive aggression. وسلوك طفل = regression.
+Q C2 24 ~ A 17-year-old feels {rejected by his parents}. He {never talks about it}. Within weeks he is {driving at dangerous speed and getting into fights}. Which defense is he using?
++ Acting out
+- Passive aggression // مقاومة خفية مثل التأخير والنسيان
+- Fantasy // هروب إلى الخيال
+- Somatization // أعراض في الجسم
+- Suppression // تأجيل المشكلة بقصد إلى وقت مناسب
+= مشاعر تظهر ==بالفعل لا بالكلام== = ==acting out==.
+Q C2 28 ~ A clerk is {angry about the extra work} his manager gave him. He does not complain. He {hands each report in late}, {leaves mistakes in it} and {"forgets" the next instruction}. This is:
++ Passive aggression
+- Acting out // غضب واضح مثل الشجار والتكسير
+- Displacement // غضب ينتقل إلى شخص آخر أكثر أمانًا
+- Regression // سلوك مرحلة أصغر
+- Introjection // أخذ صفات شخص آخر
+= غضب ==غير مباشر== يظهر بالتأخير وقلة التعاون، ضد ==المصدر نفسه== = ==passive aggression==.
+Q C2 32 ~ A 9-year-old girl is admitted for an operation. She {starts to suck her thumb again} and {asks the nurse to feed her with a spoon}. Which defense is this?
++ Regression
+- Introjection // أخذ صفات شخص آخر
+- Somatization // أعراض في الجسم بسبب ضيق نفسي
+- Fantasy // هروب إلى الخيال
+- Passive aggression // غضب يظهر بالتأخير أو النسيان
+= رجوع إلى ==سلوك مرحلة أصغر== وقت الـ stress = ==regression==.
+Q C2 30 ~ A student has {failed twice}. He makes no study plan. He {lies on his bed for hours and pictures himself} receiving a prize in front of a large audience. Which defense is this?
++ Fantasy
+- Denial // كان سيقول إنه لم يرسب
+- Sublimation // تحويل دافع غير مقبول إلى نشاط مفيد
+- Regression // سلوك مرحلة أصغر
+- Intellectualization // تركيز على الحقائق والأرقام
+= هروب إلى ==أحلام اليقظة== بدل حل المشكلة = ==fantasy==.
+Q C2 34 ~ A girl has {stomach pain and vomiting before every school test}. Her {medical tests are normal}, the pain {disappears in the holidays}, and she {is not afraid of any disease}. Which defense fits best?
++ Somatization
+- Hypochondriasis // المشكلة فيها الخوف من مرض خطير
+- Acting out // تعبير بسلوك مثل الشجار
+- Fantasy // هروب إلى الخيال
+- Regression // سلوك مرحلة أصغر
+= قلق يظهر على شكل ==أعراض في الجسم== = ==somatization==.
+Q C3 26 ~ Since his wife left, a man has felt {a slight flutter in his chest} now and then. He is {sure that it means fatal heart disease} and {asks one doctor after another} to check him. Which defense fits best?
++ Hypochondriasis
+- Somatization // المشكلة فيها هي العرض نفسه، لا الخوف من معناه
+- Denial // رفض حقيقة واضحة
+- Regression // سلوك مرحلة أصغر
+- Passive aggression // غضب غير مباشر
+= العرض بسيط، والمشكلة هي ==الخوف من مرض خطير== وطلب الطمأنة = ==hypochondriasis==.
+Q C2 36 ~ As a child, a woman {heard her mother call her stupid} every day. She now works as an engineer and is good at it, yet she {tells herself, "I am stupid."} Which defense is this?
++ Introjection
+- Projection // العكس: تنسب شعورها إلى غيرها
+- Repression // ذكرى مؤلمة تخرج من الوعي
+- Displacement // تنقل الشعور إلى هدف أكثر أمانًا
+- Rationalization // عذر يبدو منطقيًا
+= أخذت ==كلام أمها== وجعلته جزءًا من نفسها = ==introjection==.
+N ألم حقيقي بسبب ضيق نفسي ; Somatization ; 34
+N خوف زائد من مرض خطير ; Hypochondriasis ; 26
+N الـ defense المعاكس للـ projection ; Introjection ; 36
+N غضب يظهر بالتأخير والنسيان ; Passive aggression ; 28
+N بالغ مريض يطلب من أمه أن تطعمه ; Regression ; 43
+# p3 | Neurotic defenses | 46-61
+~ ==Displacement==: the same feeling, a safer target {47}
+~ ==Reaction formation==: showing the opposite feeling {57}
+~ ==Rationalization==: an excuse that sounds logical {53}
+~ ==Isolation of affect==: the facts without the feeling {55}
+~ ==Repression==: a painful memory leaves awareness {59}
+## ما يميّز الـ neurotic level {46}
+تعمل غالبًا بلا وعي، وهي ==شائعة عند البالغين==، وتحافظ عادة على ==الصلة بالواقع==. تعطي راحة مؤقتة. الاستعمال الزائد يضر بالعلاقات والعمل.
+## الأنواع السبعة {47-60}
+| الـ defense | ماذا يحدث؟ | مثال
+| ==Displacement== | ينتقل الشعور إلى ==هدف أكثر أمانًا== | انتقده المدير، فصرخ على زوجته في البيت
+| ==Dissociation== | ==انفصال مؤقت== في الوعي أو الذاكرة أو الهوية | شعر وقت الصدمة كأنه خارج جسمه ويراقب نفسه
+| ==Intellectualization== | تركيز على ==الحقائق والأرقام== بدل الشعور | مريض سرطان لا يتكلم إلا عن نسب النجاة
+| ==Rationalization== | ==عذر يبدو منطقيًا== يبرر الفشل أو السلوك | "رسبت لأن الأسئلة غير عادلة"
+| ==Isolation of affect== | يتذكر الحدث ==بلا شعور== | يصف موت أبيه بالتفصيل ولا يظهر عليه حزن
+| ==Reaction formation== | يُظهر ==عكس== شعوره وبشكل مبالغ فيه | يكره زميله، فيعامله بلطف زائد
+| ==Repression== | ذكرى أو رغبة مؤلمة ==تخرج من الوعي== | لا يتذكر صدمة في طفولته، لكنها ما زالت تؤثر فيه
+## أين ذهب الشعور؟ {47, 51, 55, 57, 59}
+| الـ defense | الشعور
+| Displacement | انتقل إلى ==شخص أو شيء آخر==
+| Reaction formation | انقلب إلى ==عكسه==
+| Intellectualization | اختفى خلف ==تحليل وأرقام==
+| Isolation of affect | ==انفصل عن الحدث==، والحدث يُروى كاملًا
+| Repression | ==لا يعرف الشخص به== أصلًا
+! الـ isolation of affect: يتذكر الحدث ولا يشعر. الـ repression: لا يتذكر الحدث.
+* عدم تذكر حادث مؤلم مذكور في المحاضرة مع الـ dissociation (slide 49) ومع الـ repression (slide 60). إذا كان الشخص منفصلًا عن جسمه أو نسي حادثًا قريبًا فاختر ==dissociation==. وإذا كانت ذكرى قديمة من الطفولة فاختر ==repression==.
+* جملة "رسبت لأن الامتحان غير عادل" هي هنا rationalization، وفي محاضرة Social Psychology مثال على self-serving bias. اختر الموجود بين الخيارات.
+=> هدف آخر = displacement. عكس الشعور = reaction formation. أرقام = intellectualization. عذر = rationalization. حدث بلا شعور = isolation. لا يتذكر = repression.
+Q C2 47 ~ A nurse is {shouted at by a consultant} and {cannot answer him}. When she gets home, she {shouts at her younger brother} for leaving a cup on the table. Which defense is this?
++ Displacement
+- Projection // تنسب غضبها إلى شخص آخر
+- Passive aggression // غضب غير مباشر ضد المصدر نفسه
+- Reaction formation // تُظهر عكس شعورها
+- Sublimation // تحويل الدافع إلى نشاط مفيد
+= انتقل الغضب من الـ consultant إلى ==هدف أكثر أمانًا== = ==displacement==.
+Q C2 49,50 ~ During an earthquake, a man felt as if he were {outside his body and watching himself}. The feeling {ended after a few minutes}, and he remembers the whole event. Which defense is this?
++ Dissociation
+- Repression // لا يتذكر، وهذا الرجل يتذكر كل شيء
+- Fantasy // هروب إلى أحلام اليقظة
+- Denial // رفض أن الحدث وقع
+- Displacement // نقل الشعور إلى هدف أكثر أمانًا
+= ==انفصال مؤقت== عن الجسم والوعي وقت الصدمة = ==dissociation==.
+Q C2 51 ~ A doctor learns that he has leukemia. He spends the evening {comparing survival curves and drug trials}. When his wife cries, he {explains the staging system to her}. Which defense is he using?
++ Intellectualization
+- Rationalization // عذر يبرر فشلًا أو سلوكًا
+- Denial // هو يقبل أن المرض موجود
+- Reaction formation // يُظهر عكس شعوره
+- Somatization // أعراض في الجسم بسبب ضيق نفسي
+= ==حقائق وأرقام== بدل الخوف والحزن = ==intellectualization==.
+Q C2 53 ~ A student who {hardly opened his books} fails the final examination. He says, "{The questions were about tiny details that no one could know}." Which defense protects his self-esteem?
++ Rationalization
+- Denial // هو يعترف بأنه رسب
+- Intellectualization // تحليل وأرقام لتجنب الشعور
+- Repression // ذكرى مؤلمة تخرج من الوعي
+- Introjection // أخذ صفات شخص آخر
+= ==عذر يبدو منطقيًا== بدل السبب الحقيقي = ==rationalization==.
+Q C3 55 ~ A woman tells the doctor about {the fire that killed her dog}. She gives {every detail in the right order}, but her {voice is flat} and she {feels no sadness}. Which defense is this?
++ Isolation of affect
+- Repression // لا يتذكر الشخص الحدث
+- Denial // يرفض الشخص أن الحدث وقع
+- Displacement // الشعور ينتقل إلى هدف آخر
+- Reaction formation // يظهر شعور معاكس ومبالغ فيه
+= الحدث موجود في الذاكرة، لكن ==الشعور منفصل عنه== = ==isolation of affect==.
+Q C2 57 ~ Deep down a man {cannot stand his new neighbor}, but he {is not aware of this feeling}. He {brings the neighbor gifts every week} and {praises him far too much}. Which defense is this?
++ Reaction formation
+- Projection // كان سيقول إن الجار يكرهه
+- Displacement // كان سيغضب على شخص آخر
+- Suppression // تأجيل شعور يعرفه بقصد
+- Altruism // مساعدة الآخرين لتخفيف ألمه هو
+= سلوك ==عكس الشعور الحقيقي== ومبالغ فيه = ==reaction formation==.
+Q C2 59 ~ A man {does not remember} that he was trapped in a lift for a day when he was ten. He becomes anxious in small rooms and {has no idea why}. Which defense keeps the event out of his mind?
++ Repression
+- Suppression // تأجيل بوعي وبقصد
+- Isolation of affect // يتذكر الحدث بلا شعور
+- Rationalization // عذر يبدو منطقيًا
+- Fantasy // هروب إلى أحلام اليقظة
+= ذكرى مؤلمة ==خارج الوعي== وما زالت تؤثر فيه = ==repression==.
+N غضب من المدير ينتقل إلى الزوجة ; Displacement ; 47
+N يكره شخصًا ويعامله بلطف زائد ; Reaction formation ; 57
+N يتذكر كل التفاصيل بلا أي شعور ; Isolation of affect ; 55
+N لا يتكلم إلا عن نسب النجاة والعلاج ; Intellectualization ; 51
+N يشعر أنه خارج جسمه وقت الصدمة ; Dissociation ; 50
+# p4 | Mature defenses | 62-70
+~ ==Suppression== is conscious, ==repression== is not {67, 68}
+~ ==Sublimation==: a bad impulse becomes a good activity {69}
+~ ==Altruism==: easing one's own pain by helping others {63}
+~ ==Humor== reduces tension and still accepts reality {65}
+~ Mature defenses ==do not greatly distort== reality {62}
+## صفات الـ mature defenses {62}
+- شائعة عند ==البالغين الأصحاء نفسيًا==.
+- تساعد على تحمّل المشاعر الصعبة ==بلا تغيير كبير للواقع== وبلا أذى للنفس أو للآخرين.
+- تساعد على النجاح في المجتمع والعلاقات.
+- تزيد المتعة و==الشعور بالتحكم==، وتجمع بين المشاعر والأفكار المتعارضة.
+## الأنواع الأربعة {63-70}
+| الـ defense | ماذا يفعل الشخص؟ | مثال
+| ==Altruism== | يخفف ألمه ==بمساعدة الآخرين== | فقد أحد أفراد عائلته، فتطوّع لمساعدة كبار السن
+| ==Humor== | يعبّر عن الضيق ==بنكتة مناسبة== ولا ينكر الواقع | طبيب متعب يمزح مع زملائه في الاستراحة
+| ==Suppression== | ==يؤجل== المشكلة ==بوعي وبقصد== | تؤجل التفكير في مشكلة العائلة إلى ما بعد الامتحان
+| ==Sublimation== | يحوّل ==دافعًا غير مقبول== إلى نشاط مفيد | يحوّل رغبته في العنف إلى رياضة مثل boxing
+? الحروف الأولى تكوّن كلمة ==SASH==: Sublimation, Altruism, Suppression, Humor.
+## Suppression أم Repression؟ {67-68}
+^ Suppression ; mature ; ok ; ==conscious== ومقصود ومؤقت. "أعرف أني قلق، وسأفكر في الأمر لاحقًا".
+^ Repression ; neurotic ; bad ; ==unconscious== وبلا قصد. "لا أعرف أن عندي هذا الشعور".
+## Sublimation أم Altruism أم Displacement؟ {63, 69-70}
+^ Sublimation ; دافع غير مقبول ; ok ; مثل العدوان، يتحول إلى رياضة أو فن أو عمل مفيد.
+^ Altruism ; ألم نفسي ; ok ; مثل الحزن أو الذنب، يخف بـ ==مساعدة الناس==.
+^ Displacement ; غضب ; warn ; ينتقل كما هو إلى ==هدف أكثر أمانًا==، ولا يصبح شيئًا مفيدًا.
+* slide 5 يقول إن الـ defenses تعمل عادةً بلا وعي. الـ ==suppression== هي الاستثناء، أما الـ sublimation فتعمل غالبًا بلا وعي (slide 70).
+=> بوعي ولوقت لاحق = suppression. عنف يصبح رياضة = sublimation. حزن يصبح مساعدة = altruism. ونكتة مع قبول الواقع = humor.
+Q C2 67 ~ Just before an operation, a surgeon {receives bad news from home}. She {decides to leave it until the operation is over}. An hour later she {phones her family and talks about it}. Which defense did she use?
++ Suppression
+- Repression // بلا وعي وبلا قصد
+- Denial // كانت سترفض أن الخبر صحيح
+- Dissociation // انفصال مؤقت غير مقصود عن الوعي
+- Rationalization // عذر يبدو منطقيًا
+= تأجيل ==بوعي وبقصد== إلى وقت مناسب = ==suppression==.
+Q C2 69 ~ A young man often has {a strong urge to hit people}. He takes up {weightlifting}, trains every evening and {wins a medal for his club}. Which defense is he using?
++ Sublimation
+- Displacement // كان سيفرغ غضبه في هدف أكثر أمانًا
+- Acting out // كان سيدخل في شجار
+- Reaction formation // كان سيُظهر لطفًا زائدًا
+- Altruism // تخفيف الألم بمساعدة الآخرين
+= دافع ==غير مقبول== أصبح ==نشاطًا مفيدًا ومقبولًا== = ==sublimation==.
+Q C3 63 ~ A man is {deeply sad after the death of his wife}. He begins to {visit lonely patients in the hospital} and finds that {their company gives his life meaning}. Which defense is he using?
++ Altruism
+- Sublimation // تبدأ بدافع غير مقبول مثل العدوان، لا بالحزن
+- Reaction formation // تُظهر عكس الشعور الحقيقي
+- Suppression // تأجيل الحزن بقصد إلى وقت آخر
+- Introjection // أخذ صفات شخص آخر
+= خفف ==ألمه== بـ ==مساعدة الآخرين== = ==altruism==.
+Q C2 65 ~ A woman {loses her hair during chemotherapy}. She tells the nurse, "{At least I will save money on shampoo}." She {comes to every session} and talks openly about her fears. Which defense is she using?
++ Humor
+- Denial // كانت سترفض أنها مريضة
+- Passive aggression // سخرية تخفي غضبًا من شخص ما
+- Intellectualization // كلام عن الأرقام وتجنب الشعور
+- Suppression // تأجيل الشعور إلى وقت آخر
+= نكتة مناسبة ==مع قبول الواقع== = ==humor==.
+Q M2 67,68 ~ Suppression differs from repression because suppression is:
++ Conscious and intentional
+- Unconscious and involuntary // هذا هو الـ repression
+- Aimed at a safer target // هذا هو الـ displacement
+- Expressed as physical symptoms // هذا هو الـ somatization
+- Opposite to the true feeling // هذا هو الـ reaction formation
+= في الـ suppression ==يعرف الشخص شعوره ويؤجله بقصد==.
+Q D2 63-70 ~ Which of these groups contains only mature defenses?
++ Altruism, humor, suppression
+- Sublimation, humor, repression // الـ repression من الـ neurotic
+- Altruism, displacement, humor // الـ displacement من الـ neurotic
+- Suppression, regression, altruism // الـ regression من الـ immature
+- Sublimation, fantasy, suppression // الـ fantasy من الـ immature
+= الأربعة هي ==SASH==: sublimation وaltruism وsuppression وhumor.
+Q X2 62 ~ Features of mature defense mechanisms include all of the following EXCEPT:
++ They markedly distort reality
+- They support healthy relationships // صفة صحيحة
+- They increase the feeling of control // صفة صحيحة
+- They are common in healthy adults // صفة صحيحة
+- They integrate conflicting emotions // صفة صحيحة
+= ==التغيير الكبير للواقع== من صفات الـ ==pathological level==.
+N الـ defense الواعي والمقصود ; Suppression ; 67
+N رغبة في العنف تصبح رياضة ; Sublimation ; 69
+N حزن يخف بمساعدة الآخرين ; Altruism ; 63
+N الأربعة الـ mature ; Sublimation, altruism, suppression, humor ; 62-70

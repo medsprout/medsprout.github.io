@@ -1,0 +1,325 @@
+@ y04 | Motivation | لماذا يبدأ الإنسان سلوكًا ولماذا يستمر فيه | drive
+> 4 أجزاء: تعريف الـ motivation ومكوناتها وأنواعها، ثم drive-reduction وincentive وMaslow، ثم arousal وexpectancy–value وself-determination، ثم الدماغ والـ dopamine والاضطرابات النفسية.
+# p1 | Components وIntrinsic vs Extrinsic | 3-7
+~ Motivation ==initiates, directs, sustains== behavior {4}
+~ Motivation is ==inferred==, not observed directly {4}
+~ ==Intensity== = the amount of effort invested {5}
+~ ==Direction== = choosing one goal over another {5}
+~ ==Intrinsic==: the activity itself is the reward {7}
+## ما هي الـ motivation؟ {4}
+هي العمليات البيولوجية والنفسية التي ==تبدأ== السلوك، و==توجّهه== نحو هدف، وتجعله ==يستمر==.
+- لا نراها مباشرة. ==نستنتجها== من السلوك والاختيارات والجهد والاستمرار، ومما يقوله الشخص عن أهدافه.
+- السلوك نفسه قد يأتي من ==دوافع مختلفة== عند شخصين.
+## 4 مكونات {4-6}
+| Component | السؤال | مثال طالب الطب
+| ==Activation== (initiation) | لماذا يبدأ؟ | يبدأ الدراسة لأن الامتحان قريب
+| ==Direction== | لماذا يختار هذا الهدف؟ | يدرس psychiatry بدل مادة أخرى
+| ==Persistence== | لماذا يستمر رغم الصعوبة؟ | يواصل الدراسة وهو متعب
+| ==Intensity== | كم يبذل من الجهد؟ | يركز بعمق ويختبر معلوماته
+* السلايد 4 يذكر 3 أسئلة فقط (initiation, direction, persistence)، والسلايد 5 يذكر 4 مكونات لأنه يضيف الـ intensity. إذا سُئلت عن الـ main components فاختر ==4==.
+## Intrinsic أم extrinsic؟ {7}
+^ Intrinsic ; من الداخل ; ok ; النشاط ==نفسه== هو المكافأة: متعة أو اهتمام أو فضول.
+^ Extrinsic ; من الخارج ; warn ; النشاط وسيلة إلى ==نتيجة منفصلة عنه==، أو إلى ==تجنب نتيجة سيئة==.
+| Intrinsic | Extrinsic
+| يدرس الـ psychology لأن سلوك الإنسان يثير اهتمامه | يدرس ليحصل على درجة عالية
+| يقرأ مقالًا طبيًا بدافع ==الفضول== | يعمل من أجل ==الراتب==
+| يمارس الرياضة لأنها ممتعة | يأخذ الدواء ==ليقلل خطر الـ complications==
+* السلايد 7 يقول إن الـ intrinsic motivation تأتي "from outside of the individual" مع money وpraise. هذا خطأ، لأنه تعريف الـ ==extrinsic==. الأمثلة في السلايد صحيحة. في الامتحان اختر: intrinsic = من الداخل، وextrinsic = مكافأة أو نتيجة خارجية.
+? اسأل نفسك: لو اختفت المكافأة، هل يستمر الشخص؟ نعم = intrinsic، لا = extrinsic.
+=> Activation تبدأ، direction تختار، persistence تستمر، intensity كمية الجهد. وإذا كان النشاط ممتعًا بذاته فالدافع intrinsic.
+Q C2 5 ~ Two students begin revising for the same examination {on the same day} and study for the {same number of hours}. One skims his notes, while the other {concentrates deeply and tests himself}. Which component of motivation differs?
++ Intensity
+- Activation // بدأ الاثنان في اليوم نفسه
+- Direction // اختار الاثنان الامتحان نفسه
+- Persistence // درس الاثنان عدد الساعات نفسه
+- Expectancy // من expectancy–value theory وليست من الـ 4 components
+= الفرق في ==كمية الجهد== داخل الوقت نفسه، وهذا هو الـ ==intensity==.
+Q C2 5 ~ A trainee {fails twice} at inserting a cannula and {feels exhausted}. She goes on practising until she succeeds. This best illustrates:
++ Persistence
+- Incentive // مكافأة من الخارج وليست من الـ components
+- Direction // اختيار الهدف، والهدف هنا لم يتغير
+- Intensity // كمية الجهد، والسؤال عن المواصلة رغم الفشل
+- Arousal // مستوى التنشيط وليس من الـ components
+= الاستمرار ==رغم الصعوبة== حتى يتحقق الهدف = ==persistence==.
+Q C3 4,7 ~ Two volunteers do the same work in a clinic. One is {curious about how people think}. The other {needs a certificate for a job}. This comparison shows that:
++ One behavior can have different motives
+- Motivation can be seen directly // لا نراها، بل نستنتجها
+- Both are intrinsically motivated // الثاني يريد نتيجة منفصلة عن النشاط
+- Both are extrinsically motivated // الأول يعمل بدافع الفضول
+- The motive is clear from behavior alone // السلوك متشابه والدافع مختلف
+= السلوك واحد، لكن الأول ==intrinsic== والثاني ==extrinsic==. لذلك نسأل الشخص عن هدفه ولا نكتفي بما نراه.
+Q D1 7 ~ Which of the following is an example of intrinsic motivation?
++ Reading a medical article out of curiosity
+- Working extra shifts for a higher salary // مكافأة خارجية
+- Studying to obtain a high examination score // نتيجة منفصلة عن الدراسة
+- Taking a drug to reduce the risk of stroke // تجنب نتيجة سيئة
+- Joining a club to receive social recognition // مكافأة اجتماعية خارجية
+= الـ ==curiosity== تأتي من الداخل، والقراءة نفسها هي المكافأة.
+Q M2 7 ~ A man who dislikes tablets takes his blood pressure drug every day {to avoid complications}. His motivation is extrinsic because the act:
++ Serves an outcome separate from itself
+- Is enjoyable whatever the result is // هذا تعريف الـ intrinsic
+- Comes from interest in the drug // الاهتمام بالنشاط نفسه intrinsic
+- Was started without any clear goal // له هدف واضح
+- Is repeated every day without effort // التكرار لا يحدد نوع الدافع
+= الـ extrinsic motivation تشمل ==الحصول على نتيجة منفصلة== عن النشاط و==تجنب نتيجة غير مرغوبة==.
+N 3 أفعال في تعريف الـ motivation ; Initiate, direct and sustain ; 4
+N هل نرى الـ motivation مباشرة؟ ; No, it is inferred from behavior, choices and effort ; 4
+N الـ component الذي يعني كمية الجهد ; Intensity ; 5
+N Direction vs persistence ; Choosing the goal vs continuing despite difficulty ; 5
+N Intrinsic vs extrinsic ; The activity itself vs a separate outcome ; 7
+# p2 | Drive-reduction وIncentive وMaslow | 8-15, 22
+~ Drive-reduction theory: ==Clark Hull== {9}
+~ A ==drive== is tension caused by a physiological need {9}
+~ ==Dessert without hunger== = incentive theory {13}
+~ Maslow's base is the ==physiological== level {14-15}
+~ Maslow's top is ==self-actualization== {14-15}
+## 6 نظريات {8, 22}
+كل نظرية تفسر جانبًا من الـ motivation، و==لا توجد نظرية واحدة تفسر كل السلوك==. هنا أول ثلاث نظريات، والثلاث الأخرى في الجزء 3.
+## Drive-reduction theory {9-10}
+صاحبها ==Clark Hull==. الحاجة الجسمية تولّد توترًا داخليًا اسمه ==drive==، والسلوك يخفض هذا التوتر.
+==Physiological need== (energy deficit) ← ==drive== (hunger) ← ==goal-directed behavior== (يبحث عن الطعام ويأكل) ← ==drive reduction== (satiety).
+- أمثلة: hunger ثم eating، وthirst ثم drinking، وsleep pressure ثم sleep.
+## Incentive theory {11-12}
+الـ ==incentive== نتيجة متوقعة تجذب الإنسان إلى سلوك أو تبعده عنه.
+==Anticipated outcome== ← تغير في الـ motivation ← اختيار السلوك.
+- أمثلة: يدرس من أجل درجة عالية، يعمل من أجل الراتب، يترك الـ smoking ليقلل الخطر في المستقبل.
+- في العيادة: مريض الـ diabetes يتحرك أكثر إذا ربطنا الرياضة ==بهدف يهمه شخصيًا==، مثل أن يبقى قادرًا على الحركة.
+## قارن بين الاثنتين {13}
+| المقارنة | Drive-reduction | Incentive
+| مصدر الدافع | ==حاجة داخلية== وdrive | ==نتيجة متوقعة==
+| التركيز | خفض الـ drive | قيمة الـ outcome
+| المثال | يأكل لأنه جائع | تجذبه الـ dessert وهو ==غير جائع==
+| نقطة الضعف | لا تفسر كل الـ ==exploratory behavior== | الـ rewards وحدها لا تتنبأ بكل سلوك
+? Drive يدفعك من الداخل (push). Incentive يسحبك من الخارج (pull).
+## Maslow's hierarchy of needs {14-15, 22}
+5 مستويات، من الحاجات الأساسية في القاعدة إلى النمو الشخصي في القمة.
+| المستوى | المعنى | أمثلة
+| 5. ==Self-actualization== | Personal growth | تطوير المهارات، أهداف ذات معنى، تحقيق القدرات
+| 4. ==Esteem== | Respect and competence | تقدير، إنجاز، ثقة بالنفس
+| 3. ==Belonging== | Love and social connection | أصدقاء، عائلة، قبول
+| 2. ==Safety== | Security and stability | سكن آمن، حماية من الخطر
+| 1. ==Physiological== | Basic survival | Food, water, sleep, oxygen
+! مريض بلا سكن ثابت يصعب عليه أن يهتم بـ long-term health goals، لأن حاجة أقرب إلى القاعدة تشغله.
+=> جائع فيأكل = drive-reduction. غير جائع وتجذبه الحلوى = incentive. وفي Maslow ابحث عن أدنى مستوى ناقص.
+Q C2 13 ~ After a large lunch a man says he is {completely full}. He then sees {a chocolate cake in a shop window} and buys a slice. Which theory best explains this?
++ Incentive theory
+- Drive-reduction theory // تحتاج إلى hunger، وهو شبعان
+- Maslow's hierarchy of needs // ترتّب الحاجات ولا تفسر جاذبية الحلوى
+- Arousal theory // تربط مستوى التنشيط بالأداء
+- Self-determination theory // تتكلم عن autonomy وcompetence وrelatedness
+= لا توجد حاجة جسمية، بل ==نتيجة جذابة متوقعة== تسحب السلوك = ==incentive theory==.
+Q M2 9 ~ According to Hull, a physiological need leads to goal-directed behavior by first producing:
++ An internal state of tension
+- A feeling of satiety // يأتي في النهاية بعد خفض الـ drive
+- An expectation of reward // فكرة الـ incentive theory
+- A sense of competence // من self-determination theory
+- An optimal level of arousal // من arousal theory
+= الترتيب: need ← ==drive (توتر داخلي)== ← behavior ← drive reduction.
+Q D2 13 ~ Drive-reduction theory has most difficulty explaining why:
++ A rested, well-fed child explores a new room
+- A hungry man walks far to find food // hunger drive واضح
+- A thirsty runner stops to drink // thirst drive واضح
+- A tired nurse falls asleep after a shift // sleep pressure
+- A fasting woman eats quickly at sunset // energy deficit ثم eating
+= لا توجد حاجة جسمية هنا. الـ ==exploratory behavior== هو نقطة الضعف المذكورة لهذه النظرية.
+Q C3 11 ~ A 62-year-old man with diabetes does not exercise. He says {playing with his grandchildren} is the best part of his week. Which step applies incentive theory most directly?
++ Link exercise to staying able to play with them
+- Let him choose the type of exercise himself // يدعم الـ autonomy
+- Begin with a programme that he can complete easily // يدعم الـ competence
+- Invite his family to attend the exercise sessions // يدعم الـ relatedness
+- Check first that his housing and income are secure // فكرة Maslow
+= الـ incentive theory تعتمد على ==نتيجة متوقعة لها قيمة شخصية==. الخطوات الأخرى مفيدة لكنها تطبق نظريات أخرى.
+Q C2 14,15,22 ~ A man with hypertension {eats and sleeps well}, but he {may be evicted from his home next week}. He cannot think about his long-term health goals. In Maslow's hierarchy, which need is unmet?
++ Safety
+- Physiological // يأكل وينام جيدًا
+- Belonging // لا توجد مشكلة في العلاقات هنا
+- Esteem // لا توجد مشكلة في الاحترام أو الإنجاز
+- Self-actualization // أعلى مستوى، والمشكلة أقرب إلى القاعدة
+= السكن الآمن والاستقرار = ==safety==، وهي المستوى الثاني.
+Q D1 14,15 ~ In Maslow's hierarchy, which need lies directly between safety and esteem?
++ Belonging
+- Physiological // في القاعدة تحت الـ safety
+- Self-actualization // في القمة فوق الـ esteem
+- Autonomy // من self-determination theory
+- Competence // ليس مستوى مستقلًا في Maslow
+= الترتيب من القاعدة: physiological, safety, ==belonging==, esteem, self-actualization.
+N Drive-reduction theory ; Clark Hull ; 9
+N خطوات drive-reduction ; Need → drive → goal-directed behavior → drive reduction ; 9
+N Dessert وهو شبعان ; Incentive theory ; 13
+N نقطة ضعف drive-reduction ; Exploratory behavior ; 13
+N مستويات Maslow من القاعدة ; Physiological, safety, belonging, esteem, self-actualization ; 14
+# p3 | Arousal وExpectancy–Value وSelf-Determination | 16-22
+~ Yerkes–Dodson describes an ==inverted U== {16-17}
+~ ==Moderate arousal== often supports concentration {16}
+~ Motivation needs ==expected success and value== {18}
+~ ==Autonomy, competence, relatedness== = SDT needs {20}
+~ ==Autonomy== = the behavior feels voluntary {20}
+## Arousal theory {16-17}
+الـ ==arousal== هو مستوى التنشيط الجسمي والنفسي، وهو يؤثر في الـ motivation والـ performance. العلاقة على شكل ==inverted U==، واسمها ==Yerkes–Dodson principle==.
+%fig yd
+^ Low arousal ; أداء ضعيف ; warn ; ملل وتعب: poor alertness or engagement.
+^ Moderate arousal ; أفضل أداء ; ok ; يدعم الـ ==concentration==. مثل القلق الخفيف قبل الامتحان.
+^ Excessive arousal ; أداء ضعيف ; bad ; يضعف ==attention وworking memory وdecision-making==. مثل القلق الشديد.
+الفرق بين المهمة السهلة والصعبة في الرسم ==إضافة من خارج السلايدات==: المهمة الصعبة تحتاج إلى arousal أقل.
+## Expectancy–value theory {18-19}
+| المكوّن | السؤال | مثال الطالب
+| ==Expectancy== | ما احتمال أن أنجح؟ | "الدراسة ترفع مستواي"
+| ==Value== | هل النتيجة مهمة لي؟ | "النجاح في الامتحان يهمني"
+! الـ motivation تحتاج إلى ==الاثنين معًا==: expected success وoutcome value.
+مريض يتمنى أن يمشي (value عالية)، لكنه يعتقد أن التمارين لن تفيده (==expectancy منخفضة==). الطبيب يرفع الـ expectancy بثلاث خطوات: ==realistic goals==، وشرح الفوائد الممكنة، ومراجعة التقدم.
+## Self-determination theory (SDT) {20-21}
+3 حاجات نفسية أساسية تدعم motivation عالية الجودة:
+| الحاجة | المعنى | مثال المريض
+| ==Autonomy== | السلوك ==اختياري== ويوافق قيمي | يشارك في اختيار طريقة ترك الـ smoking
+| ==Competence== | ==أستطيع== أن أؤدي النشاط جيدًا | تزيد ثقته بنفسه بعد أن يكمل برنامج تمارين مناسبًا
+| ==Relatedness== | أنا ==مرتبط بالآخرين== | يشعر بدعم الفريق الطبي والعائلة
+? A = أختار، C = أقدر، R = معي ناس.
+## كلمة واحدة لكل نظرية {22}
+| النظرية | الكلمة المفتاحية
+| Drive-reduction | Physiological need
+| Incentive | Anticipated reward or consequence
+| Maslow | Categories of needs
+| ==Arousal== | Moderate is best
+| ==Expectancy–value== | Success is likely and matters
+| ==Self-determination== | Autonomy, competence, relatedness
+=> Arousal: المتوسط هو الأفضل. Expectancy–value: هل سأنجح وهل يهمني؟ SDT: أختار وأقدر ومعي من يدعمني.
+Q C2 16 ~ A student scores well in {relaxed practice tests}. In the final examination his {heart races, he panics} and he {cannot recall} facts he knows. By the Yerkes–Dodson principle, his arousal is:
++ Above the optimal level
+- Below the optimal level // يعطي مللًا وقلة انتباه، لا panic
+- Exactly at the optimal level // الأداء هناك في أعلى نقطة
+- Too low to affect performance // الـ arousal هنا عالٍ
+- Unrelated to his performance // النظرية تربط بينهما مباشرة
+= القلق الشديد = ==excessive arousal==، فيضعف الـ concentration والـ recall.
+Q M1 16,17 ~ On the Yerkes–Dodson curve, raising arousal from a low to a moderate level usually:
++ Improves performance
+- Reduces performance // يحدث بعد نقطة الـ optimum
+- Leaves performance unchanged // العلاقة منحنى وليست خطًا ثابتًا
+- Impairs working memory // يحدث مع الـ excessive arousal
+- Causes poor alertness // من صفات الـ low arousal
+= الجزء الأول من الـ ==inverted U== صاعد: الأداء يتحسن حتى الـ ==optimum== ثم ينخفض.
+Q C2 18 ~ A woman says that {walking again means everything to her} after a stroke. She refuses physiotherapy because she is {sure it will not help}. Which factor is low?
++ Expectancy
+- Value // النتيجة مهمة جدًا لها
+- Relatedness // لم تذكر مشكلة في الدعم
+- Autonomy // القرار قرارها ولم يُفرض عليها
+- Arousal // لا توجد علامات على مستوى التنشيط
+= ==Expectancy== = اعتقاد الشخص باحتمال النجاح. الـ value هنا عالية، والمشكلة في الاعتقاد.
+Q C3 18,19 ~ A man with chronic back pain {badly wants to return to work} but believes {no exercise can help him}. Based on expectancy–value theory, what should the doctor do first?
++ Set realistic goals and review progress
+- Explain why having a job is important // يرفع الـ value، وهي عالية أصلًا
+- Offer him a reward for every session // يضيف incentive ولا يغير اعتقاده
+- Tell him that the exercises are compulsory // يضعف الـ autonomy
+- Warn him strongly about future disability // قد يزيد القلق ولا يرفع الـ expectancy
+= الـ value موجودة والـ ==expectancy منخفضة==. الأهداف الواقعية ومراجعة التقدم تثبت له أن النجاح ممكن.
+Q C2 20 ~ A smoker failed with a plan that {his doctor imposed}. This time he {selects his own method from several options}, and he stays engaged. Which psychological need was supported?
++ Autonomy
+- Competence // الشعور بالقدرة على الأداء
+- Relatedness // الشعور بالارتباط بالآخرين
+- Safety // مستوى في Maslow: أمان واستقرار
+- Esteem // مستوى في Maslow: احترام وإنجاز
+= السلوك صار ==اختياريًا== ويوافق قيمه بعد أن كان مفروضًا = ==autonomy==.
+Q D2 20 ~ In self-determination theory, competence refers to the feeling that one:
++ Can perform an activity effectively
+- Acts voluntarily and by personal values // autonomy
+- Is connected to supportive people // relatedness
+- Will gain something of great worth // value في expectancy–value theory
+- Has secure and stable surroundings // safety في Maslow
+= الـ ==competence== = "أستطيع أن أفعل هذا جيدًا"، مثل مريض أكمل برنامج تمارين مناسبًا له.
+N شكل منحنى Yerkes–Dodson ; Inverted U ; 16
+N Excessive arousal يضعف ; Attention, working memory and decision-making ; 16
+N Expectancy vs value ; How likely success is vs how important the outcome is ; 18
+N 3 حاجات في SDT ; Autonomy, competence and relatedness ; 20
+N مريض يشعر بدعم العائلة والفريق الطبي ; Relatedness ; 20
+# p4 | Brain وDopamine وDisorders | 23-28
+~ Mesolimbic pathway: ==VTA to nucleus accumbens== {23}
+~ ==Prefrontal cortex==: planning and inhibitory control {23}
+~ ==Wanting== is the pull, ==liking== is the pleasure {25}
+~ ==Avolition== = reduced start and persistence {27}
+~ ==Anhedonia== = reduced interest or pleasure {27}
+## 4 مناطق في الدماغ {23-24}
+| المنطقة | الوظيفة
+| ==Mesolimbic dopamine pathway== (VTA إلى nucleus accumbens) | Reward learning, incentive motivation، وتوزيع الجهد نحو الهدف
+| ==Prefrontal cortex== | Planning, goal maintenance, decision-making, ==inhibitory control==. يوازن بين مكافأة الآن ونتائج المستقبل
+| ==Hypothalamus== | Hunger, thirst, energy balance وباقي الـ homeostasis
+| ==Amygdala== | المنبهات ==المهمة عاطفيًا==: threats and rewards
+الـ VTA هي الـ ventral tegmental area.
+## هل الـ dopamine هو مادة المتعة؟ {25}
+==لا، هذا خطأ شائع==. يساهم الـ dopamine في reward prediction errors وreinforcement learning و==incentive salience== وmotivated action.
+^ Wanting ; الرغبة ; warn ; القوة التي ==تسحبك نحو== المكافأة، ومنها الـ craving.
+^ Liking ; المتعة ; ok ; ==اللذة== التي تشعر بها مع المكافأة.
+! في الـ addiction يبقى الـ ==wanting قويًا== حتى عندما ==يقل الـ liking==.
+## 4 كلمات متشابهة {27}
+| الكلمة | المعنى | ماذا ترى؟
+| ==Apathy== | نقص عام في الـ motivation أو الـ interest أو الـ emotional engagement | لا يهتم بشيء
+| ==Avolition== | نقص ==بدء واستمرار== النشاط الهادف | لا يبدأ ولا يكمل
+| ==Anhedonia== | نقص الاهتمام بالأنشطة الممتعة أو ==نقص المتعة== منها | لا يستمتع
+| ==Fatigue== | إرهاق يشعر به الشخص، أو قدرة أقل على الجهد | يريد لكنه متعب
+## الـ motivation في الأمراض {26, 28}
+| المرض | التغير
+| Major depressive disorder | مبادرة أو اهتمام أقل، مع ==anhedonia== أو fatigue أو hopelessness
+| ==Mania== | ==Goal-directed activity زائدة==، طاقة عالية، و==حاجة أقل إلى النوم==
+| ==Schizophrenia== | ==Avolition==
+| Substance use disorders | ==Craving== وارتباطات متعلَّمة مع الـ cues
+| ==Parkinson's disease== | قد تظهر ==apathy==
+| Hypothyroidism | طاقة أو مبادرة أقل لسبب طبي
+| ADHD | استمرار ضعيف، وتفضيل ==immediate rewards==
+| Anxiety disorders | Avoidance: الجهد يذهب إلى خفض القلق وليس إلى الأهداف
+| OCD | الدافع خفض القلق عن طريق ==repetitive behaviors==
+| Eating disorders | تقييد الأكل رغم حاجة الجسم
+| Personality disorders | أهداف غير ثابتة أو قصيرة المدى
+العلاج: قيّم الـ motivation، وضع أهدافًا واقعية، واستعمل ==behavioral activation== وروتينًا منظمًا، وعالج السبب.
+=> Wanting ليس liking. Avolition = لا يبدأ، وanhedonia = لا يستمتع، وfatigue = متعب.
+Q M2 25 ~ A man with addiction says the drug {no longer feels good}, but he {craves it every morning}. This is best explained by:
++ Strong wanting with reduced liking
+- Strong liking with reduced wanting // العكس: الرغبة قوية والمتعة قليلة
+- Equal loss of wanting and liking // الـ craving يعني أن الـ wanting موجود
+- Equal increase in wanting and liking // المتعة قلّت ولم تزد
+- Complete loss of reward learning // الـ craving نفسه مرتبط بما تعلمه
+= ==Wanting== (السحب نحو المكافأة) منفصل عن ==liking== (المتعة)، ولذلك يستمر التعاطي بلا متعة.
+Q C2 26,27 ~ A 23-year-old man with schizophrenia {rarely starts} washing or cooking and {leaves every task unfinished}. He {still enjoys music} and is not tired. This symptom is called:
++ Avolition
+- Anhedonia // ما زال يستمتع بالموسيقى
+- Fatigue // ليس متعبًا
+- Craving // رغبة قوية نحو مادة معينة
+- Hopelessness // فقدان الأمل في المستقبل، ولم يُذكر
+= نقص ==بدء واستمرار== النشاط الهادف = ==avolition==، وهي التغير المذكور مع الـ schizophrenia.
+Q C2 27 ~ A woman {attends her painting class every week} and finishes her work, but it {no longer gives her any pleasure}. She has {normal energy}. She is describing:
++ Anhedonia
+- Avolition // تبدأ نشاطها وتكمله
+- Fatigue // طاقتها طبيعية
+- Psychomotor slowing // بطء في الحركة، وهي تكمل عملها بطاقة طبيعية
+- Irritability // سرعة الغضب، ولم تُذكر
+= النشاط مستمر لكن ==المتعة غائبة== = ==anhedonia==.
+Q C2 23 ~ After a head injury a man {cannot plan ahead}, {buys whatever he sees} and ignores future costs. Which structure normally provides this control?
++ Prefrontal cortex
+- Hypothalamus // hunger وthirst وhomeostasis
+- Amygdala // المنبهات المهمة عاطفيًا
+- Nucleus accumbens // reward learning وincentive motivation
+- Ventral tegmental area // مصدر الـ dopaminergic projections
+= الـ ==prefrontal cortex== مسؤول عن planning وinhibitory control، ويوازن بين ==مكافأة الآن ونتائج المستقبل==.
+Q D1 23 ~ The mesolimbic dopamine pathway runs from the ventral tegmental area to the:
++ Nucleus accumbens
+- Hypothalamus // ينظم hunger وthirst
+- Prefrontal cortex // للتخطيط والضبط، وليس الهدف المذكور لهذا المسار
+- Pituitary gland // ليست من مناطق الـ motivation المذكورة
+- Cerebellum // ليس من مناطق الـ motivation المذكورة
+= ==VTA إلى nucleus accumbens== = mesolimbic pathway، وهو مسار الـ reward learning.
+Q C2 26 ~ A man {sleeps three hours and wakes full of energy}. He is {irritable} and has {started five new projects} this week. This change in motivation suggests:
++ Mania
+- Major depressive disorder // مبادرة أو اهتمام أقل
+- Schizophrenia // avolition
+- Parkinson's disease // قد تظهر apathy
+- Hypothyroidism // طاقة أو مبادرة أقل
+= ==Goal-directed activity زائدة== مع طاقة عالية و==حاجة أقل إلى النوم== = ==mania==.
+Q X2 25 ~ Dopamine contributes to all of the following EXCEPT:
++ Acting as a simple pleasure chemical
+- Signalling reward prediction errors // دور مذكور للـ dopamine
+- Supporting reinforcement learning // دور مذكور للـ dopamine
+- Giving rewards incentive salience // دور مذكور للـ dopamine
+- Driving motivated action // دور مذكور للـ dopamine
+= فكرة أن الـ dopamine "==pleasure chemical==" خطأ شائع. دوره أقرب إلى الـ ==wanting== والتعلم.
+N الـ mesolimbic pathway من أين إلى أين؟ ; VTA to nucleus accumbens ; 23
+N Wanting vs liking ; Motivational pull vs pleasure ; 25
+N Avolition vs anhedonia ; Cannot start or persist vs cannot enjoy ; 27
+N الـ motivation في Parkinson's disease ; Apathy may occur ; 26
+N Hunger وthirst وenergy balance ; Hypothalamus ; 23

@@ -1,0 +1,295 @@
+@ y05 | Perception | من الإحساس إلى المعنى | mind
+> 4 أجزاء: sensation وperception وطريقتا المعالجة، ثم مبادئ Gestalt، ثم الـ constancy والـ depth، ثم الـ attention والفرق بين illusion وhallucination.
+# p1 | Sensation وPerception وطريقتا المعالجة | 3-8
+~ ==Sensation== detects, ==perception== interprets {4-6}
+~ ==Transduction==: stimulus into neural signal {4, 6}
+~ ==Agnosia== is a disorder of perception {6}
+~ ==Bottom-up== = driven by stimulus features {7}
+~ ==Top-down== = driven by prior knowledge {8}
+## Sensation أم perception؟ {4-6}
+| المقارنة | Sensation | Perception
+| الوظيفة | ==تكتشف== المنبه | ==تفسّر== المعلومة وتعطيها معنى
+| العملية | Receptor activation and ==transduction== | Organization and interpretation
+| المثال | العين تستقبل الضوء | التعرف على وجه صديق
+| الخلل | Sensory loss, receptor dysfunction | ==Agnosia, illusions, hallucinations==
+الـ ==transduction== هي تحويل المنبه الفيزيائي أو الكيميائي إلى neural signal.
+- Sensation: الـ photoreceptors تستجيب للضوء، والـ hair cells في الـ cochlea تستجيب للصوت، والـ olfactory receptors تلتقط جزيئات الرائحة.
+- Perception: هذا الصوت ==رنين هاتف==، وهذه الرائحة ==طعام يحترق==، وهذا الظل ==شخص يقف قريبًا==.
+في الـ ==agnosia== يستقبل الدماغ الإحساس، لكنه ==لا يتعرف== على الشيء.
+## ما الذي يصنع الـ perception؟ {4}
+Sensory input مع ==attention== وخبرة سابقة وتوقعات وcontext ومعالجة الدماغ. لذلك قد يرى شخصان الشيء نفسه ويفهمانه بشكل مختلف.
+## طريقتان تعملان معًا {7-8}
+^ Bottom-up ; من المنبه ; ok ; تبدأ من ==صفات المنبه==: ترى اللون والشكل أولًا، ثم تعرف أن هذا stop sign.
+^ Top-down ; من خبرتك ; warn ; تبدأ من ==معرفتك السابقة وتوقعاتك== ومعتقداتك والـ context، ثم تفسّر المنبه على أساسها.
+! طبيب يشك في الـ pneumonia، فيفسر الـ cough والـ fever على هذا الأساس. الشك ==يوجّه انتباهه وتفسيره==، لكنه ==لا يثبت التشخيص==.
+=> Sensation تكتشف وperception تفسّر. Bottom-up من المنبه، وtop-down من الخبرة والتوقع.
+Q C2 6 ~ After a stroke a man has {normal visual acuity} and can {describe the color and shape of a key}, but he cannot say what the object is. This problem is called:
++ Agnosia
+- Illusion // تفسير خاطئ لمنبه موجود، كأن يراه سكينًا
+- Hallucination // يرى شيئًا غير موجود
+- Sensory loss // يرى اللون والشكل جيدًا
+- Receptor dysfunction // الـ visual acuity طبيعية
+= الـ ==sensation سليمة== لكن ==التعرف مفقود==، فالخلل في الـ perception = ==agnosia==.
+Q D1 4,5 ~ Which of the following is an example of sensation rather than perception?
++ Cochlear hair cells responding to sound
+- Recognizing the voice of an old friend // تعرّف = perception
+- Interpreting a sound as a telephone ringing // تفسير = perception
+- Identifying a smell as burning food // تفسير = perception
+- Taking a shadow for a person nearby // تفسير = perception
+= الـ ==receptors== تكتشف المنبه وتحوله إلى neural signal فقط، بلا أي معنى = ==sensation==.
+Q D1 7 ~ Bottom-up processing is driven primarily by:
++ Features of the stimulus
+- Expectations of the observer // top-down
+- Beliefs of the observer // top-down
+- Previous similar experience // top-down
+- The surrounding context // top-down
+= الـ ==bottom-up== تبدأ من ==صفات المنبه نفسه==: اللون والشكل، ثم يتكون المعنى.
+Q C2 8 ~ During an influenza outbreak a doctor {expects every patient to have influenza}. He reads a new patient's {vague aches} as influenza within seconds. His interpretation relies mainly on:
++ Top-down processing
+- Bottom-up processing // تبدأ من صفات المنبه لا من التوقع
+- Receptor transduction // تحويل المنبه إلى neural signal
+- Retinal disparity // cue للـ depth
+- Shape constancy // ثبات الشكل مع تغير الزاوية
+= ==التوقع والـ context== هما اللذان أعطيا الأعراض معناها = ==top-down==.
+Q C2 8 ~ A doctor {already suspects pneumonia} when he hears that a patient has cough and fever. Which statement about his suspicion is correct?
++ It guides attention but proves nothing
+- It has no effect on what he notices // يؤثر في الانتباه والتفسير
+- It removes the need for examination // يبقى الفحص ضروريًا
+- It is an example of bottom-up processing // الفرضية السابقة = top-down
+- It shows that his senses are impaired // الـ sensation سليمة
+= الفرضية السابقة ==توجّه== الانتباه والتفسير، لكنها ==ليست دليلًا== على وجود المرض.
+N Sensation vs perception ; Detects a stimulus vs gives it meaning ; 6
+N تحويل المنبه إلى neural signal ; Transduction ; 6
+N يرى الشيء ولا يتعرف عليه ; Agnosia ; 6
+N Bottom-up vs top-down ; Stimulus features vs prior knowledge and expectations ; 7-8
+# p2 | Gestalt Principles | 9-21
+~ ==Gestalt== = form, pattern or organized whole {9}
+~ ==Proximity== = near, ==similarity== = alike {12, 14}
+~ ==Closure==: we complete an incomplete shape {16}
+~ ==Good continuation==: we follow smooth paths {18}
+~ ==Common fate==: moving in the same direction {20}
+## الفكرة الأساسية {9}
+ظهرت مدرسة Gestalt في ==Germany== في بداية القرن العشرين. الكلمة تعني شكلًا أو نمطًا أو ==كلًا منظمًا==.
+الدماغ ==ينظم الأجزاء في كل له معنى==، ولا يسجل كل جزء وحده. نرى وجه شخص، ولا نرى عينين وأنفًا وفمًا منفصلة.
+## 6 مبادئ {10-21}
+| المبدأ | الفكرة | مثال عادي، ثم مثال طبي
+| ==Figure–ground== | نفصل ==الشيء المهم== عن الخلفية | نص أسود على ورقة بيضاء. Opacity وسط lung fields
+| ==Proximity== | ==القريب== من بعضه مجموعة | كلمات متقاربة. أعراض مكتوبة معًا في الـ chart
+| ==Similarity== | ==المتشابه== لونًا أو شكلًا أو حجمًا مجموعة | Icons متشابهة. Red lesions متشابهة على الظهر
+| ==Closure== | نكمل الشكل ==الناقص== | دائرة مقطوعة. Annular lesion نصفها تحت الملابس
+| ==Good continuation== | نتبع ==المسار الأملس== | خطان متقاطعان. حافة rib في الـ X-ray
+| ==Common fate== | ما ==يتحرك أو يتغير معًا== مجموعة | سرب طيور. الـ heart rate والـ respiratory rate يرتفعان معًا
+%fig gest
+الـ ==figure== هي ما تنتبه إليه، والـ ==ground== هي الخلفية.
+## لا تخلط بينها {12-21}
+^ Proximity ; المكان ; n ; السؤال: هل هي ==قريبة==؟
+^ Similarity ; الشكل ; n ; السؤال: هل هي ==متشابهة==؟ حتى لو كانت متباعدة.
+^ Common fate ; الحركة ; n ; السؤال: هل ==تتحرك معًا==؟
+المبدآن التاليان يعالجان صورة ناقصة أو متقطعة، والفرق في النتيجة:
+^ Closure ; شكل ناقص ; ok ; نغلق ==شكلًا كاملًا== مثل دائرة.
+^ Good continuation ; خط مستمر ; ok ; نتابع ==خطًا أو حافة== بعد التقاطع أو الانقطاع.
+## الخطر في العيادة {9, 12, 16}
+- النمط ==لا يثبت التشخيص==. الدماغ سريع، لكنه يخطئ عندما تكون المعلومات ناقصة أو غامضة.
+- الـ ==proximity== بين عرضين ==لا تعني أن أحدهما سبب الآخر==.
+- الـ ==closure== قد تدفع الطبيب إلى ملء الفراغات في الـ history ==بافتراضات==.
+=> قريب = proximity، متشابه = similarity، ناقص = closure، خط أملس = continuation، يتحرك معًا = common fate، والشيء المهم مع خلفيته = figure–ground.
+Q C2 16 ~ A patient's story {has several gaps}. Without asking, the tired doctor {fills them with what probably happened} and believes that he has the whole history. Which Gestalt principle explains this error?
++ Closure
+- Proximity // تجميع الأشياء القريبة
+- Similarity // تجميع الأشياء المتشابهة
+- Common fate // تجميع ما يتحرك معًا
+- Figure–ground organization // فصل الشيء المهم عن الخلفية
+= الدماغ ==يكمل الناقص==. في الـ history يصبح هذا الإكمال ==افتراضًا بلا دليل==.
+Q C2 14,15 ~ Red spots are {scattered far apart} over a child's back. A student still sees them as one group because they have {the same color, size and form}. This illustrates:
++ Similarity
+- Proximity // البقع متباعدة وليست قريبة
+- Closure // لا يوجد شكل ناقص
+- Color constancy // ثبات اللون مع تغيّر الإضاءة
+- Size constancy // ثبات الحجم مع تغير المسافة
+= الذي يجمعها هو ==اللون والحجم والشكل== وليس المكان = ==similarity==.
+Q C2 20,21 ~ Two traces {differ in color} and are shown on {separate screens}. When both {begin to rise together}, a nurse sees them as parts of one problem. Which principle is this?
++ Common fate
+- Proximity // الشاشتان منفصلتان
+- Similarity // اللون مختلف
+- Depth perception // إدراك المسافة
+- Shape constancy // ثبات الشكل مع تغير الزاوية
+= العناصر التي ==تتحرك أو تتغير معًا== تُرى مجموعة واحدة حتى لو كانت منفصلة = ==common fate==.
+Q C3 12 ~ A chart lists {"new drug" and "rash" on the same line}. An intern concludes that the drug {must have caused} the rash. Her error is to forget that proximity:
++ Suggests a group, not a cause
+- Works only when items look alike // هذا شرط الـ similarity
+- Needs items that move together // هذا شرط الـ common fate
+- Needs a shape with missing parts // هذا شرط الـ closure
+- Separates an object from its background // هذه وظيفة figure–ground
+= الـ proximity تجعلنا ==نجمع== المعلومات المتقاربة، لكنها ==لا تثبت علاقة سببية==.
+Q D2 18 ~ Two curved lines cross on a page. We see two smooth lines passing through the crossing, not four short pieces. This principle is:
++ Good continuation
+- Closure // إكمال شكل ناقص مثل دائرة مقطوعة
+- Proximity // تجميع العناصر القريبة
+- Figure–ground organization // فصل الشكل عن الخلفية
+- Shape constancy // ثبات الشكل مع تغيّر الزاوية
+= العين تتبع ==المسار الأملس المتصل== عبر التقاطع = ==good continuation==.
+Q D1 10 ~ In figure–ground organization, the word "ground" refers to the:
++ Surrounding background
+- Main object of attention // هذا هو الـ figure
+- Missing part of a shape // فكرة الـ closure
+- Shared direction of movement // فكرة الـ common fate
+- Group of similar items // فكرة الـ similarity
+= ==Figure== = ما ننتبه إليه، و==ground== = الخلفية حوله.
+Q D2 9 ~ The central idea of Gestalt psychology is that perception:
++ Organizes parts into meaningful wholes
+- Registers each element independently // عكس فكرة Gestalt
+- Depends only on receptor activity // هذه الـ sensation
+- Needs no external stimulus at all // هذه صفة الـ hallucination
+- Is fixed and never produces errors // قد تخطئ عندما تكون المعلومات ناقصة
+= نرى ==كلًا منظمًا== له معنى، وليس أجزاء منفصلة.
+N معنى كلمة Gestalt ; Form, pattern or organized whole ; 9
+N أين ظهرت مدرسة Gestalt؟ ; Germany, early twentieth century ; 9
+N سرب طيور يُرى مجموعة واحدة ; Common fate ; 20
+N Closure vs good continuation ; Completing a shape vs following a smooth path ; 16, 18
+N Proximity vs similarity ; Close together vs look alike ; 12, 14
+# p3 | Constancy وDepth Perception | 22-29
+~ ==Size constancy==: distance changes the image {22}
+~ ==Shape constancy==: viewing angle changes {24}
+~ ==Color constancy==: lighting changes {26}
+~ ==Retinal disparity== needs both eyes {28}
+~ ==Convergence== = eyes turn inward for near objects {28}
+## Perceptual constancy {22-27}
+الصورة على الـ retina تتغير، لكن ==ما ندركه يبقى ثابتًا==.
+| النوع | ما الذي يتغير؟ | المثال
+| ==Size constancy== | ==المسافة== | زميل يبتعد ولا نظن أنه يصغر
+| ==Shape constancy== | ==زاوية النظر== | باب مفتوح يبقى مستطيلًا في نظرنا
+| ==Color constancy== | ==الإضاءة== | ورقة بيضاء تبقى بيضاء في الشمس وفي الغرفة
+! الـ color constancy ==ليست كاملة==. الإضاءة غير العادية (أضواء ملونة) قد تخدعك في ==cyanosis, jaundice, erythema, bruising==. افحص اللون في ==إضاءة مناسبة==.
+## Depth perception {28-29}
+نعرف بها بُعد الأشياء ونرى العالم بثلاثة أبعاد.
+^ Binocular cues ; تحتاج إلى العينين ; warn ; ==Retinal disparity==: كل عين ترى صورة مختلفة قليلًا، والدماغ يقارن بينهما. ==Convergence==: العينان تتجهان إلى ==الداخل== عند النظر إلى شيء قريب.
+^ Monocular cues ; تكفي عين واحدة ; ok ; Linear perspective, relative size, interposition, texture gradient, relative height, light and shadow, motion parallax.
+كلما زاد الـ convergence كان الشيء ==أقرب==.
+## الـ monocular cues بسرعة {29}
+| Cue | الفكرة
+| ==Linear perspective== | الخطوط المتوازية تبدو كأنها تلتقي في البعيد
+| ==Relative size== | الأبعد يبدو أصغر
+| ==Interposition (occlusion)== | الشيء ==المغطى جزئيًا== أبعد
+| ==Texture gradient== | تفاصيل السطح تصغر وتتقارب مع البعد
+| ==Relative height== | الأعلى في مجال النظر يبدو أبعد
+| ==Light and shadow== | الظل يعطي شكلًا ثلاثي الأبعاد
+| ==Motion parallax== | عندما تتحرك، القريب يمر أسرع من البعيد
+? Binocular اثنان فقط: disparity وconvergence. كل cue آخر monocular.
+=> المسافة ← size، والزاوية ← shape، والإضاءة ← color. ومن يفقد عينًا يفقد disparity وconvergence فقط.
+Q C2 22,23 ~ A doctor walks away down a long corridor. His image on a patient's retina {becomes much smaller}, but the patient {does not think that he is shrinking}. This is due to:
++ Size constancy
+- Shape constancy // المتغير هنا المسافة وليس الزاوية
+- Color constancy // المتغير هنا المسافة وليس الإضاءة
+- Retinal disparity // فرق بين صورتي العينين لتقدير العمق
+- Motion parallax // القريب يمر أسرع عندما يتحرك الناظر
+= ==المسافة تغيرت== والحجم المدرك ==بقي ثابتًا== = ==size constancy==.
+Q D2 24,25 ~ A clipboard held at an angle forms a trapezoid on the retina, yet it is still seen as a rectangle. This is an example of:
++ Shape constancy
+- Closure // إكمال شكل ناقص، والشكل هنا كامل
+- Size constancy // تتعلق بالمسافة والحجم
+- Linear perspective // خطوط متوازية تلتقي في البعيد
+- Good continuation // متابعة مسار أملس
+= ==زاوية النظر تغيرت== والشكل المدرك بقي مستطيلًا = ==shape constancy==.
+Q C3 27 ~ A doctor examines a patient under {colored emergency lights} and {misses clear jaundice}. In daylight it is obvious. Which explanation is best?
++ Color constancy fails in very abnormal light
+- Color constancy keeps color judgment always accurate // ليست كاملة، والخطأ حدث فعلًا
+- Shape constancy is lost when a patient lies flat // تتعلق بالشكل لا باللون
+- Retinal disparity is needed to judge skin color // cue للـ depth
+- Size constancy changes with the color of light // تتعلق بالمسافة
+= الـ ==color constancy ليست كاملة==. لذلك نقيّم الـ jaundice والـ cyanosis في ==إضاءة مناسبة==.
+Q M2 28 ~ A man who loses one eye can no longer use retinal disparity because this cue:
++ Compares two slightly different images
+- Depends on one object covering another // interposition، تكفيها عين واحدة
+- Uses parallel lines that seem to meet // linear perspective، تكفيها عين واحدة
+- Relies on shading of the surface // light and shadow، تكفيها عين واحدة
+- Needs the observer to keep moving // motion parallax، تكفيها عين واحدة
+= كل عين ترى ==صورة مختلفة قليلًا==، والدماغ يستعمل الفرق لتقدير العمق. بعين واحدة لا يوجد فرق.
+Q M2 28,29 ~ Convergence helps to judge distance because, as an object comes nearer, the two eyes:
++ Turn further inward
+- Turn further outward // عكس ما يحدث
+- Receive identical images // الصورتان مختلفتان قليلًا
+- Stop sending depth signals // المعلومات تزداد مع القرب
+- See only its outline // لا علاقة لهذا بالـ convergence
+= كلما ==اقترب== الشيء زاد اتجاه العينين إلى ==الداخل==، والدماغ يقرأ هذه الدرجة كمعلومة عن المسافة.
+Q X2 28,29 ~ All of the following depth cues can be used with one eye EXCEPT:
++ Convergence
+- Interposition // monocular
+- Linear perspective // monocular
+- Texture gradient // monocular
+- Motion parallax // monocular
+= الـ binocular cues اثنان فقط: ==retinal disparity وconvergence==.
+N الـ binocular cues ; Retinal disparity and convergence ; 28
+N الورقة البيضاء تبقى بيضاء داخل الغرفة وخارجها ; Color constancy ; 26
+N شيء يغطي جزءًا من شيء آخر خلفه ; Interposition (monocular cue) ; 29
+N ما الذي يتغير في size, shape, color constancy؟ ; Distance, viewing angle, lighting ; 22-26
+# p4 | Attention وIllusion وHallucination | 30-35
+~ ==Selective attention==: one stimulus, ignore others {30}
+~ ==Illusion== = a real stimulus is misinterpreted {32}
+~ ==Hallucination== = no appropriate external stimulus {34}
+~ Illusions may occur in ==healthy people== {32}
+~ Hallucinations alone ==do not prove== schizophrenia {34}
+## 4 أنواع من الـ attention {30-31}
+الـ attention هي توجيه قدرة المعالجة المحدودة إلى معلومة معينة.
+| النوع | المعنى | مثال من المستشفى
+| ==Selective== | شيء واحد مع ==تجاهل الباقي== | يسمع الـ heart sounds في ردهة مزدحمة
+| ==Sustained== | تركيز ==لمدة طويلة== | يراجع صور الـ MRI نصف ساعة
+| ==Divided== | أكثر من مهمة ==في الوقت نفسه== | يتكلم في الهاتف ويكتب في الـ chart
+| ==Involuntary attentional capture== | حدث مفاجئ ==يخطف== الانتباه | صوت alarm من الـ monitor
+## Illusion أم hallucination؟ {32-35}
+^ Illusion ; منبه موجود ; warn ; ==تفسير خاطئ== لمنبه خارجي حقيقي. يرى معطفًا معلقًا فيظنه شخصًا.
+^ Hallucination ; لا منبه ; bad ; تجربة تشبه الإدراك ==بلا منبه خارجي مناسب==. يسمع صوتًا ولا أحد يتكلم.
+| المقارنة | Illusion | Hallucination
+| أمثلة | صوت الريح = أحد يناديني، سلك على الأرض = أفعى | صوت أو شخص أو رائحة ==بلا مصدر==
+| متى تحدث؟ | ==Healthy people==, poor lighting, anxiety, delirium, sensory impairment | Psychiatric, neurological, sleep-related, toxic, medical conditions
+| احذر | ==ليست مرضًا دائمًا== | ==وحدها لا تعني schizophrenia==
+- أنواع الـ hallucination في المحاضرة: ==auditory== (صوت)، ==visual== (شخص)، ==olfactory== (رائحة).
+- الـ hallucination لها ==قوة الإدراك الحقيقي==، فهي ليست مجرد فكرة أو صورة في الخيال.
+? اسأل: هل يوجد شيء حقيقي في الخارج؟ نعم وفهمه خطأ = illusion. لا يوجد = hallucination.
+=> Illusion = منبه حقيقي وتفسير خاطئ. Hallucination = لا يوجد منبه. والاثنتان لا تكفيان وحدهما للتشخيص.
+Q C2 32 ~ At night a woman with fever points to {a coat hanging on the door} and says that a stranger is standing there. When the {light is turned on} she sees the coat. This was:
++ An illusion
+- A hallucination // يوجد منبه حقيقي وهو المعطف
+- Agnosia // لا يتعرف على الأشياء حتى في إضاءة جيدة
+- A mental image // صورة في الخيال بلا قوة الإدراك
+- Shape constancy // إدراك طبيعي للشكل من زوايا مختلفة
+= يوجد ==منبه حقيقي== (المعطف) وتفسيره خاطئ = ==illusion==.
+Q C2 34,35 ~ A man sitting {alone in a silent room} clearly hears {a voice calling him a failure}. He turns to find the speaker. This experience is:
++ An auditory hallucination
+- An auditory illusion // تحتاج إلى صوت حقيقي يُفهم خطأ
+- An olfactory hallucination // تتعلق بالرائحة
+- A case of selective attention // التركيز على منبه موجود
+- An ordinary inner thought // لا تدفعه إلى البحث عن متكلم
+= ==لا يوجد مصدر خارجي==، والصوت له قوة الإدراك الحقيقي = ==auditory hallucination==.
+Q C3 34 ~ A man sees {people who are not there} while he has {a toxic reaction to a drug}. His family asks whether this means schizophrenia. The best answer is that hallucinations:
++ Have many causes outside psychiatry
+- Are enough to diagnose schizophrenia // وحدها لا تكفي
+- Occur only in psychiatric disorders // تحدث أيضًا في أسباب عصبية وسمّية وطبية
+- Are the same as illusions in sick people // الـ illusion تحتاج إلى منبه حقيقي
+- Are always normal and need no assessment // تحتاج إلى بحث عن السبب
+= الـ hallucinations تحدث في حالات ==psychiatric, neurological, sleep-related, toxic, medical==. وجودها وحده لا يثبت schizophrenia.
+Q C2 30,31 ~ In a noisy ward a doctor {listens to a patient's heart sounds} and {ignores voices, phones and monitor beeps}. Which type of attention is this?
++ Selective attention
+- Divided attention // أكثر من مهمة في الوقت نفسه
+- Sustained attention // المهم فيها طول المدة
+- Involuntary attentional capture // حدث مفاجئ يخطف الانتباه
+- Bottom-up processing // طريقة معالجة وليست نوعًا من الـ attention
+= منبه واحد مع ==تجاهل المنبهات المنافسة== = ==selective attention==.
+Q C2 30,31 ~ A nurse is writing notes when {an alarm suddenly sounds}. She {looks up before deciding to do so}. This is best described as:
++ Involuntary attentional capture
+- Selective attention // توجيه مقصود إلى منبه واحد
+- Sustained attention // تركيز لمدة طويلة
+- Size constancy // ثبات الحجم مع تغيّر المسافة
+- Top-down perceptual processing // تفسير المنبه حسب التوقع والخبرة
+= حدث ==مفاجئ وبارز== يسحب الانتباه بلا قرار = ==involuntary attentional capture==.
+Q D2 32,34 ~ Which feature separates an illusion from a hallucination?
++ A real external stimulus is present
+- It occurs only in mental illness // الـ illusion تحدث عند الأصحاء أيضًا
+- It always involves hearing // قد تكون بصرية
+- It has no link with lighting // الإضاءة الضعيفة من أسباب الـ illusion
+- It always needs treatment // ليست مرضًا دائمًا
+= الـ illusion تفسير خاطئ لـ ==منبه موجود==. الـ hallucination تحدث ==بلا منبه مناسب==.
+N Illusion vs hallucination ; Misread real stimulus vs no external stimulus ; 32, 34
+N سلك على الأرض يُرى أفعى ; Illusion ; 33
+N رائحة دخان بلا مصدر ; Olfactory hallucination ; 35
+N تركيز نصف ساعة على صور MRI ; Sustained attention ; 31
+N يتكلم في الهاتف ويكتب في الـ chart ; Divided attention ; 31

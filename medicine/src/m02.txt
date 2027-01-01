@@ -1,0 +1,291 @@
+@ m02 | General Examination | كيف تقترب من المريض والـ 6 general signs | int
+> 4 أجزاء: كيف تقترب من المريض، ثم pallor وjaundice وcyanosis، ثم edema، ثم clubbing وlymph nodes.
+# p1 | الاقتراب من المريض والـ vital signs | 3-7
+~ ==General== exam matters far more than systemic exam {3}
+~ Always ask about ==pain== before touching the patient {4}
+~ Six signs: ==pallor, jaundice, cyanosis, edema,== clubbing, LN {7}
+~ The usual sequence starts ==from the hand== {6}
+## كيف نصل إلى الـ diagnosis؟ {3}
+==Full history + physical examination + investigations== إذا احتجنا. الـ physical examination نوعان: general وsystemic.
+! الـ ==general examination أهم بكثير من الـ systemic==.
+## أول دقيقة {4}
+| الخطوة | ماذا تفعل
+| 1. Greet | سلّم على المريض وأهله و==عرّف بنفسك==
+| 2. Explain | اشرح ما ستفعله
+| 3. Clean | ==hand washing==, sterilizing, gloves
+| 4. Pain | اسأل عن الألم: ==site and severity==
+## استعمل عينيك وأذنيك {5}
+- ==حول المريض==: أدوية على الطاولة، monitors، nebulizer، oxygen، life support.
+- ==Patient==: age, gender, facies، وضعيته في السرير، eye contact، ==GCS==، limb defect، هل يمشي ويتحرك، والأصوات مثل wheeze وcough.
+## ترتيب الفحص {6}
+^ From the hand ; المعتاد ; ok ; ==Hand → pulse → BP → face → neck → chest → abdomen → lower limbs==
+^ From the face ; بديل ; n ; من الـ ==face== نزولًا إلى الـ limbs.
+إما أن تتكلم أثناء الفحص، أو تفحص بصمت ثم ==تلخّص في النهاية==.
+## الـ vital signs {7}
+قِسها مع كل مريض: ==temperature, pulse, blood pressure, respiratory rate==، ومعها ==SpO2==.
+## الـ 6 fixed general signs {7}
+==Pallor, jaundice, cyanosis, edema, clubbing, lymphadenopathy==.
+? رتّبها من اللون إلى الشكل: 3 ألوان (أبيض، أصفر، أزرق) ثم 3 أشكال (edema, clubbing, lymph nodes).
+=> سلّم واشرح وعقّم واسأل عن الألم، ثم انظر حولك، ثم ابدأ من اليد.
+Q D1 7 ~ Which of the following is one of the six fixed general signs?
++ Clubbing
+- Blood pressure // من الـ vital signs
+- Respiratory rate // من الـ vital signs
+- Heart murmur // من الـ systemic examination
+- Hepatomegaly // من الـ systemic examination
+= الستة: ==pallor, jaundice, cyanosis, edema, clubbing, lymphadenopathy==.
+Q C2 4 ~ A student greets a patient, introduces himself and explains the examination. He then {immediately presses on the abdomen}, and the patient cries out. Which step was missed?
++ Washing his hands and asking about pain
+- Asking for the patient's occupation // من الـ history، وليس سبب المشكلة
+- Measuring the SpO2 // مهم لكنه لا يمنع هذا الألم
+- Starting from the lower limbs // ليس الترتيب المعتاد
+- Requesting a CT scan // الفحص يسبق الـ investigations
+= قبل أي لمس: ==hand hygiene ثم السؤال عن الألم== ومكانه وشدته.
+Q D2 6 ~ In the usual sequence of general examination, the examiner starts with the:
++ Hand
+- Abdomen // يأتي بعد الـ chest
+- Lower limbs // آخر خطوة
+- Chest // بعد الـ neck
+- Neck // بعد الـ face
+= الترتيب المعتاد: ==hand, pulse, BP, face==، ثم نزولًا.
+Q D2 3 ~ According to the lecture, which statement about physical examination is correct?
++ General examination matters more than systemic
+- Systemic examination matters more than general // عكس المحاضرة
+- Examination can replace the history // نحتاج إلى الاثنين
+- Investigations always come before examination // تأتي بعده وإذا احتجنا
+- Only the painful organ needs examination // الفحص العام يسبق كل شيء
+= ==General examination is far more important than systemic==.
+Q C2 5 ~ At the bedside you notice a {nebulizer on the table}, an {oxygen mask} and {audible wheeze}. These observations are part of:
++ Inspecting the patient and surroundings
+- The review of systems // أسئلة في الـ history
+- The systemic chest examination // يأتي لاحقًا وباليد والسماعة
+- The differential diagnosis // نتيجة التفكير، وليست ملاحظة
+- The family history // معلومات عن الأقارب
+= أول خطوة: انظر واسمع، ==the patient and the surroundings==.
+Q D2 6 ~ A doctor examines a patient without speaking. According to the lecture, what should he do at the end?
++ Summarize his findings
+- Repeat the whole examination // لم تطلب المحاضرة الإعادة
+- Ask the relatives for the diagnosis // الأهل يعطون الـ history فقط
+- Start again from the face // هذا طريق آخر للفحص، وليس خاتمة
+- Order all available tests // الـ investigations عند الحاجة فقط
+= إما أن تتكلم أثناء الفحص، أو تفحص بصمت ثم ==summarize at the end==.
+N الـ 6 fixed general signs ; Pallor, jaundice, cyanosis, edema, clubbing, lymphadenopathy ; 7
+N من أين يبدأ الـ general examination عادة؟ ; From the hand ; 6
+# p2 | Pallor وJaundice وCyanosis | 8-18
+~ Cyanosis needs ==4-5 g/dL== of desaturated Hb {16}
+~ ==Central== cyanosis is seen mainly in the tongue {16}
+~ ==Peripheral== cyanosis: fingers, often due to cold {16}
+~ Jaundice: check the ==sclera==, skin, under the tongue {12}
+~ Pallor: ==anemia==, fear or severe pain {8}
+## Pallor {8-11}
+لون شاحب للـ skin، وأوضحه في الـ ==face==.
+- ==أين تراه==: palm creases, mucous membrane of the mouth, conjunctiva.
+- ==الأسباب==: anemia, fear, severe pain.
+## Jaundice {12-15}
+اصفرار الـ skin والـ mucous membranes عندما يزيد الـ ==total serum bilirubin (TSB)== عن الحد الطبيعي لعمر المريض.
+- ==أين تراه==: sclera, skin, ==under the tongue==.
+## Cyanosis {16-18}
+ازرقاق بسبب زيادة الـ ==desaturated Hb إلى أكثر من 4–5 g/dL==.
+^ Central ; real cyanosis ; bad ; يظهر أساسًا في الـ ==tongue==.
+^ Peripheral ; acrocyanosis ; warn ; يظهر في الـ ==fingers==، وغالبًا بسبب ==cold==.
+| العلامة | اللون | أفضل مكان للفحص
+| Pallor | أبيض | Conjunctiva, palm creases
+| Jaundice | أصفر | Sclera
+| Central cyanosis | أزرق | ==Tongue==
+| Peripheral cyanosis | أزرق | ==Fingers==
+! اللسان يحسم السؤال: ==لسان أزرق = central==. أصابع زرقاء ولسان وردي = peripheral.
+=> ثلاثة ألوان وثلاثة أماكن: conjunctiva للـ pallor، وsclera للـ jaundice، وtongue للـ central cyanosis.
+Q C2 16 ~ A man waiting outside on a {cold morning} has {blue fingers} but a {pink tongue}. He most likely has:
++ Peripheral cyanosis
+- Central cyanosis // اللسان كان سيصبح أزرق
+- Jaundice // لونه أصفر
+- Pallor // لونه أبيض
+- Clubbing // تغيّر في شكل الأظافر، وليس اللون
+= أصابع زرقاء مع ==cold== ولسان وردي = ==peripheral cyanosis (acrocyanosis)==.
+Q D2 16 ~ Cyanosis becomes visible when desaturated haemoglobin exceeds about:
++ 4–5 g/dL
+- 0.5–1 g/dL // أقل من الحد المطلوب
+- 1–2 g/dL // أقل من الحد المطلوب
+- 10–12 g/dL // أعلى بكثير من الحد
+- 14–16 g/dL // قريب من الـ Hb الكلي الطبيعي
+= الحد المذكور هو ==4–5 g/dL== من الـ desaturated Hb.
+Q C2 16 ~ A child with congenital heart disease has a {blue tongue} and {blue lips} in a warm room. The best description is:
++ Central cyanosis
+- Peripheral cyanosis // لا يصيب اللسان
+- Acrocyanosis // اسم آخر للـ peripheral
+- Pallor // لون شاحب وليس أزرق
+- Chilblains // آفات مؤلمة في البرد
+= الـ ==tongue== الأزرق يعني ==central (real) cyanosis==.
+Q D1 12 ~ Besides the sclera and the skin, jaundice is also looked for:
++ Under the tongue
+- In the palm creases // مكان فحص الـ pallor
+- In the nail bed angle // مكان فحص الـ clubbing
+- Behind the knee // مكان الـ popliteal nodes
+- Over the ankle // مكان فحص الـ edema
+= أماكن الـ jaundice: ==sclera, skin, under the tongue==.
+Q M2 12 ~ Jaundice appears when which blood value exceeds the normal threshold for age?
++ Total serum bilirubin
+- Desaturated haemoglobin // يسبب cyanosis
+- Serum albumin // انخفاضه يسبب edema
+- Serum iron // انخفاضه يسبب anemia
+- Blood urea // يرتفع في الـ renal failure
+= ==TSB== فوق الحد الطبيعي للعمر يعطي jaundice.
+Q C2 8 ~ A 24-year-old woman with heavy periods looks tired. Her {palm creases and conjunctivae are pale}. The most likely cause of this sign is:
++ Anemia
+- Liver failure // يعطي jaundice
+- Cold exposure // يعطي peripheral cyanosis
+- Lung disease // قد يعطي central cyanosis
+- Lymphoma // يعطي lymphadenopathy
+= ==Anemia== أول أسباب الـ pallor. بعدها fear وsevere pain.
+Q X2 8 ~ Pallor can be caused by all of the following EXCEPT:
++ A raised serum bilirubin
+- Anemia // سبب مذكور
+- Fear // سبب مذكور
+- Severe pain // سبب مذكور
+- Heavy blood loss // يؤدي إلى anemia
+= ارتفاع الـ ==bilirubin== يسبب jaundice، وليس pallor.
+N كم desaturated Hb يجب أن يزيد ليظهر الـ cyanosis؟ ; > 4–5 g/dL ; 16
+N أين نرى الـ central cyanosis؟ ; Tongue ; 16
+N أين نرى الـ pallor؟ ; Palm creases, mouth mucosa, conjunctiva ; 8
+N أسباب الـ pallor الثلاثة ; Anemia, fear, severe pain ; 8
+# p3 | Edema ودرجاته | 19-22
+~ Edema = excess fluid in the ==extracellular== space {19}
+~ Grade 1 pitting: ==0-2 mm==, rebounds at once {21}
+~ Grade 4 pitting: ==8 mm== indentation {21}
+~ Generalized edema: ==hepatic, cardiac, renal==, GI, diet {19}
+## ما هو؟ {19}
+زيادة السوائل في أنسجة الجسم، خصوصًا في الـ ==extracellular compartment==.
+^ Localized ; سبب محلي ; n ; مثل ==peripheral lesion== في ساق واحدة.
+^ Generalized ; سبب عام ; bad ; ==Hepatic, cardiac, renal, intestinal, nutritional==.
+## درجات الـ pitting {21}
+| Grade | العمق | الرجوع
+| ==1== | 0–2 mm | فورًا
+| ==2== | 3–4 mm | أقل من 15 ثانية
+| ==3== | 5–6 mm | حتى 30 ثانية
+| ==4== | 8 mm | أكثر من 20 ثانية
+* زمن الـ grade 3 (حتى 30 ثانية) والـ grade 4 (أكثر من 20 ثانية) متداخلان في السلايد. ==العمق== هو الذي يفصل بينهما: 5–6 mm مقابل 8 mm.
+? العمق يزيد 2 mm تقريبًا مع كل درجة: 2 ثم 4 ثم 6 ثم 8.
+=> اسأل أولًا: ساق واحدة أم الجسم كله؟ ثم اضغط بإصبعك وقِس العمق.
+Q C2 21 ~ You press over the shin of a man with heart failure. The pit is {4 mm deep} and {rebounds in 10 seconds}. What is the grade?
++ Grade 2
+- Grade 1 // 0–2 mm ويرجع فورًا
+- Grade 3 // 5–6 mm
+- Grade 4 // 8 mm
+- Non-pitting edema // توجد حفرة واضحة هنا
+= ==3–4 mm== مع رجوع في أقل من 15 ثانية = ==Grade 2==.
+Q D2 21 ~ Which finding on the ankle is graded as grade 4 pitting edema?
++ A pit that is 8 mm deep
+- A pit that is 2 mm deep // grade 1
+- A pit that is 4 mm deep // grade 2
+- A pit that is 6 mm deep // grade 3
+- Swelling that leaves no pit // non-pitting، بلا درجة
+= ==8 mm== = ==grade 4==، ويحتاج أكثر من 20 ثانية ليعود.
+Q C2 19 ~ A woman has swelling of {one ankle only} after an {insect bite}. Her other leg and face are normal. This is:
++ Localized edema
+- Generalized edema // يصيب الجسم كله أو الطرفين
+- Cardiac edema // سبب عام، ويصيب الطرفين
+- Nutritional edema // سبب عام بسبب نقص البروتين
+- Renal edema // سبب عام، وغالبًا في الوجه والطرفين
+= سبب محلي في ساق واحدة = ==localized edema==.
+Q X2 19 ~ Generalized edema can be caused by all of the following EXCEPT:
++ A single leg ulcer
+- Cardiac disease // سبب عام
+- Hepatic disease // سبب عام
+- Renal disease // سبب عام
+- Severe malnutrition // nutritional edema سبب عام
+= الـ ==peripheral lesion== في ساق واحدة يعطي localized edema.
+Q D1 19 ~ In edema, the excess fluid lies mainly in which compartment?
++ Extracellular
+- Intracellular // ليس المكان الأساسي في التعريف
+- Intravascular // داخل الأوعية، وليس في الـ tissue
+- Cerebrospinal // سائل الدماغ والنخاع
+- Intraocular // سائل داخل العين
+= التعريف: زيادة السوائل في الـ tissues، خصوصًا الـ ==EC compartment==.
+N عمق الـ pitting في Grade 1 ; 0–2 mm, immediate rebound ; 21
+N عمق الـ pitting في Grade 3 ; 5–6 mm, up to 30 seconds ; 21
+N عمق الـ pitting في Grade 4 ; 8 mm, > 20 seconds ; 21
+N أسباب الـ generalized edema الخمسة ; Hepatic, cardiac, renal, intestinal, nutritional ; 19
+# p4 | Clubbing وLymph nodes | 23-31
+~ Normal nail angle ==160°==; clubbing is ==above 180°== {24}
+~ First stage of clubbing: ==increased fluctuancy== {25}
+~ Last stage of clubbing: ==drumstick== appearance {25}
+~ No ==window== between two nails means clubbing {27}
+~ ==Supraclavicular== nodes: palpable only in disease {29}
+## Clubbing {23-24}
+تشوّه في الـ ==nail bed==. أسبابه 4: ==cardiac, pulmonary, hepatic, GIT==.
+| الإصبع | الزاوية
+| Normal | ==160°==
+| Clubbed | ==أكثر من 180°==
+## المراحل الأربع {25}
+| المرحلة | ماذا يتغير
+| ==1== | الشكل والزاوية طبيعيان، لكن ==fluctuancy== للـ nail bed تزيد
+| ==2== | ==تختفي الزاوية== بين الـ nail والـ nail bed
+| ==3== | يزيد ==curvature== الـ nail
+| ==4== | يتضخم الـ terminal phalanx: ==drumstick==
+%fig club
+## الـ window test {27}
+ضع ظهر إصبعين متقابلين. الطبيعي: ترى ==فتحة صغيرة== بشكل معيّن. في الـ clubbing ==تختفي الفتحة==.
+## Lymphadenopathy {28-31}
+افحص كل مجموعات الـ lymph nodes. المحاضرة ترسم مجموعات الرأس والرقبة:
+| المكان | الـ nodes
+| حول الأذن | ==Preauricular== أمامها، parotid، ==postauricular== خلفها
+| خلف الرأس | ==Occipital==
+| تحت الفك | ==Submental==, submandibular, tonsillar
+| الرقبة | ==Anterior and posterior cervical==
+| فوق الترقوة | ==Supraclavicular==
+! الـ ==supraclavicular nodes== تُجس فقط عند وجود مرض. هذا مكتوب في رسم السلايد 29.
+=> الزاوية 160 طبيعية، وفوق 180 clubbing. أول علامة fluctuancy، وآخرها drumstick.
+Q D1 24 ~ The normal angle between the nail and the nail bed is about:
++ 160°
+- 90° // أقل بكثير من الطبيعي
+- 120° // أقل من الطبيعي
+- 180° // بداية الـ clubbing
+- 200° // clubbing واضح
+= الطبيعي ==160°==، والـ clubbed أكثر من ==180°==.
+Q C2 25 ~ The nails of a man with lung disease look {normal in shape and angle}, but the {nail bed feels spongy}. Which stage of clubbing is this?
++ Stage 1
+- Stage 2 // تختفي فيه الزاوية
+- Stage 3 // يزيد فيه انحناء الظفر
+- Stage 4 // drumstick
+- No clubbing // زيادة الـ fluctuancy هي أول مرحلة
+= ==Stage 1==: الزاوية طبيعية مع ==increased fluctuancy==.
+Q C2 27 ~ A patient places the {backs of two fingers together} and {no gap} appears between the nails. What does this finding suggest?
++ Clubbing
+- Koilonychia // الظفر مقعّر مثل الملعقة
+- Peripheral cyanosis // تغيّر في اللون
+- Pallor // تغيّر في اللون
+- A normal finger // الطبيعي تظهر فيه فتحة صغيرة
+= فقدان الـ ==window== بين الظفرين يعني clubbing.
+Q X2 23 ~ The lecture lists all of the following system diseases as causes of clubbing EXCEPT:
++ Musculoskeletal
+- Cardiac // سبب مذكور
+- Pulmonary // سبب مذكور
+- Hepatic // سبب مذكور
+- Gastrointestinal // سبب مذكور
+= الأسباب المذكورة: ==cardiac, pulmonary, hepatic, GIT==.
+Q D2 25 ~ Which change marks stage 4 clubbing?
++ Drumstick shape of the fingertip
+- Increased nail bed fluctuancy // stage 1
+- Loss of the nail angle // stage 2
+- Increased curvature of the nail // stage 3
+- Pallor of the nail bed // علامة anaemia، وليست مرحلة
+= ==Drumstick== = تضخم الـ terminal phalanx = ==stage 4==.
+Q D2 29 ~ In the neck diagram of the lecture, which nodes are palpable only when there is disease?
++ Supraclavicular
+- Occipital // خلف الرأس، بلا هذه الملاحظة
+- Submental // تحت الذقن، بلا هذه الملاحظة
+- Postauricular // خلف الأذن، بلا هذه الملاحظة
+- Posterior cervical // في الرقبة، بلا هذه الملاحظة
+= السلايد 29 يكتب بجانب الـ ==supraclavicular nodes==: palpable when there is disease.
+Q C2 29 ~ A girl has a {tender lump just in front of the ear}. Which lymph node group is enlarged?
++ Preauricular
+- Postauricular // خلف الأذن
+- Submandibular // تحت الفك
+- Occipital // خلف الرأس
+- Anterior cervical // في مقدمة الرقبة
+= أمام الأذن = ==preauricular==.
+N الزاوية الطبيعية للـ nail ; 160° ; 24
+N الزاوية في الـ clubbing ; > 180° ; 24
+N أول مرحلة في الـ clubbing ; Increased fluctuancy of the nail bed ; 25
+N الـ nodes التي تُجس فقط عند وجود مرض ; Supraclavicular ; 29
+N الـ nodes أمام الأذن ; Preauricular ; 29

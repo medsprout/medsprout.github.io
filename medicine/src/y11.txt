@@ -1,0 +1,306 @@
+@ y11 | Psychology of Aggression and Violence | من الغضب إلى العنف: الأنواع والنظريات والدماغ | drive
+> 4 أجزاء: خمسة مصطلحات متشابهة، ثم تصنيف الـ aggression، ثم النظريات الخمس، ثم الدماغ وعوامل الخطر.
+# p1 | Anger وHostility وAgitation وAggression وViolence | 3-15
+~ ==Anger== is an emotion, not a behavior {4}
+~ ==Hostility== is a lasting negative attitude {13-14}
+~ ==Agitation== may progress to aggression {6}
+~ ==Aggression== always includes intent to harm {8, 15}
+~ ==Violence== includes threatened force, not only actual {11}
+## خمسة مصطلحات في جدول واحد {4-15}
+| المصطلح | طبيعته | هل فيه harm؟ | المثال
+| ==Anger== | ==Emotion== طبيعية وقصيرة | لا | تأخر موعده فغضب، لكنه تكلم بهدوء
+| ==Hostility== | ==Attitude== سلبي ومستمر: resentment, suspicion | لا | يكره طاقم المستشفى منذ مدة، ولا يهدد أحدًا
+| ==Agitation== | ==Psychomotor state==: حركة زائدة وتوتر وirritability | لا | يمشي في الـ emergency ويصرخ ولا يستطيع الجلوس
+| ==Aggression== | ==Behavior== موجّه للأذى | ==Intended harm== | يدفع مريضًا آخر عمدًا أثناء جدال
+| ==Violence== | استعمال ==force or power==، فعلًا أو ==تهديدًا== | أذى وقع أو احتماله كبير | يضرب شخصًا ويسبب له injury
+## فرّق بين المتشابهين {4, 6, 13-14}
+^ Anger ; يأتي ويذهب ; ok ; ردّ على ==provocation== أو ظلم أو تهديد. قد يوجد ==بلا aggression==.
+^ Hostility ; يبقى طويلًا ; warn ; ==Negative beliefs== عن الآخرين. قد يوجد ==بلا أي سلوك عدواني==.
+^ Agitation ; حركة بلا نية أذى ; warn ; قد ==يتطور إلى aggression==، لكنه ليس aggression.
+الـ agitation يرافق غالبًا: anxiety, psychosis, mania, ==delirium==, substance intoxication or withdrawal.
+## Aggression ليس ضربًا فقط {8-10}
+يظهر بأربعة أشكال: physical actions, verbal attacks, threatening behavior, و==psychological intimidation== مثل الإهانة والإذلال. الأذى المقصود قد يكون ==physical or psychological==.
+## Violence: ما الذي يضيفه؟ {11-12}
+- هو ==شكل شديد من الـ aggression== مع استعمال force or power.
+- ضد ==النفس== أو شخص آخر أو ==مجموعة==.
+- النتيجة أو الاحتمال الكبير: injury, death, psychological harm, or ==deprivation==.
+! ==التهديد بالقوة يكفي==. لا يشترط في الـ violence أن تقع إصابة.
+=> Emotion = anger. Attitude = hostility. حركة وتوتر = agitation. نية الأذى = aggression. قوة فعلية أو تهديد بها = violence.
+Q C1 4 ~ A man learns that his appointment is delayed. He feels {irritated}, {says so calmly} and {sits down to wait}. His state is best described as:
++ Anger
+- Hostility // موقف سلبي يستمر طويلًا، وهذا رد على حدث واحد
+- Agitation // فيها حركة زائدة ولا يستطيع الجلوس
+- Aggression // فيها نية أذى
+- Violence // فيها قوة أو تهديد بها
+= شعور طبيعي بعد موقف مزعج، ==بلا سلوك مؤذٍ==. الـ anger هو ==emotion==.
+Q C2 13 ~ For {two years} a patient has {resented and mistrusted} the ward staff. He has {never threatened or touched anyone}. This is best classed as:
++ A persistent attitude
+- A passing emotion // هذا anger، وهو قصير
+- A psychomotor state // هذا agitation
+- A harm-directed behavior // هذا aggression
+- A use of force or power // هذا violence
+= ==Resentment and suspicion== لمدة طويلة بلا سلوك عدواني هي ==hostility==، وطبيعتها ==attitude==.
+Q C2 6 ~ In the emergency department a patient {paces, shouts and cannot stay seated}. He has {not tried to harm anyone}. Which statement about his state is correct?
++ It may progress to aggression
+- It already counts as aggression // لا توجد نية أذى
+- It always ends in violence // قد يتطور، ولكن ليس دائمًا
+- It is a long-term attitude // هذا hostility
+- It is a calm form of anger // فيه حركة زائدة وتوتر داخلي
+= هذه ==agitation==. قد ==تسبق== الـ aggression، لكن الاثنين ليسا شيئًا واحدًا.
+Q M2 8 ~ A man humiliates his roommate every day to frighten him, but never touches him. This counts as aggression because he:
++ Intends psychological harm
+- Feels a normal human emotion // هذا وصف الـ anger، ولا يكفي
+- Shows restless motor activity // هذا وصف الـ agitation
+- Holds a silent negative attitude // هذا وصف الـ hostility
+- Causes an injury by accident // الـ aggression مقصود وليس صدفة
+= الـ aggression هو ==نية الأذى==، والأذى قد يكون ==نفسيًا== بلا لمس.
+Q M2 11 ~ A man points a knife at a shop worker and says he will use it. He leaves without touching anyone. The act is still violence because:
++ Threatened force is enough for the definition
+- Every loud argument is a form of violence // الجدال وحده لا يكفي
+- Strong anger alone meets the definition // الـ anger شعور وليس قوة
+- The worker has already been injured // لم يُصب أحد
+- Violence does not need to be intentional // التعريف يشترط الـ intentional use
+= التعريف يقول ==threatened or actual==، مع احتمال كبير للأذى.
+Q D1 15 ~ Which of the following necessarily involves an intention to cause harm?
++ Aggression
+- Anger // emotion بلا نية أذى
+- Hostility // attitude قد يبقى بلا فعل
+- Frustration // شعور عند منع الهدف
+- Irritability // صفة ترافق الـ agitation
+= في جدول المحاضرة: ==aggression = intended harm==. الثلاثة الأخرى: لا.
+N طبيعة الـ anger ; Emotion ; 15
+N طبيعة الـ hostility ; Attitude ; 15
+N طبيعة الـ agitation ; Behavioral/psychomotor state ; 15
+N الفرق بين aggression وviolence ; Violence = severe form with force or power ; 11-12
+# p2 | تصنيف الـ Aggression | 16-23
+~ ==Reactive== aggression is unplanned and emotional {17}
+~ ==Proactive== aggression is a tool to reach a goal {19}
+~ Rumors and exclusion = ==relational== aggression {22}
+~ Anonymous messages = ==indirect== aggression {22}
+~ Breaking furniture = ==object-directed== aggression {23}
+## ثلاث طرق للتصنيف {16}
+حسب ==motivation== (لماذا؟)، وحسب ==expression== (كيف؟)، وحسب ==direction== (ضد من؟).
+## لماذا؟ Reactive أم proactive {17-20}
+| الصفة | ==Reactive (impulsive)== | ==Proactive (instrumental)==
+| السبب | ردّ على ==provocation== أو frustration أو threat | الوصول إلى ==goal==: money, power, control
+| التخطيط | ==غير مخطط== وفوري | ==مخطط== أو مقصود
+| الـ emotional arousal | ==شديد== | ==قليل أو غائب==
+| صفة أخرى | قد يكون الـ ==impulse control== ضعيفًا | لا يحتاج إلى provocation
+| المثال | شتمه مريض فضربه ==فورًا== | يهدد شخصًا حتى ==يأخذ ماله==
+## كيف؟ الشكل {21-22}
+| الشكل | المعنى | أمثلة
+| ==Physical== | قوة جسدية | Hitting, kicking, pushing, biting
+| ==Verbal== | ==كلام منطوق== للتخويف أو الإيذاء | Shouting, threatening, insulting
+| ==Relational== | أذى عبر ==العلاقات أو الاستبعاد== | Harmful rumors, deliberate exclusion
+| ==Indirect== | أذى ==بلا مواجهة== الضحية | Anonymous messages تضر السمعة
+* الـ rumors قد تبدو relational وindirect معًا، لأن الشكلين يتداخلان. اتبع أمثلة المحاضرة: rumors أو exclusion = ==relational==. رسائل ==anonymous== = ==indirect==.
+## ضد من؟ الاتجاه {23}
+^ Other-directed ; شخص آخر ; bad ; مثل ضرب زميل.
+^ Self-directed ; النفس ; bad ; ومنه ==self-injurious behavior==.
+^ Object-directed ; الأشياء ; warn ; مثل ==تكسير الأثاث==.
+? Reactive = Reaction، أي ردّ سريع. Proactive = Plan، أي خطة وهدف.
+=> ردّ فوري مع anger = reactive. خطة وهدف بلا انفعال = proactive. ثم حدد الشكل والاتجاه.
+Q C2 17 ~ {Moments after being insulted}, a patient with {poor emotional control} punches the man beside him. He is {shaking with rage}. By motivation, this is:
++ Reactive aggression
+- Proactive aggression // مخطط ولهدف، وهنا ردّ فوري
+- Relational aggression // تصنيف حسب الشكل، ولا يوجد استبعاد أو rumors
+- Self-directed aggression // تصنيف حسب الاتجاه، وهو ضرب شخصًا آخر
+- Indirect aggression // الضحية أمامه مباشرة
+= ==Provocation ثم anger ثم فعل فوري== بلا خطة = ==reactive (impulsive)==.
+Q C2 19 ~ A man {watches a shop for a week}, then {calmly} threatens the owner until he hands over money. Which feature best characterizes this type of aggression?
++ It serves as a means to a goal
+- It answers a sudden provocation // هذه صفة الـ reactive
+- It results from intense arousal // هذه صفة الـ reactive، وهو هادئ
+- It reflects poor impulse control // هذه صفة الـ reactive، وهو خطط أسبوعًا
+- It targets property, not people // التهديد موجّه إلى صاحب المحل
+= ==خطة وهدوء وفائدة مادية== = ==proactive (instrumental)==.
+Q C2 22 ~ A group of students {openly leave one classmate out} of every outing and {break up her friendships}. By expression, this aggression is:
++ Relational
+- Physical // لا توجد قوة جسدية
+- Verbal // الأذى ليس شتمًا ولا صراخًا
+- Object-directed // لا يوجد تكسير أشياء
+- Self-directed // الأذى موجّه إلى غيرهم
+= ==Social exclusion== وإفساد العلاقات = ==relational aggression==.
+Q M2 22 ~ Someone sends anonymous messages that destroy a doctor's reputation. This is called indirect aggression because the sender:
++ Never confronts the victim
+- Has no wish to cause harm // الأذى مقصود
+- Uses spoken insults face to face // هذا verbal aggression
+- Reacts at once to a threat // هذا reactive aggression
+- Damages objects, not people // هذا object-directed aggression
+= الأذى يقع ==من بعيد==، والفاعل لا يواجه الضحية.
+Q C1 23 ~ During a family quarrel a young man {smashes a chair and a mirror}. He {does not touch anyone or himself}. By direction, his aggression is:
++ Object-directed
+- Other-directed // لم يؤذِ شخصًا آخر
+- Self-directed // لم يؤذِ نفسه
+- Relational // هذا تصنيف حسب الشكل، وهو عن العلاقات
+- Proactive // هذا تصنيف حسب الـ motivation
+= الهدف هو ==الأشياء==: breaking furniture = ==object-directed==.
+Q D2 16,17 ~ Dividing aggression into reactive and proactive types is a classification by:
++ Motivation
+- Expression // يعطي physical وverbal وrelational وindirect
+- Direction // يعطي self وother وobject
+- Severity // ليس من أسس التصنيف في المحاضرة
+- Duration // ليس من أسس التصنيف في المحاضرة
+= السؤال هنا ==لماذا== حدث الفعل: ردّ على provocation أم وسيلة إلى goal.
+N الاسم الآخر للـ reactive aggression ; Impulsive ; 17
+N الاسم الآخر للـ proactive aggression ; Instrumental ; 19
+N نشر rumors عن زميل ; Relational aggression ; 22
+N الأنواع الثلاثة حسب الـ direction ; Other-, self- and object-directed ; 23
+# p3 | نظريات الـ Aggression الخمس | 24-33
+~ Freud: aggression comes from ==Thanatos== {25}
+~ Frustration = a ==blocked goal== {27}
+~ Frustration makes aggression likelier, ==not certain== {29}
+~ ==Bandura==: observation, imitation, reinforcement {30}
+~ ==Hostile attribution bias== = ambiguous act seen as hostile {32}
+## النظريات في جدول {24-33}
+| النظرية | الفكرة | كلمة المفتاح
+| ==Instinct== (Freud) | دافع unconscious للتدمير، يتجه إلى ==الآخرين أو النفس== | ==Thanatos== (death instinct)
+| ==Frustration–aggression== | منع الوصول إلى الهدف يزيد ==احتمال== العدوان | ==Goal blockage==
+| ==Social learning== (Bandura) | العدوان ==يُتعلَّم== من الآخرين | Observation, imitation, ==reinforcement==
+| ==Cognitive== | تفسير خاطئ لأفعال الآخرين | ==Hostile attribution bias==
+| ==Biological== | Brain circuits, neurotransmitters, hormones, genetics, environment | Amygdala, PFC
+## Instinct theory {25-26}
+- ==Eros== = life instinct. ==Thanatos== = death instinct.
+- الـ psychological defenses تؤثر في طريقة ظهور الدافع.
+- أهميتها ==تاريخية==: صعبة الاختبار، و==بلا دليل علمي كافٍ==. حلّت محلها الـ biopsychosocial models.
+## Frustration–aggression: الخطوات {27-29}
+Goal ← شيء ==يمنع== الوصول إليه ← ==frustration== ← anger or arousal ← aggression ==إذا ساعدت عوامل أخرى==.
+العوامل الأخرى: صفات الشخص، وتعلّمه السابق، والموقف، وقدرته على ضبط نفسه. والنسخة المعدّلة تضيف ==socially learned cues==: إشارات تعلّمها الشخص تقول له إن العدوان مقبول هنا.
+## Social learning theory {30-31}
+| الآلية | ماذا يحدث
+| ==Observation== | يشاهد العدوان عند غيره
+| ==Imitation== | يكرر ما شاهده
+| ==Reinforcement== | العدوان أعطاه ==نتيجة يريدها==، فيكرره أكثر
+## Cognitive theory {32-33}
+موقف ==غامض== ← تفسير ← شعور ← سلوك. الـ ==hostile attribution bias== هو الميل إلى تفسير الموقف الغامض على أنه ==عداء مقصود==.
+^ الشخص A ; لا عدوان ; ok ; "He did not see me, so it was accidental".
+^ الشخص B ; قد يعتدي ; bad ; "He deliberately pushed me because he disrespects me".
+=> Freud = death instinct. هدف ممنوع = frustration. رأى فقلّد = Bandura. فسّر الصدفة عداءً = cognitive.
+Q C2 30 ~ A 7-year-old boy often {sees his father shout and hit} during arguments. He now {does the same} to his sister. Which theory best explains this?
++ Social learning theory
+- Instinct theory // دافع unconscious وليس تقليدًا
+- Frustration–aggression hypothesis // لا يوجد هدف ممنوع
+- Deindividuation // ضعف المسؤولية الشخصية داخل الحشد
+- Biological theory // لا توجد إشارة إلى الدماغ أو الجينات
+= ==Observation ثم imitation== = نظرية ==Bandura==.
+Q C2 32 ~ In a crowded corridor a stranger {accidentally brushes} a man's shoulder. The man thinks, {"He did that to insult me,"} and shouts at him. His thought is an example of:
++ Hostile attribution bias
+- Low frustration tolerance // ضعف تحمّل منع الهدف، وليس تفسيرًا
+- Observational learning // لم يقلد أحدًا
+- Goal blockage // لم يمنعه أحد من هدف
+- Positive reinforcement // لم يحصل على مكافأة
+= موقف ==غامض== فسّره على أنه ==عداء مقصود==.
+Q M2 27 ~ According to the frustration–aggression hypothesis, frustration develops when:
++ A desired goal is blocked
+- A violent model is copied // هذا social learning
+- A neutral act looks hostile // هذه cognitive theory
+- A death drive turns outward // هذه instinct theory
+- An attack brings a reward // هذا reinforcement
+= الـ frustration = ==منع الشخص من الوصول إلى هدف== يريده.
+Q C3 29 ~ Two men have waited {four hours} for the same delayed appointment. Both are frustrated. One {shouts at the staff}; the other {reads quietly}. Which statement explains this best?
++ Frustration makes aggression likelier, not certain
+- Frustration always ends in some act of aggression // الرجل الثاني لم يعتدِ
+- Frustration is unrelated to aggression // الفرضية تربط بينهما
+- Frustration is felt only by people who are aggressive // الاثنان شعرا بالـ frustration
+- Aggression needs no trigger of any kind // التأخير هو المثير هنا
+= الـ frustration ==تزيد الاحتمال ولا تجعل العدوان حتميًا==. الباقي يعتمد على الشخص وتعلّمه والموقف.
+Q D1 25 ~ Freud related aggressive impulses to which concept?
++ Thanatos
+- Eros // هو life instinct
+- Reinforcement // من نظرية Bandura
+- Attribution // من الـ cognitive theory
+- Goal blockage // من فرضية الـ frustration
+= ==Thanatos== هو الـ ==death instinct==، دافع تدميري unconscious.
+Q C2 30 ~ Each time a boy pushes his brother, he {gets the toy he wants}. He now {pushes more often}. Which mechanism of social learning theory keeps this behavior going?
++ Reinforcement
+- Observation // مشاهدة عدوان شخص آخر
+- Imitation // تكرار ما شاهده عند غيره
+- Hostile attribution // تفسير موقف غامض، وليس من هذه النظرية
+- Emotional arousal // خطوة في فرضية الـ frustration
+= السلوك أعطى ==نتيجة مرغوبة==، فزاد تكراره.
+N صاحب الـ social learning theory ; Albert Bandura ; 30
+N آليات الـ social learning الثلاث ; Observation, imitation, reinforcement ; 30
+N الـ life instinct عند Freud ; Eros ; 26
+N تفسير موقف غامض على أنه عداء ; Hostile attribution bias ; 32
+N النسخة المعدّلة من frustration–aggression تضيف ; Socially learned cues ; 28
+# p4 | الدماغ وعوامل الخطر | 34-43
+~ ==Amygdala== = threat detection, bottom-up drive {35, 39}
+~ ==Prefrontal cortex== = top-down brake {37, 39}
+~ ==PAG== in the midbrain organizes defensive acts {38}
+~ ==Low serotonin== is linked to more aggression {35}
+~ Aggression is ==multifactorial==: biopsychosocial model {40}
+## أربع مناطق في الدماغ {34-38}
+| المنطقة | دورها في الـ aggression
+| ==Amygdala== | تكشف ==threat== وتولّد الخوف والغضب
+| ==Hypothalamus== | دور ==regulatory==: autonomic and hormonal responses. تنبيهه بالكهرباء يسبب العدوان، وفيه receptors للـ ==serotonin== والـ ==vasopressin==
+| ==Prefrontal cortex (PFC)== | Judgment, planning, ==impulse control==: يمنع الفعل غير المناسب
+| ==Periaqueductal gray (PAG)== | في الـ ==midbrain==: defensive motor behavior, autonomic reactions, ==pain modulation==
+الـ aggression ==لا يأتي من منطقة واحدة==. المسار: threat ← amygdala ← hypothalamus ← PAG، والـ PFC يكبح الـ amygdala والـ hypothalamus.
+## ميزان الـ amygdala والـ PFC {39}
+^ PFC قوي ; خطر أقل ; ok ; ==Top-down control==: ينظم الانفعال ويمنع الاندفاع.
+^ Amygdala نشطة وPFC ضعيف ; خطر أعلى ; bad ; ==Bottom-up drive== يغلب، فيحدث الانفجار عند stress أو provocation.
+* السلايد 36 يقول إن stimulation الـ amygdala يزيد العدوان والـ lesion يقلله، ثم يذكر دراسة على الفئران زاد فيها العدوان بعد التلف. القاعدة العامة هي الجملة الأولى. في الامتحان اختر: ==stimulation تزيد، وlesion تقلل==.
+## الكيمياء {35}
+| المادة | التغير المرتبط بعدوان أكثر
+| ==Serotonin== | ==يقل==، فيضعف الكبح
+| Dopamine, norepinephrine | يزيدان
+| ==Testosterone== | يزيد
+| Cortisol | يرتفع مع الـ stress
+ومن الجينات: variants في ==MAOA== gene.
+## عوامل الخطر: biopsychosocial model {40-43}
+| Biological | Psychological | Social and environmental
+| Genetic predisposition | Poor ==impulse control== | Childhood ==abuse and neglect==
+| ==Frontal brain injury== | Emotional dysregulation | Domestic and community violence
+| Neurodevelopmental, neurological disorders | Low ==frustration tolerance== | Peer pressure, bullying
+| ==Intoxication and withdrawal== | ==Hostile attribution bias== | Family conflict, social deprivation
+| ==Sleep deprivation== | Difficulty tolerating rejection | ==Access to weapons==
+| Endocrine, metabolic abnormalities | Childhood ==trauma==, maladaptive coping | Unemployment, socioeconomic stress
+* تجربة الطفولة موجودة في قائمتين: كلمة ==trauma== في الـ psychological، وكلمتا ==abuse and neglect== في الـ social. انتبه إلى الكلمة المكتوبة في الخيار.
+=> الـ amygdala تدفع والـ PFC يكبح. Serotonin قليل = كبح أضعف. والسبب غالبًا أكثر من عامل واحد: biological وpsychological وsocial.
+Q C2 37,41 ~ After a car accident with {frontal lobe damage}, a once gentle man {hits people over small annoyances}. Which function has he mainly lost?
++ Inhibition of impulses
+- Detection of threat // وظيفة الـ amygdala، وهو ما زال ينفعل
+- Modulation of pain // وظيفة الـ PAG
+- Release of hormones // عن طريق الـ hypothalamus
+- Defensive motor reactions // ينظمها الـ PAG
+= الـ ==PFC== هو الذي ==يكبح== الفعل غير المناسب. تلفه يضعف الـ impulse control.
+Q M2 39 ~ Which combination carries the highest risk of an aggressive outburst?
++ High amygdala reactivity, low prefrontal control
+- High amygdala reactivity, high prefrontal control // الـ PFC القوي ما زال يكبح
+- Low amygdala reactivity, high prefrontal control // أقل خطر
+- Low amygdala reactivity, low prefrontal control // الكبح ضعيف، لكن الدفع ضعيف أيضًا
+- Normal amygdala reactivity, high prefrontal control // الكبح جيد
+= الخطر أعلى عندما ==يغلب الـ bottom-up drive== على ==الـ top-down control==.
+Q D2 38 ~ Which midbrain structure organizes defensive motor behavior and also modulates pain?
++ Periaqueductal gray
+- Amygdala // تكشف الـ threat، وليست في الـ midbrain
+- Hypothalamus // استجابات autonomic وhormonal
+- Prefrontal cortex // يكبح الاندفاع
+- Hippocampus // للذاكرة، وليس من المناطق المذكورة هنا
+= الـ ==PAG== في الـ ==midbrain== يربط الـ threat بالسلوك الدفاعي، وله دور في الـ ==pain==.
+Q D2 35 ~ Which chemical change is linked to increased aggression?
++ Low serotonin
+- High serotonin // الـ serotonin يدعم الكبح
+- Low dopamine // المرتبط بالعدوان هو زيادته
+- Low norepinephrine // المرتبط بالعدوان هو زيادته
+- Low testosterone // المرتبط بالعدوان هو زيادته
+= نقص الـ ==serotonin== يعني ==reduced inhibition==.
+Q C3 40 ~ A violent young man carries a {MAOA gene variant}, has {poor coping skills} and lives with {domestic violence}. Which framework explains his aggression most completely?
++ Biopsychosocial model
+- Instinct theory // دافع unconscious واحد
+- Social learning theory // تشرح التقليد ولا تشرح الجين
+- Frustration–aggression hypothesis // تشرح منع الهدف فقط
+- Cognitive theory // تشرح التفسير الخاطئ فقط
+= عنده عامل ==biological== وعامل ==psychological== وعامل ==social== معًا.
+Q X2 42,43 ~ Social and environmental risk factors for aggression include all of the following EXCEPT:
++ Emotional dysregulation
+- Bullying // عامل اجتماعي مذكور
+- Access to weapons // عامل بيئي مذكور
+- Unemployment // عامل اجتماعي مذكور
+- Peer pressure // عامل اجتماعي مذكور
+= الـ ==emotional dysregulation== عامل ==psychological==.
+N Bottom-up drive ; Amygdala ; 39
+N Top-down control ; Prefrontal cortex ; 39
+N مكان الـ PAG ; Midbrain ; 38
+N receptors الـ hypothalamus المرتبطة بالـ aggression ; Serotonin and vasopressin ; 36
+N الـ sleep deprivation: أي نوع من عوامل الخطر؟ ; Biological ; 41

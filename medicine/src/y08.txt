@@ -1,0 +1,265 @@
+@ y08 | Psychology of Personality | النظريات التي تفسّر الشخصية | self
+> 3 أجزاء: معنى الـ personality ونظرية Freud، ثم الـ traits والـ Big Five، ثم الـ behavioral والـ social-cognitive والـ humanistic theories.
+# p1 | Personality وFreud | 3-13
+~ ==Temperament== is biological and appears early {6}
+~ ==Character== = moral and ethical qualities {6}
+~ Id = ==pleasure principle==, present from birth {11}
+~ Ego = ==reality principle==, can delay gratification {12}
+~ Superego = ==conscience and ideals==, may cause guilt {13}
+## ما هي الـ personality؟ {3-5}
+هي أنماط ==ثابتة نسبيًا== من الأفكار والمشاعر والدوافع والسلوك، تميّز الشخص عن غيره.
+^ Nature ; ما نولد به ; n ; تأثير ==genetic وbiological==.
+^ Nurture ; ما نعيشه ; n ; تأثير ==environmental وsocial وdevelopmental==.
+| ما يصنع شخصية البالغ | أمثلة
+| Biological factors | Genes, brain development, innate temperament
+| Family upbringing and childhood | Parenting style, attachment, trauma
+| Culture and social environment | Values, social norms, peers
+| Historical period and life events | War, economic change, illness, loss
+لا يوجد عامل واحد يحدد الشخصية. العوامل كلها ==تتفاعل==.
+## ثلاث كلمات متشابهة {6}
+| الكلمة | المعنى | أمثلة
+| ==Personality== | النمط ==الكامل== من الأفكار والمشاعر والسلوك | كل ما يميّز الشخص
+| ==Character== | الصفات ==الأخلاقية==: هل السلوك صحيح أم خطأ؟ | Honesty, integrity, fairness, responsibility
+| ==Temperament== | استجابة عاطفية وسلوكية ==بيولوجية تظهر مبكرًا== | Irritability, activity level, adaptability, behavioral inhibition
+! Personality = ==temperament + character + experiences==.
+## Freud: psychodynamic theory {7, 9}
+يرى ==Sigmund Freud== أن الشخصية تتأثر بثلاثة أشياء: ==unconscious processes== وearly childhood experiences وinternal conflicts.
+* slide 7 يذكر ست نظريات، لكن الـ biological and evolutionary approaches ليس لها شرح في المحاضرة. يكفي أن تعرف أنها واحدة من الست.
+## Id وEgo وSuperego {10-13}
+| السؤال | ==Id== | ==Ego== | ==Superego==
+| ما هو؟ | Primitive drives and impulses | يوازن بين الـ id والـ superego والواقع | Internalized moral standards
+| بماذا يعمل؟ | ==Pleasure principle== | ==Reality principle== | ==Conscience and ideals==
+| كيف يظهر؟ | موجود ==منذ الولادة== | يتطور ليتعامل مع الواقع | يتكون من ==التربية والـ socialization==
+| ماذا يفعل؟ | يطلب المتعة فورًا | يؤجل ويفكر ويحل المشكلة | يحكم على السلوك، وقد يسبب ==guilt==
+| أنت في diet وأمامك cake | "كُلها الآن" | "آكل قطعة صغيرة ثم أكمل الـ diet" | "لا تأكلها، هذا ضد هدفك"
+الـ id ==كله unconscious==، ولا يهتم بالقواعد ولا بالعواقب.
+? الـ id يقول "أريد الآن"، والـ superego يقول "هذا خطأ"، والـ ego يقول "ما الحل الواقعي؟"
+! من يؤجل رغبته بسبب ==الظروف== يستعمل الـ ego. ومن يمتنع بسبب ==الأخلاق== يستعمل الـ superego.
+=> الـ temperament يولد معك، والـ character أخلاقك. والـ id للمتعة، والـ ego للواقع، والـ superego للضمير.
+Q C2 11 ~ A man at a wedding sees the cake and thinks, "I want it now." He {takes a piece before the couple has cut it} and {does not care what the guests think}. Which part of his mind is in control?
++ Id
+- Ego // كان سيؤجل وينتظر الوقت المناسب
+- Superego // كان سيقول إن هذا خطأ
+- Character // الصفات الأخلاقية، وليس من أجزاء Freud
+- Temperament // استجابة بيولوجية مبكرة، وليس من أجزاء Freud
+= ==متعة فورية== بلا اهتمام بالقواعد = ==id==.
+Q C2 13 ~ A cashier gives a girl {too much change}. She could keep it, but she {feels guilty} and returns the money. In Freud's theory, her guilt comes from the:
++ Superego
+- Id // يطلب المتعة ولا يهتم بالقواعد
+- Ego // يتعامل مع الواقع ولا يمثل الضمير
+- Pleasure principle // قاعدة الـ id
+- Reality principle // قاعدة الـ ego
+= الـ ==guilt== عند مخالفة القيم الأخلاقية يأتي من الـ ==superego==.
+Q C2 12 ~ A {hungry} surgeon decides to {finish the operation first and eat afterwards}. Her behavior follows the:
++ Reality principle
+- Pleasure principle // قاعدة الـ id: أشبع الرغبة فورًا
+- Principle of conditioning // من behavioral theory
+- Principle of congruence // من نظرية Rogers
+- Hierarchy of traits // ليس من نظرية Freud
+= ==تأجيل الرغبة== حسب الظروف = عمل الـ ego حسب الـ ==reality principle==.
+Q C2 6 ~ From her {first weeks of life}, a baby has been {very active} and has {cried at every small noise}, as her father did. These features describe her:
++ Temperament
+- Character // صفات أخلاقية مثل honesty
+- Superego // يتكون لاحقًا من التربية
+- Conscience // جزء من الـ superego
+- Ideal self // ما يريد الشخص أن يصبح عليه
+= صفات ==بيولوجية تظهر مبكرًا== = ==temperament==.
+Q D1 6 ~ Which term refers to the moral and ethical qualities of a person?
++ Character
+- Temperament // استجابة بيولوجية تظهر مبكرًا
+- Personality // النمط الكامل، وليس الأخلاق وحدها
+- Nature // العوامل الوراثية والبيولوجية
+- Ego // الجزء الذي يتعامل مع الواقع
+= ==Character== = أخلاق الشخص، مثل honesty وfairness.
+Q M2 13 ~ The superego is formed mainly through:
++ Upbringing and socialization
+- Genetic and biological inheritance // هذا أساس الـ temperament
+- Primitive drives present from birth // هذا هو الـ id
+- Practice in solving real problems // هذا من عمل الـ ego
+- Chance and other outside forces // هذا من external locus of control
+= الطفل يأخذ القيم من ==التربية والمجتمع== فتصبح جزءًا منه.
+Q X2 11 ~ According to Freud, all of the following are features of the id EXCEPT:
++ It postpones satisfaction
+- It is present from birth // من صفات الـ id
+- It is entirely unconscious // من صفات الـ id
+- It follows the pleasure principle // من صفات الـ id
+- It takes no account of social rules // من صفات الـ id
+= ==التأجيل== من عمل الـ ==ego==، أما الـ id فيطلب المتعة فورًا.
+N الجزء الذي يعمل بالـ pleasure principle ; Id ; 11
+N الجزء الذي يعمل بالـ reality principle ; Ego ; 12
+N الجزء الذي يسبب guilt ; Superego ; 13
+N Character أم temperament: أيهما أخلاقي؟ ; Character ; 6
+N معادلة الـ personality ; Temperament + character + experiences ; 6
+# p2 | Trait theory وBig Five | 14-27
+~ A ==cardinal== trait rules almost the whole life {16}
+~ ==Secondary== traits appear only in some situations {16}
+~ The Big Five = ==OCEAN== {17}
+~ Everyone has ==all five== traits, in different degrees {17}
+~ Low extraversion = ==introversion== {22}
+## ما هو الـ trait؟ {14}
+صفة ==ثابتة نسبيًا== تؤثر في تفكير الشخص وشعوره وسلوكه في ==مواقف مختلفة==. مثل sociability وimpulsivity وemotional stability.
+هدف الـ trait theories هو ==تحديد هذه الصفات وقياسها==.
+## Gordon Allport {15-16}
+يرى ==Allport== أن كل شخص ==unique==، ويقسّم الـ traits إلى ثلاثة أنواع.
+| النوع | المعنى | مثال
+| ==Cardinal== | صفة واحدة ==تسيطر على الحياة كلها تقريبًا== | شخص تحكم حياته رغبة شديدة في الـ power
+| ==Central== | الصفات الرئيسية التي ==نصف بها الشخص عادة== | Honesty, kindness, sociability, reliability
+| ==Secondary== | صفة تظهر في ==ظروف معينة فقط== | شخص هادئ عادة، لكنه يقلق قبل الـ public speaking
+## Big Five (Five-Factor Model) {17-27}
+من أكثر النماذج قبولًا لوصف الشخصية ==الطبيعية==. الاختصار ==OCEAN==.
+| الصفة | إذا كانت عالية | إذا كانت منخفضة
+| ==O== Openness to experience | Curious, imaginative, creative | يفضّل الطرق المألوفة
+| ==C== Conscientiousness | Organized, responsible, disciplined | يؤجل عمله ويتأخر عن المواعيد
+| ==E== Extraversion | Sociable, talkative, energetic, assertive | ==Introversion==: هادئ، يفضّل العمل وحده أو مع مجموعة صغيرة
+| ==A== Agreeableness | Kind, cooperative, empathetic, trusting | Competitive, skeptical, confrontational
+| ==N== Neuroticism | Anxious, worried, easily stressed | Calm, emotionally stable
+كل شخص لديه ==الصفات الخمس كلها==. الفرق بين الناس في ==درجة== كل صفة.
+## أمثلة المحاضرة {18, 20, 22, 24, 26}
+- طبيب يقرأ عن علاج جديد بفضول = ==high openness==.
+- طالب يضع جدولًا للدراسة ويسلّم واجباته في الموعد = ==high conscientiousness==.
+- طالب يبدأ الحديث ويرتاح مع أشخاص جدد = ==high extraversion==.
+- طبيب يستمع بصبر ويتعاطف مع المريض = ==high agreeableness==.
+- مريض ينتظر الفحص ويتخيل أسوأ نتيجة = ==high neuroticism==.
+! لا تخلط: قليل الكلام = ==low extraversion==. قليل التعاطف = ==low agreeableness==. كثير القلق = ==high neuroticism==.
+=> Allport: صفة للحياة كلها، أو صفات عامة، أو صفة لموقف معين. والـ Big Five = OCEAN، وكلنا نملك الخمس بدرجات مختلفة.
+Q D1 16 ~ In Allport's theory, a trait that dominates almost every part of a person's life is called:
++ Cardinal
+- Central // الصفات الرئيسية التي نصف بها الشخص عادة
+- Secondary // تظهر في ظروف معينة فقط
+- Neurotic // من الـ Big Five
+- Temperamental // عن الـ temperament البيولوجي
+= ==Cardinal trait== تسيطر على حياة الشخص كلها تقريبًا.
+Q C2 16 ~ A {normally calm} teacher becomes anxious {only when she has to speak on television}. In Allport's classification, this anxiety is a:
++ Secondary trait
+- Cardinal trait // تسيطر على الحياة كلها
+- Central trait // تصف الشخص عادة، وهي هادئة عادة
+- Big Five dimension // نموذج آخر غير Allport
+- Moral quality // هذا الـ character
+= صفة تظهر في ==ظرف معين فقط== = ==secondary trait==.
+Q C2 18 ~ An engineer {enjoys unusual ideas}, {paints in his free time} and {travels to places he knows nothing about}. Which Big Five feature stands out?
++ High openness
+- High extraversion // كثير الكلام ويحب صحبة الناس
+- High conscientiousness // منظم وملتزم
+- High agreeableness // لطيف ومتعاون
+- High neuroticism // كثير القلق
+= ==فضول وخيال وتجارب جديدة== = ==high openness to experience==.
+Q C2 20 ~ A cheerful student has many friends and wants to pass. He {puts off studying}, {hands in work late} and {cannot find his notes}. This describes:
++ Low conscientiousness
+- Low extraversion // لديه أصدقاء كثيرون
+- Low agreeableness // لا توجد قلة تعاطف أو جدال
+- High neuroticism // مرح ولا يقلق
+- High openness // لا يوجد ما يدل على فضول أو خيال
+= ==تأجيل وتأخير وقلة تنظيم== = ==low conscientiousness==.
+Q C3 22 ~ A student is {calm}, {kind} to everyone and well prepared. In group work she {listens more than she speaks}, and she {prefers to study alone}. Compared with her classmates she has:
++ Low extraversion
+- Low agreeableness // هي لطيفة مع الجميع
+- High neuroticism // هي هادئة
+- High extraversion // العكس: هي قليلة الكلام وتفضّل الوحدة
+- Low openness // لا يوجد ما يدل على رفض الأفكار الجديدة
+= قليلة الكلام وتفضّل العمل وحدها = ==low extraversion (introversion)==، وهذا لا يعني قلة لطف أو قلقًا.
+Q C2 26 ~ While waiting for a scan, a man {imagines the worst result} again and again and {cannot control his fear}. His brother had the same scan and stayed calm. The patient probably has:
++ High neuroticism
+- Low agreeableness // قلة تعاطف أو جدال مع الآخرين
+- Low extraversion // قلة كلام وحب العمل وحده
+- High conscientiousness // تنظيم والتزام
+- High agreeableness // تعاطف وتعاون مع الآخرين
+= ==قلق شديد واستجابة قوية للـ stress== = ==high neuroticism==.
+Q M2 17 ~ According to the Big Five model, people differ from one another in:
++ How strongly each trait is expressed
+- Which of the five traits they possess // كل شخص لديه الخمس كلها
+- How many traits rule their whole life // هذا قريب من cardinal traits عند Allport
+- Whether their traits are right or wrong // الحكم الأخلاقي من الـ character
+- How well their ego controls their id // هذا من نظرية Freud
+= الجميع لديهم ==الصفات الخمس==، والفرق في ==الدرجة==.
+N حروف OCEAN ; Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism ; 17
+N صفة تظهر في ظروف معينة فقط ; Secondary trait ; 16
+N Honesty وkindness عند Allport ; Central traits ; 16
+N طبيب صبور ومتعاطف ومتعاون ; High agreeableness ; 24
+N الاسم الآخر للـ low extraversion ; Introversion ; 22
+# p3 | Behavioral وSocial-cognitive وHumanistic | 28-33
+~ ==Rotter==: locus of control {30}
+~ ==Bandura==: person, behavior and environment interact {29}
+~ ==Self-efficacy== = "I can do this task" {30}
+~ ==Incongruence==: actual self is far from ideal self {32}
+~ ==Maslow== and ==Rogers==: humanistic theory {31}
+## Behavioral theory {28}
+أهم الأسماء ==Watson== و==Skinner==. السلوك يتكون بالـ ==learning== من البيئة، والشخصية في جزء منها ==أنماط سلوك متعلَّمة==.
+^ Classical conditioning ; Pavlov ; n ; يرتبط neutral stimulus بـ stimulus آخر يسبب response طبيعيًا.
+^ Operant conditioning ; Skinner ; n ; يتأثر السلوك بـ ==consequences==.
+## Social-cognitive theory {29}
+أهم الأسماء ==Bandura== و==Rotter==. تهتم بالتفاعل بين ==personal factors وbehavior وenvironment==.
+الـ ==reciprocal determinism== (Bandura): كل واحد من الثلاثة ==يؤثر في الآخر ويتأثر به==.
+مثال: ثقة الطالب بكلامه قليلة ← يتجنب المرضى ← يتدرب أقل ← تقل ثقته أكثر.
+## Self-efficacy وLocus of control {30}
+| المفهوم | السؤال | مثال
+| ==Self-efficacy== | هل ==أقدر== على هذه المهمة؟ | "أستطيع أن أنجح في الـ venepuncture"
+| ==Internal locus of control== | هل النتيجة من ==أفعالي==؟ نعم | "إذا درست بطريقة أفضل تحسنت درجتي"
+| ==External locus of control== | هل النتيجة من ==قوى خارجية==؟ نعم | "درجتي تعتمد على الحظ فقط"
+- من عنده high self-efficacy يجرّب المهمة ويستمر رغم الصعوبة.
+- الـ locus of control من أفكار ==Julian Rotter==. لا يوجد نوع ==صحي دائمًا==، فالأمر يعتمد على قدرة الشخص الحقيقية على التحكم في الموقف.
+! الـ self-efficacy عن ==قدرتي على مهمة==. والـ locus of control عن ==سبب النتيجة==.
+## Humanistic theory وMaslow {31}
+تهتم بالـ ==personal growth== والـ ==free will== والتجربة الذاتية وتطوير قدرات الإنسان. أهم الأسماء ==Maslow== و==Rogers==.
+عند ==Maslow== للحاجات مستويات. مريض بلا بيت وبلا طعام كافٍ يصعب عليه أن يفكر في تطوير نفسه، لأن ==حاجات البقاء لم تتحقق بعد==.
+## Carl Rogers {32-33}
+- ==Actual self (self-image)==: كيف أرى نفسي الآن.
+- ==Ideal self==: كيف أريد أن أصبح.
+^ Congruence ; قريبان ; ok ; الـ actual self ==يشبه== الـ ideal self، فيسهل الـ self-actualization.
+^ Incongruence ; بعيدان ; bad ; ==فرق كبير== بينهما، وقد يسبب ==psychological distress==.
+الشروط الثلاثة للعلاج عند Rogers: ==empathy== و==unconditional positive regard== و==congruence or genuineness==. المريض الذي يشعر بالقبول والفهم يتكلم بسهولة أكبر عن مشاعره.
+? كلمة congruence لها معنيان هنا: عند المريض = الـ actual self قريب من الـ ideal self، وعند المعالج = ==الصدق== (genuineness).
+=> أقدر على المهمة = self-efficacy. النتيجة بيدي أو بيد غيري = locus of control. فجوة بين الواقع والمثال = incongruence.
+Q C3 30 ~ Two nurses have the {same training}. One is {sure that she is able to place a cannula}, so she tries and {keeps going after a failed attempt}. The other refuses to try. The first nurse has higher:
++ Self-efficacy
+- Internal locus of control // عن سبب النتائج، لا عن القدرة على مهمة معينة
+- Neuroticism // قلق زائد، وهي هنا واثقة
+- Agreeableness // لطف وتعاون مع الناس
+- Introversion // قلة كلام وحب العمل وحده
+= الإيمان ==بالقدرة على مهمة معينة== = ==self-efficacy==.
+Q C2 30 ~ A man with diabetes says, "{My blood sugar is a matter of luck}. {What I eat makes no difference} to it." His belief shows:
++ External locus of control
+- Internal locus of control // كان سيقول إن أفعاله تغيّر النتيجة
+- Congruence of the self // الـ actual self قريب من الـ ideal self
+- Reciprocal determinism // تفاعل الشخص والسلوك والبيئة
+- Classical conditioning // ارتباط stimulus بآخر
+= يرى أن النتيجة من ==قوى خارجية== مثل الحظ = ==external locus of control==.
+Q C2 29 ~ A student {doubts his speaking skills}, so he {avoids talking to patients}. He {gets less practice}, and his {doubts grow}. Which concept best explains this cycle?
++ Reciprocal determinism
+- Locus of control // عن سبب النتائج فقط
+- Incongruence // فرق بين الـ actual self والـ ideal self
+- Classical conditioning // ارتباط stimulus بآخر
+- Hierarchy of needs // مستويات الحاجات عند Maslow
+= ==الفكرة والسلوك والبيئة== يؤثر كل منها في الآخر = ==reciprocal determinism==.
+Q C2 32 ~ A woman {longs to be a confident leader} but {sees herself as weak and unimportant}. This {wide gap} makes her unhappy. Rogers would call it:
++ Incongruence
+- Genuineness // صدق المعالج مع المريض
+- External locus of control // من نظرية Rotter
+- A superego conflict // من نظرية Freud
+- Self-actualization // تحقيق قدرات الإنسان
+= ==فرق كبير== بين الـ actual self والـ ideal self = ==incongruence==.
+Q M2 31 ~ A {homeless and hungry} man shows no interest in a training course. Maslow's theory explains this by saying that:
++ His survival needs are still unmet
+- His superego is too strict // تفسير Freud
+- His ideal self is out of reach // تفسير Rogers
+- His locus of control is external // تفسير Rotter
+- His behavior was never rewarded // تفسير Skinner
+= عند ==Maslow== يصعب التفكير في التطور قبل تحقيق ==حاجات البقاء==.
+Q D2 28 ~ How does behavioral theory explain personality?
++ As partly a set of learned patterns
+- As the result of unconscious conflict // نظرية Freud
+- As a group of stable, measurable traits // الـ trait theories
+- As growth toward one's full potential // الـ humanistic theory
+- As a balance of id, ego and superego // نظرية Freud
+= السلوك ==يُتعلَّم من البيئة==، والشخصية في جزء منها أنماط متعلَّمة.
+Q D1 30 ~ The concept of locus of control is associated with:
++ Rotter
+- Bandura // reciprocal determinism
+- Rogers // actual self وideal self
+- Skinner // operant conditioning
+- Allport // cardinal وcentral وsecondary traits
+= ==Julian Rotter== = ==locus of control==.
+N "أستطيع أن أنجح في هذه المهمة" ; Self-efficacy ; 30
+N "درجتي تعتمد على الحظ" ; External locus of control ; 30
+N الشخص والسلوك والبيئة يؤثر كل منها في الآخر ; Reciprocal determinism (Bandura) ; 29
+N شروط العلاج الثلاثة عند Rogers ; Empathy, unconditional positive regard, genuineness ; 32
+N صاحبا الـ humanistic theory ; Maslow and Rogers ; 31

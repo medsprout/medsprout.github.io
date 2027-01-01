@@ -1,0 +1,240 @@
+@ m03 | General Physical Examination | من أول 60 ثانية إلى ربط العلامات | int
+> 3 أجزاء: أول 60 ثانية والـ baseline vitals، ثم pallor وjaundice وcyanosis وedema، ثم clubbing وlymph nodes وربط العلامات. هذه المحاضرة تكمل محاضرة General Examination.
+# p1 | أول 60 ثانية والـ baseline vitals | 3-7
+~ First minute: ==greet, explain, sterilize, assess pain== {5}
+~ General exam is ==primary==, systemic exam ==secondary== {4}
+~ Bedside survey: ==patient, apparatus, surroundings== {6}
+~ Baseline respiratory rate: ==16 breaths/min== {7}
+~ Pathway B starts at the ==face== and goes down {7}
+## معادلة الـ diagnosis {4}
+| الخطوة | دورها
+| Comprehensive history | البداية
+| General exam | ==primary==
+| Systemic exam | ==secondary==
+| Targeted investigations | آخر خطوة، حسب ما وجدت في الفحص
+! الـ ==general examination== يعطيك قيمة تشخيصية أسرع من الـ systemic examination وحده.
+## أول 60 ثانية {5}
+| الخطوة | ماذا تفعل
+| 1. Greet | عرّف بنفسك، واكسب ==rapport== المريض وأقاربه
+| 2. Explain | اشرح خطوات الفحص بوضوح
+| 3. Sterilize | ==Hand hygiene== إلزامية: washing, sanitizing, gloves
+| 4. Assess pain | اسأل عن ==location and severity== قبل أي لمس
+## الـ bedside radar: ثلاث دوائر {6}
+^ The patient state ; الدائرة الداخلية ; ok ; Age, gender, facies، ==GCS==، إصابة ظاهرة، eye contact، wheeze أو cough، والوضعية في السرير.
+^ The apparatus ; الدائرة الوسطى ; n ; ==Oxygen==، وlife support، و==IV lines==.
+^ The surroundings ; الدائرة الخارجية ; n ; ==Medications== على الطاولة، وmonitors، و==nebulizer==.
+## طريقان للفحص {7}
+^ Pathway A ; يبدأ من اليد ; ok ; ==Hand → pulse → BP → face → neck → chest → abdomen → lower limbs==
+^ Pathway B ; يبدأ من الوجه ; n ; من الـ ==face== نزولًا إلى الـ limbs.
+في الطريقين: إما أن تصف ما تجده ==أثناء الفحص==، أو تفحص بصمت ثم ==تلخّص كل شيء في النهاية==.
+## الـ baseline vitals {7}
+| القياس | القيمة في السلايد
+| Temperature | ==37.1 °C==
+| Pulse | ==72 bpm==
+| Blood pressure | ==120/80 mmHg==
+| Respiratory rate | ==16 breaths/min==
+| SpO2 | ==98%==
+=> سلّم، اشرح، عقّم، اسأل عن الألم. ثم انظر من المريض إلى ما حوله، وابدأ الفحص.
+Q D2 5 ~ In the "first 60 seconds" protocol, which step comes directly before hand hygiene?
++ Explaining the examination
+- Asking about pain and its severity // الخطوة الرابعة، بعد الـ hand hygiene
+- Greeting the patient's relatives // الخطوة الأولى
+- Measuring the blood pressure // من الفحص نفسه، بعد الدقيقة الأولى
+- Inspecting the nails // من الفحص نفسه، بعد الدقيقة الأولى
+= الترتيب: ==greet, explain, sterilize, assess pain==.
+Q C2 6 ~ During the bedside survey a student notes an {IV line} and an {oxygen mask} on the patient. To which ring do they belong?
++ The apparatus
+- The surroundings // الأدوية على الطاولة والـ monitors والـ nebulizer
+- The patient state // العمر والـ GCS والوضعية
+- The baseline vitals // أرقام نقيسها
+- The family history // أسئلة عن الأقارب
+= ==Oxygen, life support, IV lines== = الـ ==apparatus==.
+Q D2 6 ~ Which observation belongs to the "patient state" ring of the bedside survey?
++ Level of consciousness
+- A running nebulizer // من الـ surroundings
+- An active monitor // من الـ surroundings
+- An IV infusion // من الـ apparatus
+- Medications on the table // من الـ surroundings
+= الدائرة الداخلية تصف المريض نفسه، ومنها الـ ==GCS / level of consciousness==.
+Q C2 7 ~ A doctor follows Pathway A and has just {measured the blood pressure}. What does he examine next?
++ Face
+- Neck // بعد الـ face
+- Pulse // قبل الـ BP
+- Abdomen // بعد الـ chest
+- Lower limbs // آخر خطوة
+= Pathway A: ==hand → pulse → BP → face==، ثم نزولًا.
+Q D2 4 ~ In the "diagnostic paradigm" of the lecture, the systemic examination is:
++ Secondary to the general examination
+- The step that comes before the history // الـ history هي البداية
+- A replacement for targeted investigations // لكل خطوة دورها
+- The primary part of the physical examination // الـ primary هو الـ general
+- Unnecessary if the vital signs are normal // لم تقل المحاضرة ذلك
+= الـ general exam ==primary==، والـ systemic exam ==secondary==.
+Q X2 7 ~ Which reading differs from the baseline vital signs shown in the lecture? All are baseline values EXCEPT:
++ Respiratory rate of 28 breaths/min
+- Temperature of 37.1 °C // من القيم المكتوبة
+- Pulse of 72 bpm // من القيم المكتوبة
+- Blood pressure of 120/80 mmHg // من القيم المكتوبة
+- Oxygen saturation of 98% // من القيم المكتوبة
+= الـ respiratory rate المكتوب هو ==16 breaths/min==. الرقم 28 يعني tachypnoea.
+N الخطوات الأربع في أول 60 ثانية ; Greet, explain, sterilize, assess pain ; 5
+N الدوائر الثلاث في الـ bedside survey ; Patient state, apparatus, surroundings ; 6
+N الـ respiratory rate المكتوب في السلايد ; 16 breaths/min ; 7
+N الـ SpO2 المكتوب في السلايد ; 98% ; 7
+# p2 | Pallor وJaundice وCyanosis وEdema | 8-13
+~ ==Scleral icterus== = the yellow sclera of jaundice {10}
+~ ==Acrocyanosis== = peripheral cyanosis of the fingers {11}
+~ Pallor is most notable in the ==face== {9}
+~ Localized edema comes from a ==local== cause {12}
+~ Grade 3 pitting: ==5-6 mm==, up to 30 s to rebound {13}
+## العلامات الست بالترتيب {8}
+==1 pallor, 2 jaundice, 3 cyanosis, 4 edema, 5 clubbing, 6 lymphadenopathy==.
+## ثلاثة ألوان {9-11}
+| العلامة | السبب | أين تنظر
+| Pallor | ==Anemia, acute fear, severe pain== | Palm creases, mouth, conjunctiva
+| Jaundice | ==TSB== أعلى من الحد الطبيعي للعمر | ==Sclera==, skin, under the tongue
+| Cyanosis | ==Desaturated Hb > 4–5 g/dL== | Tongue, fingers
+اصفرار بياض العين اسمه ==scleral icterus==.
+^ Central cyanosis ; الـ "real" cyanosis ; bad ; أوضح مكان هو الـ ==tongue==.
+^ Peripheral cyanosis ; acrocyanosis ; warn ; في الـ ==fingers==، ويثيرها غالبًا ==cold exposure==.
+? ضع كفّ المريض بجانب كفّ سليم. الفرق في اللون يكشف الـ pallor، كما في صورة السلايد 9.
+## Edema: محلي أم عام؟ {12}
+^ Localized ; isolated swelling ; n ; سبب محلي مثل ==peripheral lesion==.
+^ Generalized ; سبب في الجسم كله ; bad ; ==Hepatic, cardiac, renal, intestinal, nutritional==.
+## الـ edema grading scale {13}
+| Grade | العمق | الـ rebound
+| ==1== | 0–2 mm | ==Immediate==
+| ==2== | 3–4 mm | ==< 15 seconds==
+| ==3== | 5–6 mm | ==Up to 30 seconds==
+| ==4== | 8 mm | ==> 20 seconds==
+* السلايد يكتب للـ grade 4 عمق 8 mm في الجدول، ويكتب "> 8 mm" في الرسم. في الامتحان اختر ==8 mm==، لأن جدول محاضرة General Examination يكتبها أيضًا.
+=> العين للـ jaundice، واللسان للـ central cyanosis، والضغط بالإصبع للـ edema.
+Q D1 10 ~ Yellow discoloration of the white of the eye in a patient with jaundice is called:
++ Scleral icterus
+- Conjunctival pallor // شحوب داخل الجفن بسبب anemia
+- Acrocyanosis // ازرقاق الـ fingers
+- Schamroth's window // اختبار الـ clubbing
+- Pitting // حفرة بعد الضغط في الـ edema
+= ==Scleral icterus== هو اصفرار الـ sclera في الـ jaundice.
+Q M2 11 ~ Which change in the blood makes the skin and mucous membranes look blue?
++ More desaturated haemoglobin
+- Higher total serum bilirubin // يعطي jaundice
+- Lower serum albumin // يعطي edema
+- Higher white cell count // لا يغيّر لون الجلد
+- Lower total haemoglobin // يعطي pallor
+= الـ cyanosis يظهر عندما يزيد الـ ==desaturated Hb== على 4–5 g/dL.
+Q C2 11 ~ A patient has {blue fingers}. Which additional finding shows that the cyanosis is {central rather than peripheral}?
++ A blue tongue
+- Cold hands // تدعم الـ peripheral cyanosis
+- Pale palm creases // علامة pallor
+- Yellow sclerae // علامة jaundice
+- Swollen ankles // علامة edema
+= الـ ==tongue== هو المكان الذي يميّز الـ ==central cyanosis==.
+Q C2 9 ~ A man with a {dislocated shoulder is crying out}. His {face is pale} and his {haemoglobin is normal}. What best explains the pallor?
++ Severe pain
+- Anemia // الـ haemoglobin طبيعي
+- Cold exposure // يعطي acrocyanosis
+- Raised bilirubin // يعطي jaundice
+- Hepatic disease // يعطي jaundice أو edema
+= أسباب الـ pallor: anemia وacute fear و==severe pain==. الـ Hb الطبيعي يستبعد الـ anemia.
+Q C2 12 ~ A 9-year-old boy {loses large amounts of protein in his urine}. His {face and both legs are swollen}. In the lecture's typology this edema is:
++ Generalized, from a renal cause
+- Generalized, from a cardiac cause // المشكلة في البول وليست في القلب
+- Generalized, from a nutritional cause // البروتين يُفقد في البول، وليس ناقصًا في الغذاء
+- Localized, from a peripheral lesion // التورم في أكثر من مكان
+- Localized, from a lymph node mass // التورم في أكثر من مكان
+= الوجه والساقان = ==generalized==، وفقدان البروتين في البول = ==renal==.
+Q D2 13 ~ What depth of indentation defines grade 3 pitting edema?
++ 5–6 mm
+- 0–2 mm // grade 1
+- 3–4 mm // grade 2
+- 8 mm // grade 4
+- 12 mm // غير موجود في الجدول
+= ==Grade 3 = 5–6 mm==، ويحتاج حتى 30 ثانية ليعود.
+Q D2 13 ~ Grade 2 pitting edema rebounds:
++ In less than 15 seconds
+- Immediately // grade 1
+- In up to 30 seconds // grade 3
+- In more than 20 seconds // grade 4
+- Only after several minutes // غير موجود في الجدول
+= ==Grade 2==: عمق 3–4 mm، ويعود في ==أقل من 15 ثانية==.
+N اسم اصفرار بياض العين في الـ jaundice ; Scleral icterus ; 10
+N الاسم الآخر للـ peripheral cyanosis ; Acrocyanosis ; 11
+N زمن الـ rebound في Grade 2 ; < 15 seconds ; 13
+N سبب الـ localized edema ; A local cause, e.g. a peripheral lesion ; 12
+# p3 | Clubbing وLymph nodes وربط العلامات | 14-16
+~ ==Jaundice== points to hepatic failure only {16}
+~ Clubbing: ==cardiac, pulmonary, hepatic, GIT== causes {14}
+~ Normal ==Schamroth's window== is a diamond-shaped gap {14}
+~ ==Epitrochlear== nodes lie near the elbow {15}
+~ ==Popliteal== nodes lie behind the knee {15}
+## Clubbing في ثلاث خطوات {14}
+^ The geometry ; الزاوية ; n ; الطبيعي ==~160°==، والـ clubbed أكثر من ==180°==.
+^ The progression ; المراحل ; n ; Fluctuancy → loss of angle → curvature → ==drumstick==
+^ Schamroth's window ; الاختبار ; n ; ظفران متقابلان: ==الفتحة== طبيعية، و==غيابها== يعني clubbing.
+## أين نفحص الـ lymph nodes؟ {15}
+| المنطقة | الـ nodes
+| Systemic | ==Axillary, epitrochlear, inguinal, popliteal==
+| Inguinal | مجموعتان: ==horizontal and vertical==
+| Cervical | Preauricular, posterior auricular, occipital, tonsillar, superior and posterior cervical, supraclavicular, submandibular, submental
+## من العلامة إلى الـ diagnosis {16}
+| العلامة | إلى أين تشير
+| Generalized edema | Cardiac failure, hepatic failure, pulmonary or GIT disease
+| Clubbing | Cardiac failure, hepatic failure, pulmonary or GIT disease
+| Jaundice | ==Hepatic failure only==
+العلامات ==نادرًا ما تأتي وحدها==. إذا اجتمعت علامتان، فابحث عن السبب المشترك بينهما.
+! العلامات الثلاث تلتقي في مكان واحد: ==edema + clubbing + jaundice = hepatic failure==.
+=> افحص الأصابع، ثم الـ nodes في الرقبة والإبط والمرفق والفخذ وخلف الركبة، ثم اربط العلامات ببعضها.
+Q D2 16 ~ In the lecture's map, which sign points to hepatic failure and to no other group?
++ Jaundice
+- Clubbing // يشير أيضًا إلى cardiac وpulmonary/GIT
+- Generalized edema // يشير أيضًا إلى cardiac وpulmonary/GIT
+- Pallor // غير موجود في المخطط
+- Cyanosis // غير موجود في المخطط
+= الـ edema والـ clubbing لهما ثلاث جهات، والـ ==jaundice== له جهة واحدة: ==hepatic failure==.
+Q C3 16 ~ A 58-year-old man has {bilateral leg edema} and {yellow sclerae}. Combining these general signs points first to:
++ Hepatic failure
+- A local leg injury // يعطي swelling في ساق واحدة ولا يعطي jaundice
+- Iron deficiency anemia // يعطي pallor
+- Cold exposure // يعطي acrocyanosis
+- Early clubbing // تغيّر في الأظافر فقط
+= ==Generalized edema + jaundice== يوجّه إلى الـ ==hepatic failure==.
+Q C2 14 ~ A student holds two nails {back to back} and sees a {small diamond-shaped gap}. What does this mean?
++ The nail angle is normal
+- There is stage 2 clubbing // تختفي الزاوية والفتحة معها
+- There is stage 4 clubbing // drumstick، ولا تظهر فتحة
+- There is peripheral cyanosis // تغيّر في اللون وليس في الشكل
+- There is hepatic failure // لا يُشخّص بهذا الاختبار
+= وجود ==Schamroth's window== طبيعي. غيابها يعني clubbing.
+Q M2 14 ~ What is the earliest change in the finger as clubbing develops?
++ The nail bed becomes fluctuant
+- The terminal phalanx expands // stage 4
+- The nail curvature increases // stage 3
+- The nail angle disappears // stage 2
+- The fingertip turns blue // هذا cyanosis وليس clubbing
+= ==Stage 1==: الزاوية طبيعية، والـ ==fluctuancy== تزيد.
+Q C2 15 ~ A man has an {infected wound of the hand}. You feel an enlarged node {on the inner side of the elbow}. Which group is this?
++ Epitrochlear
+- Axillary // في الإبط
+- Popliteal // خلف الركبة
+- Inguinal // أعلى الفخذ
+- Supraclavicular // فوق الترقوة
+= قرب الـ elbow = ==epitrochlear nodes==.
+Q D2 15 ~ Which lymph node group is divided into a horizontal and a vertical group?
++ Inguinal
+- Axillary // مجموعة في الإبط، بلا هذا التقسيم في السلايد
+- Popliteal // خلف الركبة
+- Occipital // خلف الرأس
+- Submental // تحت الذقن
+= الـ ==inguinal nodes== مجموعتان: horizontal وvertical.
+Q D2 15 ~ Which lymph node group is outside the head and neck region?
++ Epitrochlear
+- Submental // تحت الذقن
+- Occipital // خلف الرأس
+- Preauricular // أمام الأذن
+- Tonsillar // عند زاوية الفك
+= الـ ==epitrochlear== قرب الـ elbow، وتُفحص مع axillary وinguinal وpopliteal.
+N علامة تشير إلى hepatic failure فقط ; Jaundice ; 16
+N أين الـ epitrochlear nodes؟ ; Near the elbow ; 15
+N المجموعتان في الـ inguinal nodes ; Horizontal and vertical ; 15
+N اسم اختبار الفتحة بين ظفرين ; Schamroth's window test ; 14

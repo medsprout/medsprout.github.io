@@ -1,0 +1,374 @@
+@ m04 | Presenting Problems in GI Disease | من صعوبة البلع إلى ألم البطن | int
+> 4 أجزاء: dysphagia وheartburn وvomiting، ثم diarrhoea وmalabsorption، ثم weight loss وconstipation، ثم abdominal pain.
+# p1 | Dysphagia وDyspepsia وHeartburn | 1-5
+~ ==Odynophagia== is pain on swallowing {2}
+~ ==Globus== is a lump feeling with no organic cause {2}
+~ New dyspepsia ==over 55== needs urgent endoscopy {2, 5}
+~ Up to ==50%== of reflux patients lack classic symptoms {5}
+~ ==Achalasia== is diagnosed by manometry {3}
+## ثلاث كلمات متشابهة {2}
+^ Dysphagia ; صعوبة ; bad ; ==صعوبة== في البلع.
+^ Odynophagia ; ألم ; warn ; ==ألم== مع البلع، غالبًا من oesophagitis بسبب reflux أو ==candidiasis==.
+^ Globus ; إحساس فقط ; n ; إحساس بـ ==lump in the throat== عند شخص قلق، بلا سبب عضوي.
+## Dysphagia: أين المشكلة؟ {2-3}
+| السؤال | ==Oropharyngeal== | ==Oesophageal==
+| ما يصفه المريض | صعوبة في ==بدء== البلع، مع choking or aspiration | الطعام ==يعلق بعد== البلع، مع أو بلا regurgitation
+| السبب | ==Neuromuscular==: bulbar or pseudobulbar palsy, myasthenia gravis | Stricture, oesophagitis, dysmotility
+| علامات | ==Drooling, dysarthria, hoarseness==, cranial nerve signs | غالبًا لا توجد
+| الفحص | ==Videofluoroscopic swallowing assessment== | ==Endoscopy and biopsy==
+%fig swal
+## بعد الـ endoscopy {3}
+- ==Benign stricture==: peptic, fibrous rings, eosinophilic oesophagitis, ==bisphosphonates==.
+- ==Malignant stricture==: carcinoma of the oesophagus or stomach, extrinsic compression.
+- ==Oesophagitis==: peptic, candidiasis, eosinophilic.
+- ==Dysmotility==: نكمل بـ ==manometry or barium swallow== لنبحث عن ==achalasia==.
+## Dyspepsia {3-4}
+كلمة عامة لأي أعراض من الـ upper GI مثل bloating وnausea. الأعراض ==لا تحدد المرض جيدًا==.
+| المجموعة | الأسباب
+| Upper GI | Peptic ulcer, acute gastritis, gallstones, oesophageal spasm, non-ulcer dyspepsia, IBS
+| Other GI | Pancreatic cancer, chronic pancreatitis, colonic carcinoma, hepatitis
+| Systemic | ==Renal failure, hypercalcaemia==
+| Drugs | ==NSAIDs==, glucocorticoids, iron, potassium, digoxin
+| Others | Alcohol, anxiety, depression
+انتبه إلى ==myocardial ischaemia==، فقد تأتي على شكل dyspepsia.
+## Heartburn {5}
+حرقة ==retrosternal== تصعد إلى الصدر، بعد الأكل أو عند ==lying down, bending or lifting==. قد يأتي المريض بـ chest pain, belching, halitosis, ==chronic cough== or sore throat.
+^ شاب مع أعراض typical ; لا تفحص ; ok ; تحسّن جيد مع diet وantacids أو acid suppression = ==لا حاجة إلى investigation==.
+^ فوق 55 أو alarm features ; افحص ; bad ; ==Urgent endoscopy==.
+## Vomiting {4-5}
+ميّز الـ ==true vomiting== من الـ regurgitation، والـ acute من الـ chronic.
+| المجموعة | أمثلة
+| CNS | Vestibular neuronitis, migraine, ==raised ICP==, meningitis
+| Gastroduodenal | Peptic ulcer, gastric cancer, ==gastroparesis==
+| Acute abdomen | Appendicitis, cholecystitis, pancreatitis, obstruction
+| Metabolic | ==DKA, Addison's disease==, uraemia
+| Drugs | NSAIDs, opiates, digoxin, antibiotics, cytotoxins
+| Infections | Hepatitis, gastroenteritis, UTI
+=> صعوبة في البداية = pharynx ومشكلة عصبية. الطعام يعلق = oesophagus وendoscopy. وفوق 55 مع dyspepsia جديدة = urgent endoscopy.
+Q C2 2,3 ~ A 70-year-old man with a recent stroke has {difficulty starting to swallow}, {chokes on water} and {drools}. Which investigation is most appropriate?
++ Videofluoroscopic swallow
+- Endoscopy with biopsy // للـ oesophageal dysphagia
+- Oesophageal manometry // للـ dysmotility بعد الـ endoscopy
+- Abdominal ultrasound // للـ gallstones
+- Colonoscopy // لأمراض الـ colon
+= مشكلة في ==بدء البلع== مع choking = ==oropharyngeal==، وفحصه ==videofluoroscopy==.
+Q C2 3 ~ A 64-year-old man says solid food {sticks behind his sternum} after swallowing. He has {lost 6 kg}. What should be done first?
++ Endoscopy and biopsy
+- Videofluoroscopic swallow // للـ oropharyngeal dysphagia
+- Reassurance for globus // لديه weight loss وصعوبة حقيقية
+- A trial of antacids // عمره وweight loss من الـ alarm features
+- Manometry // بعد endoscopy طبيعية
+= طعام ==يعلق بعد البلع== = oesophageal ← ==endoscopy and biopsy==.
+Q C2 2 ~ An HIV-positive woman has {pain each time she swallows}. {White plaques} are seen in her mouth. The symptom is called:
++ Odynophagia
+- Dysphagia // صعوبة وليس ألمًا
+- Globus // إحساس بـ lump بلا سبب عضوي
+- Regurgitation // رجوع الطعام
+- Dyspepsia // أعراض من الـ upper GI مثل bloating
+= ==ألم== مع البلع بسبب ==candida oesophagitis== = ==odynophagia==.
+Q C2 5 ~ A 28-year-old man has typical heartburn that {responds well to antacids and smaller meals}. He has {no alarm features}. The next step is:
++ No investigation is needed
+- Urgent endoscopy // لمن فوق 55 أو alarm features
+- Barium swallow // للـ dysphagia
+- CT of the abdomen // لا داعي له
+- Oesophageal manometry // للـ dysmotility
+= شاب + أعراض typical + تحسن جيد = ==لا حاجة إلى investigation==.
+Q C2 2,5 ~ A {59-year-old} woman has indigestion for the {first time in her life}. The best action is:
++ Urgent endoscopy
+- Antacids and review in one year // تأخير خطير
+- Testing for lactose intolerance // ليس الأولوية
+- Reassurance without tests // عمرها من الـ alarm features
+- Psychological referral // لا تبدأ به
+= ==New-onset dyspepsia فوق 55== = ==urgent endoscopy==.
+Q C3 3 ~ Endoscopy is normal in a 35-year-old with dysphagia for {both solids and liquids}, and dysmotility is suspected. The best next test for achalasia is:
++ Manometry
+- Repeat biopsy // الـ endoscopy طبيعية
+- CT angiography // للـ mesenteric ischaemia
+- Urea breath test // للـ H. pylori
+- Faecal elastase // للـ pancreatic insufficiency
+= بعد استبعاد الـ stricture نستعمل ==manometry or barium swallow==.
+Q X2 3 ~ Drugs listed as causes of dyspepsia include all of the following EXCEPT:
++ Paracetamol
+- NSAIDs // سبب مذكور
+- Digoxin // سبب مذكور
+- Iron supplements // سبب مذكور
+- Glucocorticoids // سبب مذكور
+= القائمة: ==NSAIDs, glucocorticoids, iron and potassium, digoxin==. الـ paracetamol ليس فيها.
+N ألم مع البلع ; Odynophagia ; 2
+N العمر الذي يحتاج إلى urgent endoscopy مع dyspepsia جديدة ; > 55 years ; 5
+N أول فحص للـ oesophageal dysphagia ; Endoscopy and biopsy ; 3
+N فحص الـ oropharyngeal dysphagia ; Videofluoroscopic swallowing assessment ; 3
+# p2 | Diarrhoea وMalabsorption | 5-7
+~ Diarrhoea = ==more than 200 g== of stool a day {5}
+~ Diarrhoea ==over 10 days== is rarely infective {6}
+~ The top cause of chronic diarrhoea is ==IBS== {6}
+~ IBS stool may have mucus but ==never blood== {6}
+~ ==Night blindness== = vitamin A deficiency {7}
+## التعريف {5}
+==أكثر من 200 g== من الـ stool في اليوم. أشد عرض عند كثيرين هو ==urgency==.
+## Acute أم chronic؟ {5-6}
+^ Acute ; infection ; warn ; ==Faecal–oral==: bacteria, toxins, viruses, parasites. قصيرة، وإذا زادت على ==10 days== فنادرًا ما تكون infective. أو drugs: ==antibiotics==, cytotoxics, PPIs, NSAIDs.
+^ Chronic ; IBS أولًا ; n ; ثم أمراض الـ colon أو الـ small bowel أو malabsorption.
+## كيف تعرف الـ IBS؟ {6}
+- ==نادرًا ليلًا==، وأشدها ==قبل الفطور وبعده==.
+- أحيانًا constipation في أوقات أخرى.
+- قد يوجد ==mucus== لكن ==لا دم أبدًا==.
+- كمية الـ stool في 24 hours ==أقل من 200 g==.
+! ==دم، أو إسهال ليلي، أو weight loss== = ليس IBS. ابحث عن مرض عضوي.
+## ماذا ينقص في الـ malabsorption؟ {7}
+| العلامة | النقص
+| ==Night blindness==, follicular hyperkeratosis | ==Vitamin A==
+| ==Bleeding gums== | ==Vitamin C==
+| Purpura, bruising | Vitamin ==K== أو C
+| ==Koilonychia== | ==Iron==
+| Glossitis, angular stomatitis | Iron, folate, ==B12==
+| ==Paraesthesia, tetany== | ==Calcium, magnesium==
+| ==Osteomalacia, rickets==, proximal myopathy | ==Vitamin D== (وcalcium)
+| ==Peripheral neuropathy== | ==B12==
+| Acrodermatitis enteropathica | ==Zinc==
+| Oedema, muscle wasting | Protein, ==hypoalbuminaemia==
+## في الدم {7}
+Microcytic anaemia (==iron==) أو macrocytic (==folate, B12==)، و==prolonged prothrombin time== (vitamin K)، وانخفاض albumin وcalcium وmagnesium وphosphate وzinc.
+=> 200 g هو الحد. الـ IBS لا يوقظ المريض ولا يُخرج دمًا. وكل علامة في الجلد أو العصب تدلك على vitamin ناقص.
+Q C2 6 ~ A 24-year-old woman has loose stools {before and after breakfast}, {never at night}, sometimes with {mucus but no blood}. Between attacks she is constipated. The likely diagnosis is:
++ Irritable bowel syndrome
+- Ulcerative colitis // فيه دم
+- Coeliac disease // malabsorption مع weight loss
+- Infective diarrhoea // قصيرة المدة
+- Colonic carcinoma // عمر أكبر مع دم أو weight loss
+= ==صباحًا، لا ليلًا، mucus بلا دم== = ==IBS==.
+Q D1 5 ~ Diarrhoea is defined as the daily passage of stool weighing more than:
++ 200 g
+- 50 g // أقل بكثير من الحد
+- 100 g // أقل من الحد
+- 500 g // أعلى من الحد
+- 1000 g // أعلى من الحد
+= التعريف: ==more than 200 g daily==.
+Q C2 6 ~ A man's diarrhoea has continued for {three weeks}. Which statement is most accurate?
++ An infective cause is now unlikely
+- Rotavirus is the most likely cause // قصيرة المدة
+- It is still acute food poisoning // ينتهي خلال أيام
+- No further assessment is needed // يحتاج إلى بحث عن السبب
+- Oral antibiotics will always cure it // الـ antibiotics نفسها قد تسبب diarrhoea
+= أكثر من ==10 days== = ==نادرًا ما تكون infective==.
+Q C2 7 ~ A patient with steatorrhoea {cannot see well at dusk} and has rough follicles on the skin. Which vitamin is deficient?
++ Vitamin A
+- Vitamin C // bleeding gums
+- Vitamin D // osteomalacia
+- Vitamin K // bruising وPT طويل
+- Vitamin B12 // neuropathy وmacrocytic anaemia
+= ==Night blindness + follicular hyperkeratosis== = ==vitamin A==.
+Q C2 7 ~ A woman with coeliac disease has {tingling around the mouth and spasm of the hands}. Which deficiency explains this?
++ Calcium
+- Iron // koilonychia وmicrocytic anaemia
+- Vitamin C // bleeding gums
+- Vitamin A // night blindness
+- Folate // macrocytic anaemia
+= ==Paraesthesia and tetany== = نقص ==calcium أو magnesium==.
+Q C3 7 ~ A patient with fat malabsorption bruises easily, and the {prothrombin time is raised}. The best explanation is lack of:
++ Vitamin K
+- Vitamin C // يسبب bruising لكن الـ PT طبيعي
+- Vitamin B12 // لا يؤثر في الـ PT
+- Zinc // acrodermatitis
+- Iron // microcytic anaemia
+= ==Raised prothrombin time== = ==vitamin K== (fat-soluble).
+Q X2 6 ~ Findings compatible with irritable bowel syndrome include all of the following EXCEPT:
++ Blood mixed with the stool
+- Mucus in the stool // ممكن في الـ IBS
+- Pellety stools // ممكن في الـ IBS
+- Alternating constipation // ممكن في الـ IBS
+- Normal 24-hour stool weight // أقل من 200 g
+= ==Blood== لا يظهر أبدًا في الـ IBS.
+N وزن الـ stool في تعريف الـ diarrhoea ; > 200 g/day ; 5
+N بعد كم يوم تصبح الـ infection غير مرجحة؟ ; > 10 days ; 6
+N نقص يسبب koilonychia ; Iron ; 7
+N نقص يسبب osteomalacia ; Vitamin D and calcium ; 7
+N نقص يسبب peripheral neuropathy ; Vitamin B12 ; 7
+# p3 | Weight loss وConstipation | 8-11
+~ Significant weight loss: ==more than 3 kg in 6 months== {8}
+~ Neonatal constipation suggests ==Hirschsprung's== {11}
+~ New constipation in middle age: exclude ==cancer== {11}
+~ In constipation, ==rectal examination== is essential {11}
+## متى يكون الـ weight loss مهمًا؟ {8}
+==أكثر من 3 kg خلال 6 months==. قد يكون physiological: dieting, exercise, starvation, old age.
+## الأسباب {8-10}
+| المجموعة | أمثلة
+| Psychiatric | Anorexia nervosa, bulimia, ==depression==, alcoholism
+| Chronic infection | ==TB, HIV==, brucellosis, parasites
+| GI | Dysphagia, gastric outflow obstruction, ==malabsorption==, Crohn's, ulcerative colitis, malignancy
+| Endocrine | ==Type 1 DM, thyrotoxicosis, Addison's disease==
+| Chronic disease | Rheumatoid arthritis, end-stage cardiac, respiratory or renal disease
+## الفحوصات {9}
+إذا لم تكشف الـ history السبب: ==urinalysis==, liver function, ==random glucose, thyroid function, CRP and ESR, faecal calprotectin==. والـ CT نادرًا. ==أعد الـ history وأعد الوزن== قبل الفحوص الغالية.
+## Constipation {10-11}
+خروج hard stools على فترات متباعدة، وقد يرافقه straining وincomplete evacuation.
+| المجموعة | أمثلة
+| Dietary, motility | Low fibre, slow transit, IBS
+| Structural | ==Colonic carcinoma==, diverticular disease, ==Hirschsprung's==
+| Drugs | ==Opiates, anticholinergics, calcium antagonists, iron==, aluminium antacids
+| Neurological | MS, ==spinal cord lesions==, stroke, Parkinsonism
+| Metabolic | DM, ==hypercalcaemia, hypothyroidism==, pregnancy
+## ماذا تفعل؟ {11}
+- ==Careful examination أهم من الفحوص الكثيرة==، ومعها perineal inspection و==rectal examination==.
+- معظم المرضى يتحسنون بـ ==fluid, fibre, exercise== وlaxatives باعتدال.
+- ==Middle-aged or elderly== مع قصة قصيرة أو bleeding أو pain أو weight loss: ==colonoscopy أو barium enema== بسرعة.
+=> 3 kg في 6 أشهر رقم مهم. ووقت البداية يوجّهك في الـ constipation: neonate = Hirschsprung، وmiddle age = cancer.
+Q C2 11 ~ A {newborn} fails to pass stool and has a swollen abdomen. Which cause of constipation is suggested?
++ Hirschsprung's disease
+- Colonic carcinoma // في middle age
+- Diverticular disease // عند كبار السن
+- Irritable bowel syndrome // عند الشباب
+- Parkinsonism // عند كبار السن
+= ==Neonatal onset== = ==Hirschsprung's disease==.
+Q C2 11 ~ A 57-year-old man with {new constipation for six weeks} has {rectal bleeding}. The best next step is:
++ Prompt colonoscopy
+- Fibre and review in a year // تأخير خطير
+- Long-term laxatives alone // يخفي السبب
+- Psychiatric assessment // لا يوجد ما يدعمه
+- Oesophageal manometry // للـ dysphagia
+= ==عمر متوسط + قصة قصيرة + bleeding== = ابحث عن ==colonic carcinoma== بسرعة.
+Q D1 8 ~ Weight loss is regarded as significant when it exceeds:
++ 3 kg over 6 months
+- 1 kg over 6 months // ضمن التغير العادي
+- 3 kg over 5 years // بطيء جدًا
+- 10 kg over 1 month // أعلى بكثير من الحد
+- 1 kg over 1 week // قد يكون سوائل
+= الحد في المحاضرة: ==more than 3 kg over 6 months==.
+Q C2 9 ~ A man loses weight without an obvious cause after a full history and examination. Before {expensive or invasive tests}, the doctor should:
++ Retake the history and reweigh him
+- Order a liver biopsy // نادرًا وفي حالات محددة
+- Arrange bone marrow aspiration // نادرًا وفي حالات محددة
+- Start empirical chemotherapy // بلا تشخيص
+- Discharge him from follow-up // weight loss مهم
+= المحاضرة: ==revisit the history and reweigh at intervals== قبل الفحوص الغالية.
+Q C2 10 ~ A woman becomes constipated after starting {codeine for back pain}. The cause is:
++ Opiate effect on the bowel
+- Hypothyroidism // لا توجد أعراضه هنا
+- Hypercalcaemia // تحتاج إلى blood test
+- Spinal cord lesion // يرافقه weakness أو sensory loss
+- Anal fissure // ألم حاد مع الـ defecation
+= الـ ==opiates== من أشهر الأدوية المسببة للـ constipation.
+Q X2 10 ~ Recognised drug causes of constipation include all of the following EXCEPT:
++ Magnesium salts
+- Iron // سبب مذكور
+- Calcium antagonists // سبب مذكور
+- Anticholinergics // سبب مذكور
+- Aluminium antacids // سبب مذكور
+= أملاح الـ ==magnesium== تسبب diarrhoea، والـ aluminium هو الذي يسبب constipation.
+Q D2 11 ~ Which part of the assessment is essential in every patient with significant constipation?
++ Rectal examination
+- Whole-body CT // لا داعي له
+- Gastroscopy // لأعراض الـ upper GI
+- Small bowel biopsy // للـ malabsorption
+- Genetic testing // لحالات نادرة
+= ==Perineal inspection and rectal examination== أساسيان.
+N الـ weight loss المهم ; > 3 kg over 6 months ; 8
+N constipation منذ الولادة ; Hirschsprung's disease ; 11
+N فحص constipation جديدة في middle age ; Colonoscopy or barium enema ; 11
+# p4 | Abdominal pain | 11-15
+~ The gut is insensitive to ==cutting and burning== {11}
+~ ==Parietal== pain is sharp, localized and lateralized {11}
+~ Free air on ==erect chest X-ray== = perforation {12}
+~ Raised amylase or lipase = ==acute pancreatitis== {12}
+~ You ==cannot get above== an enlarged spleen {13}
+## 4 أنواع من الألم {11}
+| النوع | الصفة
+| ==Visceral== | من distension أو stretching أو twisting أو contraction. غالبًا في ==midline==. الـ gut لا يشعر بالـ cutting ولا الـ burning
+| ==Parietal== | من الـ parietal peritoneum بـ ==somatic nerves==: حاد و==محدد المكان== وفي جهة واحدة
+| ==Referred== | مثل gallbladder pain إلى ==back or shoulder tip==
+| ==Psychogenic== | Depression or somatization بعد استبعاد السبب العضوي
+## Acute abdominal pain: الأسباب {12}
+^ Inflammation ; تدريجي ; warn ; Appendicitis, diverticulitis, cholecystitis, PID, ==pancreatitis==, pyelonephritis, abscess.
+^ Perforation or rupture ; مفاجئ ; bad ; ==Peptic ulcer==, diverticular disease, ovarian cyst, ==aortic aneurysm==.
+^ Obstruction ; colicky ; n ; Intestinal obstruction, biliary colic, ureteric colic.
+## ترتيب الفحوص {12}
+| الخطوة | ماذا تكشف
+| 1. هل يوجد ==peritonitis==؟ | نعم ← resuscitation ثم ==laparotomy==
+| 2. Blood tests | ==Amylase or lipase مرتفع== = acute pancreatitis
+| 3. ==Erect chest X-ray== | ==Free air== = perforation
+| 4. Abdominal X-ray | ==Dilated loops== = obstruction or ileus
+| 5. ==Ultrasound== | Gallstones، وthick wall = cholecystitis
+| 6. ==CT== | Pancreatitis, abscess, aortic aneurysm, malignancy
+| 7. غير واضح | يتحسن ← observe. يستمر ← ==laparoscopy==
+## Peritonitis أم obstruction؟ {13}
+| Peritonitis | Obstruction
+| Guarding, rebound, ==rigidity== | Distension, visible peristalsis
+| ==Absent bowel sounds== | ==Tinkling bowel sounds==
+## كتلة في البطن: spleen أم kidney؟ {13}
+| الصفة | ==Spleen== | ==Kidney==
+| هل تصل إلى حافتها العليا؟ | ==لا== | نعم
+| الحركة | نحو ==right iliac fossa== | إلى الأسفل
+| الصوت | ==Dull== | Resonant
+| أخرى | ==Notch== | ==Ballotable==، rounded
+الـ distension = 5 Fs: ==fat, fluid, flatus, faeces, fetus==.
+## عند كبار السن {13}
+الألم أخف وأقل تحديدًا. قد يأتي المريض بـ ==delirium or collapse or immobility==. الـ ==cancer== سبب أشيع فوق 70. ونتيجة الـ surgery تعتمد على ==frailty== لا على العمر.
+## الألم المزمن {14-15}
+| القصة | فكّر في أو اطلب
+| ألم ==بعد الأكل== مع atherosclerosis | ==Mesenteric ischaemia== ← CT or MR angiography
+| ألم يتحسن مع ==defecation== عند شاب مع bloating | ==IBS== ← فحوص بسيطة فقط
+| ألم أعلى البطن إلى ==back== مع alcohol وweight loss | ==Chronic pancreatitis or pancreatic cancer== ← US, CT, faecal elastase
+| ألم من ==loin to flank== مع أعراض بولية | ==Renal or ureteric stones== ← ==CT KUB==
+| ألم مستمر بلا سبب بعد فحص كامل | ==Chronic functional abdominal pain== ← pain clinic, tricyclics, gabapentin
+=> Visceral في الوسط وparietal محدد المكان. ابدأ بسؤال واحد: هل يوجد peritonitis؟
+Q C2 11,12 ~ A man first has {vague pain around the umbilicus}. Hours later it becomes {sharp and fixed in the right iliac fossa}. The second pain is due to irritation of the:
++ Parietal peritoneum
+- Visceral peritoneum // يعطي الألم الأول في الوسط
+- Phrenic nerve // ألم في الـ shoulder tip
+- Gastric mucosa // لا تعطي ألمًا في الـ right iliac fossa
+- Spinal cord // ألم على شكل حزام
+= الألم ==الحاد والمحدد== = ==parietal pain== عبر somatic nerves.
+Q C2 12 ~ A man with known {peptic ulcer} has sudden severe abdominal pain. An {erect chest X-ray shows air under the diaphragm}. This indicates:
++ Perforation
+- Acute pancreatitis // amylase مرتفع
+- Intestinal obstruction // dilated loops
+- Acute cholecystitis // thick wall في الـ ultrasound
+- Ureteric colic // ألم loin بلا free air
+= ==Free air== = ==perforation==.
+Q C2 13 ~ A mass in the {left upper quadrant} is {dull}, has a {notch} and moves towards the right iliac fossa. The examiner {cannot get above it}. It is the:
++ Spleen
+- Left kidney // تصل فوقه وresonant وballotable
+- Stomach // epigastric
+- Sigmoid colon // في الـ left iliac fossa
+- Pancreas // epigastric وعميق
+= ==Dull + notch + cannot get above it== = ==spleen==.
+Q C2 14 ~ A 68-year-old smoker with {widespread atherosclerosis} has pain {after every meal} and is afraid to eat. The best investigation is:
++ CT angiography
+- Gastroscopy only // لا يكشف الـ mesenteric arteries
+- Faecal calprotectin // للـ bowel inflammation
+- Barium swallow // للـ dysphagia
+- CT KUB // للـ stones
+= ألم يثيره ==الأكل== مع atherosclerosis = ==mesenteric ischaemia== ← ==CT or MR angiography==.
+Q C3 15 ~ A 34-year-old man has recurrent pain from the {loin to the flank} with {blood in the urine}. Which imaging is most useful?
++ CT KUB
+- MR angiography // للـ mesenteric ischaemia
+- Erect chest X-ray // للـ perforation
+- Colonoscopy // لأمراض الـ colon
+- Endoscopic biopsy // لأمراض الـ upper GI
+= أعراض بولية مع loin pain = ==renal or ureteric stones== ← ==CT KUB==.
+Q C2 13 ~ In a patient with a distended abdomen, {tinkling bowel sounds} and {visible peristalsis} indicate:
++ Intestinal obstruction
+- Generalized peritonitis // bowel sounds غائبة
+- Paralytic ileus // bowel sounds غائبة
+- Ascites // shifting dullness
+- Splenomegaly // كتلة في الـ LUQ
+= ==Tinkling sounds + visible peristalsis== = ==obstruction==.
+Q M2 11 ~ Which stimulus does a normal loop of bowel register as pain?
++ Distension
+- Cutting // الـ gut لا يشعر به
+- Burning // الـ gut لا يشعر به
+- Light touch // ليس من المنبهات المذكورة
+- Cooling // ليس من المنبهات المذكورة
+= الـ gut يشعر بـ ==distension, contraction, twisting, stretching== فقط.
+Q C3 13 ~ An 82-year-old with a perforated bowel may present with {little abdominal pain} and instead show:
++ Sudden confusion
+- A typical rigid abdomen in every case // العلامات أخف عند كبار السن
+- High fever in every case // قد تغيب
+- Severe well-localized pain // الألم أقل وأصعب تحديدًا
+- No change in function // غالبًا يحدث delirium أو immobility
+= عند كبار السن: ==delirium, collapse, immobility== بدل الألم الواضح.
+N ألم حاد ومحدد المكان ; Parietal ; 11
+N free air في erect chest X-ray ; Perforation ; 12
+N bowel sounds في الـ obstruction ; Tinkling ; 13
+N bowel sounds في الـ peritonitis ; Absent ; 13
+N الـ 5 Fs للـ distension ; Fat, fluid, flatus, faeces, fetus ; 13

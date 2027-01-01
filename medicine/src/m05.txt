@@ -1,0 +1,327 @@
+@ m05 | Environmental Factors in Disease | التدخين والإشعاع وحرارة الجسم | int
+> 4 أجزاء: climate وpoverty وaffluence، ثم smoking، ثم radiation، ثم الحرارة والبرد.
+# p1 | Climate, poverty وaffluence | 2-16
+~ Main cause of climate change: ==human activity== {6}
+~ ==Double burden==: poverty and affluence diseases together {15}
+~ Wealth ==distribution== matters more than GDP {15}
+~ Warming changes the range of ==vector-borne== diseases {7}
+## Climate change {5-8}
+أهم مشكلة صحية بيئية في القرن 21 هي ==climate change==، وليس lead ولا atmospheric pollution كما كان سابقًا.
+- السبب: ==زيادة CO2== مع ==habitat destruction==، وكلاهما من ==human activity==.
+- النتيجة: حرارة أعلى ← ==sea level أعلى==، و==droughts and floods== أكثر.
+- أثرها في الصحة: تغيّر أماكن الـ ==vector-borne infections==، وأضرار العواصف والفيضانات.
+- الـ ==greenhouse theory==: غازات مثل CO2 تحبس حرارة الأرض. الفكرة عمرها أكثر من 100 سنة.
+## Poverty أم affluence؟ {11-16}
+^ Poverty ; نقص ; warn ; ==Diarrhoea, malnutrition, parasites==, respiratory disease من air pollution, hazards في العمل والبيت.
+^ Affluence ; زيادة ; bad ; ==Obesity, diabetes, heart disease==, physical inactivity, alcohol and drugs, depression, STI.
+- الضغط المستمر للعمل والاستهلاك يجعل الناس ==stressed==، فيأكلون كثيرًا أو يستعملون drugs كـ "pain-killers".
+- ==Double burden==: بلد واحد فيه فقراء عندهم diarrhoea، وأغنياء في المدن عندهم diabetes.
+! ==Uneven distribution of wealth== يؤثر في الصحة أكثر من الـ ==GDP==.
+=> Poverty = infection ونقص غذاء. Affluence = chronic disease وstress. والعدل في توزيع المال أهم من مقداره.
+Q C2 15 ~ A country reports {child deaths from diarrhoea in its villages} and {rising type 2 diabetes in its cities}. This is called:
++ Double burden of disease
+- Greenhouse effect // ارتفاع حرارة الأرض بسبب الغازات
+- Stochastic effect // مصطلح في radiation
+- Passive exposure // التعرض لدخان الآخرين
+- Disease of affluence only // الـ diarrhoea مرض poverty
+= أمراض ==poverty and affluence معًا== في بلد واحد = ==double burden==.
+Q D2 15 ~ Recent research suggests that the health of a population depends most on:
++ How evenly its wealth is distributed
+- The absolute level of its GDP // أقل أهمية من التوزيع
+- The number of its large cities // ليس عاملًا في السلايد
+- Its average outdoor temperature // ليس العامل المقصود
+- Its rate of economic growth // النمو لم يجعل الناس أسعد
+= ==Uneven distribution of wealth== أهم من الـ ==GDP==.
+Q C2 7 ~ Dengue is now being seen in {mountain towns that used to be too cold for mosquitoes}. Which effect of global warming is this?
++ Wider range of vector-borne infection
+- Rising sea level // يسبب غرق السواحل
+- Loss of fetal growth // من maternal smoking
+- Double burden of disease // عن poverty and affluence
+- Deterministic radiation injury // لا علاقة له بالحرارة
+= الحرارة تغيّر ==geographical range== للـ ==vector-borne== infections.
+Q D2 6 ~ According to the lecture, global warming results mainly from:
++ Carbon dioxide and habitat destruction
+- Lead in drinking water // مشكلة قديمة أخرى
+- Ionizing radiation from industry // لا يسبب warming
+- Natural changes in the sun // السلايد يقول human activity
+- Cigarette smoke indoors // ضرره على الشخص ومن حوله
+= ==CO2 أكثر + habitat destruction==، وكلاهما من ==human activity==.
+Q X2 12,16 ~ Health problems linked to affluence include all of the following EXCEPT:
++ Childhood malnutrition
+- Obesity // من affluence
+- Alcohol-related disease // من affluence
+- Physical inactivity // من affluence
+- Anxiety and depression // من affluence
+= الـ ==malnutrition== من أمراض ==poverty==.
+N أمراض poverty وaffluence في بلد واحد ; Double burden ; 15
+N ما الأهم للصحة من الـ GDP؟ ; Even distribution of wealth ; 15
+N سببا الـ climate change في المحاضرة ; Increased CO2 and habitat destruction ; 6
+# p2 | Smoking | 18-27
+~ Most smokers die from ==lung disease or heart disease== {19}
+~ Maternal smoking causes ==fetal growth retardation== {20}
+~ Willpower alone works in about ==2%== {23}
+~ NRT course: at least ==8 weeks== {22}
+## ماذا يسبب؟ {19-20}
+- معظم حالات ==lung cancer وCOPD==. ومعظم المدخنين يموتون منهما أو من ==ischaemic heart disease==.
+- ==Cancers أخرى==: upper respiratory and GI tracts, ==pancreas, bladder, kidney==.
+- Peripheral vascular disease, ==stroke==, peptic ulcer.
+- ==Maternal smoking==: fetal growth retardation.
+- ==Passive smoking==: يضر الـ cardiovascular والـ respiratory health.
+## لماذا يستمر المدخن؟ {18, 24-27}
+^ Nicotine addiction ; جسدي ; bad ; ==Dependence + withdrawal==: الـ cravings تجعل الترك صعبًا.
+^ Social influence ; اجتماعي ; warn ; Peer pressure وadvertising. مثل من تدخن ==to stay slim==.
+^ Denial ; نفسي ; n ; ==My grandfather smoked and lived to 90==: يرفض الدليل بقصة واحدة.
+تحذير الأطباء وحده لم يكفِ. انخفض التدخين منذ الستينيات ثم توقف الانخفاض، وهو يزداد عند ==young women== وفي ==developing countries==.
+## كيف نساعده على الترك؟ {22}
+| المدخن | ماذا نفعل
+| ==غير مستعد== | نسجل التدخين في كل زيارة، وننصحه ونشجعه على تغيير رأيه
+| مستعد، ==أقل من 10 في اليوم== | Advice + support programme
+| ==10–15 في اليوم== | نضيف ==NRT لمدة 8 weeks على الأقل==
+| ==أكثر من 15 في اليوم== | NRT، ثم نضيف ==bupropion== إذا فشل الـ NRT مع الدعم
+## كم تنجح كل طريقة؟ {23}
+الأساس: ==نحو 2%== يتركون بالإرادة وحدها (6 months أو أكثر). وكل طريقة تزيد هذا الرقم:
+| الطريقة | الزيادة
+| Written self-help | 1%
+| نصيحة سريعة من doctor | 2%
+| Telephone counselling | 2%
+| Face-to-face specialist support | 4–7%
+| ==NRT + support== | ==5–12%==
+| ==Bupropion + intensive support== | ==9%==
+=> الإرادة وحدها 2%. والأفضل دواء مع دعم: NRT أو bupropion. والعدد اليومي هو الذي يحدد العلاج.
+Q C2 22 ~ A man who smokes {25 cigarettes a day} wants to stop. {NRT with behavioural support has failed}. What should be added?
++ Bupropion
+- Written self-help alone // يزيد النجاح 1% فقط
+- Amitriptyline // لألم الـ cold injury
+- Potassium iodide // للـ radio-iodine contamination
+- Nothing further can help // توجد خطوة تالية
+= أكثر من 15 في اليوم مع فشل الـ NRT والدعم ← ==bupropion==.
+Q C2 22 ~ A motivated woman smokes {12 cigarettes a day}. Besides advice and support, she should be offered:
++ Nicotine replacement for at least 8 weeks
+- Bupropion as the very first step // بعد فشل الـ NRT عند من يدخن أكثر من 15
+- Advice only, with no medicine // لمن يدخن أقل من 10
+- Nicotine replacement for 3 days // المدة قصيرة جدًا
+- A yearly chest X-ray // لا يساعد على الترك
+= ==10–15 في اليوم== ← نضيف ==NRT لمدة 8 weeks على الأقل==.
+Q C2 24 ~ A 35-year-old {non-smoker lives with a heavy smoker}. Which of her risks is raised?
++ Cardiovascular disease
+- Thyroid disease // لا يرتبط بالـ passive smoking
+- Renal stones // لا يرتبط به
+- Appendicitis // لا يرتبط به
+- Bone fracture // لا يرتبط به
+= ==Passive smoking== يضر الـ ==cardiovascular== والـ respiratory health.
+Q C2 26 ~ A smoker says, {"My grandfather smoked and lived to 90."} This statement is an example of:
++ Denial
+- Peer pressure // تأثير الأصدقاء
+- Withdrawal // أعراض بعد الترك
+- Nicotine dependence // حاجة جسدية إلى nicotine
+- Advertising effect // تأثير الإعلانات
+= يستعمل قصة واحدة ليرفض الدليل = ==denial==.
+Q C2 27 ~ A woman keeps smoking because she believes it {keeps her slim}. Which factor is this?
++ Social influence
+- Nicotine withdrawal // أعراض جسدية بعد الترك
+- Genetic mutation // لا علاقة لها بالقصة
+- Hormonal imbalance // لا علاقة لها بالقصة
+- Passive exposure // التعرض لدخان الآخرين
+= اعتقاد عن شكل الجسم = ==social and psychological influence==.
+Q D2 23 ~ With willpower alone, the proportion of smokers still abstinent after six months is about:
++ 2%
+- 15% // أعلى بكثير من الرقم
+- 30% // أعلى بكثير من الرقم
+- 50% // أعلى بكثير من الرقم
+- 75% // أعلى بكثير من الرقم
+= ==نحو 2%== فقط، ولهذا نضيف دواءً ودعمًا.
+Q X2 19 ~ Smoking raises the risk of all of the following EXCEPT:
++ Cancer of the thyroid
+- Cancer of the bladder // مذكور
+- Cancer of the pancreas // مذكور
+- Peptic ulceration // مذكور
+- Stroke // مذكور
+= القائمة: upper respiratory and GI, ==pancreas, bladder, kidney==. الـ ==thyroid== ليس فيها، ويرتبط بـ radio-iodine.
+N أقل مدة للـ NRT ; 8 weeks ; 22
+N النجاح بالإرادة وحدها ; About 2% ; 23
+N أثر maternal smoking في الـ fetus ; Growth retardation ; 20
+N الدواء بعد فشل الـ NRT ; Bupropion ; 22
+# p3 | Radiation | 28-36
+~ ==Lymphocyte== depletion best marks marrow injury {31}
+~ ==Deterministic== effects have a dose threshold {31}
+~ ==Cancer== is a stochastic effect {33}
+~ Leukaemia appears about ==2 years== after exposure {33}
+~ ==Potassium iodide== protects the thyroid {34}
+## Ionizing أم non-ionizing؟ {28-29, 35-36}
+^ Ionizing ; خطر أعلى ; bad ; ==X-ray, CT, PET==, radionuclide scans and therapy.
+^ Non-ionizing ; أقل ; ok ; ==UV==, visible light, ==laser==, infrared, microwave.
+استعمالات الـ non-ionizing: ==UV== للـ skin، و==laser== للـ diabetic retinopathy.
+## ما الذي يوقف كل نوع؟ {30}
+| النوع | المسافة في الهواء | يوقفه
+| ==Alpha== | بضعة cm | ==ورقة==، ولا يخترق الـ skin
+| ==Beta== | بضعة m | ==Aluminium== رقيق، ويخترق بضعة mm
+| ==X-ray, gamma== | km | ==Lead==، ويمر عبر الجسم
+| ==Neutrons== | km | ==Concrete== أو polythene سميك
+## Deterministic أم stochastic؟ {31-33}
+| | ==Deterministic== | ==Stochastic==
+| الـ dose الأعلى تزيد | ==الشدة== (severity) | ==الاحتمال== (probability)
+| Threshold | ==نعم== | لا
+| مثال | Cataract, skin burns, sterility, marrow failure | ==Cancer==
+- الأكثر حساسية: tissues تنقسم بسرعة مثل ==bone marrow وGI mucosa==.
+- الـ ==GI toxicity== قد تقتل أسرع: diarrhoea, vomiting, dehydration, sepsis.
+- بعد acute exposure: ==leukaemia بعد 2 years==، و==solid tumours بعد 10 years==.
+- الـ ==thyroid== ليس حساسًا بنفسه، لكنه ==يجمع iodine==.
+- بعد radiotherapy للـ breast cancer: bone necrosis وlymphatic fibrosis.
+## العلاج بعد exposure كبير {34}
+- ==Hydration==، وعلاج الـ ==sepsis==، ودعم الـ marrow وقد يحتاج إلى ==transplantation==.
+- عند تلوث بـ radio-iodine: ==potassium iodide فورًا== ليمنع دخول iodine المشع إلى الـ thyroid.
+* السلايد يكتب الجرعة 133 mg/day. المهم للامتحان هو الدواء والتوقيت: potassium iodide، وفورًا.
+? Deterministic = الـ Dose تحدد الشدة. Stochastic = مثل اليانصيب: التذاكر الأكثر تزيد الفرصة، لا حجم الجائزة.
+=> Deterministic له threshold وتزيد شدته. Stochastic يزيد احتماله فقط، وأهم مثال cancer.
+Q M2 33 ~ The chance of cancer rises with radiation dose, but a cancer after a small dose is as severe as one after a large dose. This effect is:
++ Stochastic
+- Deterministic // شدته تزيد مع الـ dose
+- Non-ionizing // نوع من الـ radiation لا نوع من الأثر
+- Convective // طريقة لفقدان الحرارة
+- Threshold-dependent // وصف الـ deterministic
+= ==الاحتمال يزيد والشدة ثابتة== = ==stochastic==.
+Q C2 31 ~ After a reactor accident, which blood finding is the {most sensitive early marker} of bone marrow injury?
++ Fall in lymphocytes
+- Rise in amylase // في الـ hypothermia
+- Rise in creatine kinase // muscle damage في الـ hypothermia
+- Fall in albumin // في الـ malabsorption
+- Rise in haematocrit // haemoconcentration في الـ hypothermia
+= ==Lymphocyte depletion== أكثر marker حساسية لإصابة الـ bone marrow.
+Q C2 34 ~ Workers have {inhaled radioactive iodine}. Which treatment should be given at once?
++ Potassium iodide
+- Bupropion // لترك التدخين
+- Amitriptyline // لألم الـ cold injury
+- Bone marrow transplantation // لاحقًا إذا حدث marrow aplasia
+- Warm intravenous fluids // في الـ hypothermia
+= الـ ==potassium iodide== يقلل دخول الـ radio-iodine إلى الـ ==thyroid==.
+Q D2 36 ~ Which hospital worker has the greatest risk from ionizing radiation?
++ A radiologist performing CT scans
+- A dermatologist giving UV therapy // non-ionizing
+- An eye surgeon using a retinal laser // non-ionizing
+- A nurse helping with infrared therapy // non-ionizing
+- A technician using microwave diathermy // non-ionizing
+= الـ ==CT== يستعمل ==ionizing radiation==، والباقي non-ionizing.
+Q D2 30 ~ Which type of radiation is stopped by a sheet of paper?
++ Alpha particles
+- Beta particles // يوقفها aluminium
+- Gamma rays // يوقفها lead
+- Neutrons // يوقفها concrete
+- X-rays // يوقفها lead
+= الـ ==alpha== يسير بضعة cm في الهواء، و==الورقة توقفه==.
+Q C3 33 ~ A man survived a single large exposure {two years ago}. Which malignancy is most likely to appear {first}?
++ Leukaemia
+- Lung carcinoma // solid tumour بعد 10 years
+- Breast carcinoma // solid tumour بعد 10 years
+- Colonic carcinoma // solid tumour بعد 10 years
+- Thyroid carcinoma // solid tumour بعد 10 years
+= ==Leukaemia بعد نحو 2 years==، والـ solid tumours بعد نحو 10 years.
+Q X2 35 ~ Ionizing radiation is used in all of the following EXCEPT:
++ Laser treatment of the retina
+- Computed tomography // ionizing
+- Positron emission tomography // ionizing
+- Chest X-ray // ionizing
+- Radionuclide therapy // ionizing
+= الـ ==laser== من الـ ==non-ionizing radiation==.
+N أثر له threshold وتزيد شدته مع الـ dose ; Deterministic ; 31
+N وقت ظهور leukaemia بعد exposure ; About 2 years ; 33
+N وقت ظهور solid tumours بعد exposure ; About 10 years ; 33
+N ما الذي يوقف gamma rays؟ ; Lead ; 30
+N دواء الـ radio-iodine contamination ; Potassium iodide ; 34
+# p4 | الحرارة والبرد | 37-52
+~ Heat stroke: core above ==40 °C, sweating lost== {43}
+~ Severe hypothermia: core below ==32 °C== {47}
+~ ==J waves== on ECG suggest hypothermia {43, 45}
+~ Rewarm slowly, about ==1 °C per hour== {48}
+~ Never ==rub== frostbitten skin {49}
+## كيف يحمي الجسم نفسه؟ {39-40}
+^ في الحر ; فقد حرارة ; warn ; Vasodilatation و==sweating== (الأهم)، فوق ==32.5 °C== أو مع exercise. الـ humidity العالية تضعفه.
+^ في البرد ; حفظ حرارة ; n ; ==Cutaneous vasoconstriction وshivering==. لكن الحركة والريح تزيدان الفقد.
+الماء البارد يسحب الحرارة بسرعة بالـ ==conduction==. وفي البرد الجاف أكبر فقد هو ==radiation==.
+## درجات الحرارة {43, 47}
+| Core temperature | الحالة والعلامات
+| ==فوق 40== | ==Heat stroke==: confusion, aggression, shock, multi-organ failure، و==لا sweating==
+| ==37–40== | ==Heat exhaustion==: ==sweating كثير==, dehydration, tachycardia, headache
+| ==32–35== | Mild hypothermia: ==shivering==, confusion, ataxia
+| ==28–32== | Severe: ==توقف الـ shivering==, bradycardia, hypotension, ==J waves==, arrhythmia
+| ==تحت 28== | Coma، وpupil reflexes غائبة، وقد ==يبدو ميتًا==
+## من يصاب بالـ hypothermia؟ {41-42}
+- ==Elderly أعلى خطرًا==: استجابة أبطأ وأمراض وsedatives وتدفئة قليلة. ثم ==الأطفال الصغار==: سطح كبير قياسًا بالوزن.
+- أسباب أخرى: ==hypothyroidism, alcohol, phenothiazines==, stroke, hepatic failure, hypoglycaemia, glucocorticoid insufficiency.
+- مواقف: cold water وhill walkers.
+## الفحوصات {45}
+Haemoconcentration, ==metabolic acidosis==, ==J waves==, arrhythmia حتى VF، و==amylase وCK وAST== مرتفعة.
+الـ PaO2 قد يبدو طبيعيًا لأنه قيس بحرارة الغرفة: ينخفض ==7% لكل 1 °C==.
+## العلاج {46-48}
+- تعامل معه ==برفق وبوضع horizontal== حتى لا تحدث arrhythmia.
+- انخفاض ==سريع== (immersion): ==warm bath 40 °C==.
+- انخفاض ==تدريجي==: rewarming ==ببطء، 1 °C في الساعة==، مع oxygen وwarm IV fluids وECG monitoring.
+- الـ rewarming السريع يفتح الـ surface vessels ← ==hypotension وacidosis==.
+! لا تعلن الوفاة والمريض بارد. استمر بالـ resuscitation حتى ==تعود الحرارة إلى الطبيعي==
+## إصابات البرد في الأطراف {49-52}
+| | ==Frostbite== | ==Trench foot== | ==Chilblains==
+| ما هي؟ | ==تجمّد== الـ tissue | برد ورطوبة طويلة ==بلا تجمّد== | lesions مؤلمة قصيرة المدة
+| الشكل | Pale, doughy، ثم ==hard== وبلا إحساس | Cold, numb، ثم ==swollen, hyperaemic== بعد التدفئة | ==Red or purple, tender==
+| من؟ | Smoking, PVD, alcohol, dehydration | أقدام مبللة أيامًا | Women, horse riders, cyclists
+| العلاج | ==Warm water==، ولا rubbing ولا direct heat | تدفئة ==تدريجية==، و==amitriptyline== للألم | تزول وحدها
+=> Sweating موجود = heat exhaustion، وغائب مع confusion = heat stroke. والمريض البارد: برفق، أفقيًا، وببطء.
+Q C2 43 ~ A soldier collapses in August. His core temperature is {41.5 °C}, he is {confused} and his {skin is dry}. The diagnosis is:
++ Heat stroke
+- Heat exhaustion // sweating كثير وحرارة أقل من 40
+- Septic shock // لا يوجد source of infection
+- Nicotine withdrawal // لا يرفع الحرارة إلى 41
+- Mild hypothermia // الحرارة منخفضة
+= ==فوق 40 °C + confusion + بلا sweating== = ==heat stroke==.
+Q C2 43 ~ A runner at 38.5 °C has {headache, tachycardia and heavy sweating} but is {fully orientated}. This is:
++ Heat exhaustion
+- Heat stroke // فوق 40 مع confusion وبلا sweating
+- Chilblains // إصابة برد في الجلد
+- Acute radiation injury // diarrhoea وvomiting بعد exposure
+- Severe hypothermia // تحت 32
+= ==37–40 °C + sweating كثير + وعي طبيعي== = ==heat exhaustion==.
+Q C2 43,47 ~ An elderly man is found in an unheated room with a core temperature of {30 °C}. Which finding is expected?
++ J waves on the ECG
+- Vigorous shivering // يتوقف تحت 32
+- Profuse sweating // في الـ heat exhaustion
+- Tachycardia with warm skin // المتوقع bradycardia
+- Low serum amylase // المتوقع amylase مرتفع
+= ==28–32 °C== = severe hypothermia: bradycardia و==J waves== وتوقف الـ shivering.
+Q C2 47,48 ~ The same kind of patient cooled {slowly over two days} at home. How should he be rewarmed?
++ Slowly, by about 1 °C each hour
+- In a bath of water at 40 °C // لمن برد بسرعة في الماء
+- By rubbing his arms and legs // يضر الـ tissue
+- With a heater against the skin // direct heat خطر
+- By making him walk // الحركة تثير arrhythmia
+= انخفاض ==تدريجي== ← rewarming ==ببطء، 1 °C في الساعة==.
+Q C2 49 ~ A climber's toes are {white, hard and without feeling}. Which action is correct?
++ Rewarm them in warm water
+- Rub them firmly with snow // الـ rubbing يزيد الضرر
+- Hold them near a fire // direct heat يزيد الضرر
+- Amputate them the same day // الـ surgery لإزالة dead tissue لاحقًا
+- Keep them frozen for two days // يزيد الضرر
+= ==Frostbite== ← ==warm water==، بلا rubbing ولا direct heat.
+Q C2 50 ~ A farmer works for days in {cold wet boots}. His foot is numb, and after warming it becomes {mottled, swollen and painful}. The tissue {never froze}. The diagnosis is:
++ Trench foot
+- Frostbite // فيه تجمّد الـ tissue
+- Chilblains // lesions حمراء صغيرة قصيرة المدة
+- Deep vein thrombosis // بلا علاقة بالبرد
+- Critical limb ischaemia // ألم مستمر بلا علاقة بالتدفئة
+= ==برد ورطوبة طويلة بلا تجمّد== = ==non-freezing injury (trench foot)==.
+Q C3 44 ~ A woman pulled from a frozen lake has {no pulse and fixed pupils}. Her core temperature is {25 °C}. When can death be diagnosed?
++ After she has been rewarmed
+- Immediately, as the pupils are fixed // الـ hypothermia تلغي هذه الـ reflexes
+- After ten minutes of resuscitation // لا يكفي وهي باردة
+- As soon as J waves appear // علامة hypothermia لا وفاة
+- When shivering stops // يتوقف تحت 32
+= المريض البارد قد ==يبدو ميتًا==. استمر حتى ==تعود الحرارة إلى الطبيعي==.
+Q X2 45 ~ Expected laboratory findings in severe hypothermia include all of the following EXCEPT:
++ Metabolic alkalosis
+- Haemoconcentration // متوقع
+- Raised creatine kinase // muscle damage
+- Raised serum amylase // subclinical pancreatitis
+- Raised AST // muscle damage
+= المتوقع ==metabolic acidosis==، لا alkalosis.
+N حدّ الـ heat stroke ; > 40 °C ; 43
+N حدّ الـ severe hypothermia ; < 32 °C ; 47
+N علامة ECG في الـ hypothermia ; J waves ; 45
+N سرعة الـ rewarming ; 1 °C per hour ; 48
+N أخطر خطأ في علاج الـ frostbite ; Rubbing or direct heat ; 49

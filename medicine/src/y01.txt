@@ -1,0 +1,316 @@
+@ y01 | Learning | كيف نتعلم: من الـ conditioning إلى الملاحظة | mind
+> 4 أجزاء: معنى الـ learning وأبسط أنواعه، ثم الـ classical conditioning، ثم الـ operant conditioning، ثم الـ cognitive والـ observational learning.
+# p1 | معنى الـ Learning وأبسط أنواعه | 3-7
+~ Learning = an ==enduring change== from past experience {3}
+~ ==Habituation==: the response falls with repetition {5}
+~ ==Sensitization==: the response grows with repetition {6}
+~ Non-associative learning needs only ==one stimulus== {4}
+~ ==Behavior== = any observable response, even vomiting {3}
+## ما هو الـ learning؟ {3}
+تغير ==ثابت نسبيًا== في الـ behavior أو الـ knowledge، سببه ==previous experience== مع stimuli وresponses.
+كلمة behavior تعني أي ==observable response==، حتى الـ fainting والـ salivating والـ vomiting.
+## الأنواع الثلاثة {4, 7}
+| النوع | الفكرة | أمثلة
+| ==Non-associative== | تتغير قوة الاستجابة لـ ==stimulus واحد== يتكرر | Habituation, sensitization
+| ==Associative== | ربط ==بين شيئين==: stimulus مع stimulus، أو behavior مع stimulus | Classical, operant conditioning
+| ==Cognitive== | ==Mental processes== مثل attention وmemory. يحدث بالملاحظة أو التقليد، وقد يحدث ==بلا reward وبلا سلوك ظاهر== | تعلّم مهارة بمشاهدة شخص آخر
+* السلايد 3 يعدّ ثلاثة أنواع: classical وoperant وcognitive. السلايدان 4 و7 يعدّانها: non-associative وassociative وcognitive. الفرق في التقسيم فقط، لأن الـ classical والـ operant هما فرعا الـ ==associative==. اعتمد تقسيم السلايدين 4 و7.
+## Habituation أم Sensitization؟ {5-6}
+^ Habituation ; الاستجابة تقل ; ok ; stimulus يتكرر ==ولا يؤذي ولا يكافئ==. المريض الجديد ينتبه إلى صوت الـ monitor، وبعد التكرار لا يكاد يسمعه.
+^ Sensitization ; الاستجابة تزيد ; bad ; التكرار ==يضخّم== الاستجابة. لمس جرح مؤلم مرات كثيرة يجعل ==اللمس الخفيف== أشد ألمًا.
+? Habituation من habit: تعودتَ، فاستجابتك أقل. Sensitization من sensitive: صرتَ حساسًا، فاستجابتك أكثر.
+## Classical أم Operant؟ نظرة أولى {7}
+| السؤال | ==Classical== | ==Operant==
+| ما الذي يرتبط؟ | Stimulus مع stimulus | ==Behavior مع consequence==
+| ماذا يتغير؟ | Neutral stimulus يكتسب القدرة على إثارة response | ==احتمال تكرار== السلوك يزيد أو يقل
+=> stimulus واحد يتكرر = non-associative: تقل الاستجابة في الـ habituation وتزيد في الـ sensitization. ربط شيئين = associative.
+Q C2 5 ~ On his first day in hospital a patient {notices every beep} of the heart monitor. By the third day he {hardly hears it}. This change is called:
++ Habituation
+- Sensitization // الاستجابة تزيد مع التكرار
+- Extinction // زوال ربط سبق تعلّمه، ولا يوجد ربط هنا
+- Operant conditioning // يحتاج إلى consequence بعد السلوك
+- Spontaneous recovery // عودة استجابة بعد زوالها
+= الصوت ==يتكرر ولا يؤذي ولا يكافئ==، فتقل الاستجابة له.
+Q C2 6 ~ The skin around a wound is touched {again and again} during dressing. By the end, even a {light touch hurts more} than it did at the start. This is an example of:
++ Sensitization
+- Habituation // الاستجابة تقل مع التكرار
+- Operant conditioning // لا يوجد سلوك تتبعه نتيجة
+- Generalization // انتقال الاستجابة إلى stimulus مشابه
+- Classical conditioning // لا يوجد stimulus ثانٍ يرتبط به
+= تكرار stimulus واحد ==ضخّم== الاستجابة.
+Q C2 7 ~ A student learns the steps of hand washing by {watching a nurse}. She {has not tried it} yet and {received no reward}. Which type of learning is this?
++ Cognitive learning
+- Operant conditioning // يحتاج إلى سلوك ثم consequence
+- Classical conditioning // يحتاج إلى اقتران stimulus مع stimulus
+- Shaping // تعزيز خطوات تقترب من الهدف
+- Sensitization // زيادة استجابة لـ stimulus متكرر
+= تعلّم بالملاحظة عبر ==attention وmemory==، بلا reward وبلا سلوك ظاهر.
+Q D1 4 ~ Habituation and sensitization are the two forms of:
++ Non-associative learning
+- Associative learning // فرعاه classical وoperant conditioning
+- Cognitive learning // يعتمد على mental processes
+- Operant conditioning // يعتمد على نتيجة السلوك
+- Classical conditioning // يعتمد على ربط stimulus مع آخر
+= في كليهما ==stimulus واحد== يتكرر، ولا يرتبط بشيء آخر.
+Q D2 3 ~ Which feature is part of the definition of learning?
++ It results from previous experience
+- It always needs an external reward // الـ cognitive learning يحدث بلا reward
+- It fades within a few minutes // التغير ثابت نسبيًا
+- It is limited to voluntary actions // الـ salivating والـ vomiting من الـ behavior أيضًا
+- It involves behavior but not knowledge // يشمل الاثنين
+= الـ learning تغير ثابت نسبيًا في الـ behavior أو الـ knowledge ==سببه خبرة سابقة==.
+N استجابة تقل مع تكرار stimulus غير مؤذٍ ; Habituation ; 5
+N استجابة تزيد مع تكرار الـ stimulus ; Sensitization ; 6
+N نوعا الـ associative learning ; Classical and operant conditioning ; 7
+N نوعا الـ non-associative learning ; Habituation and sensitization ; 4
+# p2 | Classical Conditioning | 8-17
+~ The ==CS== usually comes shortly before the ==UCS== {8}
+~ ==Unconditioned== = unlearned, ==conditioned== = learned {9}
+~ A ==neutral stimulus== becomes the CS after pairing {9}
+~ ==Extinction==: the CS is repeated without the UCS {17}
+~ ==Spontaneous recovery== needs no new pairing {17}
+## تجربة Pavlov {8, 10}
+الطعام يسبب salivation عند الكلب بالفطرة. لاحظ ==Pavlov== أن اللعاب يبدأ ==قبل وصول الطعام==: عند رؤية المساعد، أو سماع صوت الوعاء، أو اقتراب موعد الأكل. السبب أن هذه الإشارات ارتبطت بالطعام.
+يُقدَّم الجرس قبل الطعام بقليل، ويتكرر ذلك. بعد مدة يكفي ==الجرس وحده== ليسيل اللعاب.
+## العناصر {8-9}
+| العنصر | المعنى | في التجربة
+| ==Neutral stimulus== | لا يسبب conditioned response ==قبل التعلم== | الجرس في البداية
+| ==UCS== (unconditioned stimulus) | يسبب الاستجابة ==طبيعيًا== بلا تعلم | الطعام
+| ==UCR== (unconditioned response) | استجابة تلقائية ==غير متعلمة== | Salivation بسبب الطعام
+| ==CS== (conditioned stimulus) | كان neutral، ثم صار مؤثرًا ==بعد تكرار الاقتران== | الجرس بعد التدريب
+| ==CR== (conditioned response) | استجابة ==متعلمة== تشبه الـ UCR، وقد تكون أضعف | Salivation بسبب الجرس وحده
+%fig cond
+? Unconditioned = unlearned. Conditioned = learned. اسأل أولًا: ما الذي يؤثر بلا تعلم؟ هذا هو الـ UCS.
+## مثال Sara عند طبيب الأسنان {11, 16}
+العلاج المؤلم (UCS) يسبب anxiety بلا تعلم (UCR). تكررت معه رائحة الـ aftershave الخاص بالطبيب، فصارت ==الرائحة (CS)== وحدها تسبب ==anxiety (CR)==.
+## أربع ظواهر بعد الـ conditioning {11-17}
+| الظاهرة | المعنى | عند Sara
+| ==Generalization== | stimulus ==يشبه== الـ CS يسبب استجابة مشابهة | روائح قريبة من الـ aftershave تقلقها أيضًا
+| ==Discrimination== | استجابة لبعض الـ stimuli ==دون غيرها== | رائحة الـ nail polish لا تقلقها
+| ==Extinction== | يتكرر الـ CS ==بلا UCS==، فتضعف الـ CR | شمّت الرائحة كثيرًا بلا علاج مؤلم، فقلّ القلق
+| ==Spontaneous recovery== | تعود الـ CR بعد الـ extinction ==بلا أي اقتران جديد== | صادفت الطبيب بعد مدة، فعاد بعض القلق
+- كلما ==زاد الشبه== بالـ CS الأصلي زادت قوة الاستجابة. جرس قريب من صوت الجرس الأصلي يسبب salivation أيضًا.
+- منتج عبوته تشبه منتجًا مشهورًا يستفيد من الـ ==generalization==. والزبون الذي يعرف الأصلي من التقليد يستعمل الـ ==discrimination==.
+- الـ discrimination مفيدة، لأنها تجعل استجابتنا ==مناسبة لكل stimulus==.
+- الخوف من الـ needle: إذا تكررت رؤية الـ needle ==بلا ألم== قلّ الخوف. هذه extinction.
+! الـ extinction ==لا تمسح== ما تعلمه الشخص. الدليل أن الاستجابة قد تعود وحدها في الـ spontaneous recovery.
+=> الـ UCS يعمل بالفطرة، والـ CS يعمل بعد الاقتران. CS بلا UCS مرات كثيرة = extinction، وعودة الاستجابة بعدها = spontaneous recovery.
+Q C2 9 ~ A child cries when he gets a {painful injection}. The nurse always carries a {blue tray} on these visits. Now he cries {as soon as the tray appears}. The blue tray has become the:
++ Conditioned stimulus
+- Unconditioned stimulus // هو الـ injection المؤلم
+- Neutral stimulus // كان كذلك قبل الاقتران فقط
+- Positive reinforcer // شيء محبوب يأتي بعد السلوك
+- Conditioned response // البكاء بسبب الـ tray
+= الـ tray كان عاديًا، ثم صار يسبب البكاء ==بعد اقترانه بالـ injection==.
+Q C2 9 ~ Each dose of a drug makes a patient vomit. After several visits she feels {sick on entering the clinic}, {before any drug is given}. Her nausea at the door of the clinic is the:
++ Conditioned response
+- Unconditioned response // القيء الذي يسببه الدواء نفسه
+- Conditioned stimulus // هو مكان الـ clinic
+- Unconditioned stimulus // هو الدواء
+- Extinguished response // استجابة زالت بعد التكرار بلا دواء
+= هذه استجابة ==متعلمة==، لأن سببها المكان لا الدواء.
+Q C2 17 ~ A man has {learned to fear needles} after painful injections. He then handles a needle {every day for weeks} and {no pain follows}. His fear gradually fades. This is:
++ Extinction
+- Generalization // انتقال الاستجابة إلى stimulus مشابه
+- Discrimination // استجابة لـ stimulus دون غيره
+- Spontaneous recovery // عودة الخوف بعد زواله
+- Sensitization // الاستجابة تزيد مع التكرار
+= تكرر الـ ==CS (الـ needle) بلا UCS (الألم)==، فضعفت الـ CR.
+Q C2 17 ~ A girl's learned fear of dogs {disappeared} after weeks of calm visits to a friendly dog. Two months later, {without any new bad event}, she sees a dog and {feels some fear again}. This is:
++ Spontaneous recovery
+- Extinction // هي مرحلة زوال الخوف
+- Negative reinforcement // إزالة شيء مزعج فيزيد السلوك
+- Discrimination // تمييز stimulus عن آخر
+- Habituation // نقص الاستجابة مع التكرار
+= الـ CR ==عادت بعد الـ extinction== بلا اقتران جديد.
+Q D2 15 ~ As a new stimulus becomes more similar to the original conditioned stimulus, the conditioned response to it becomes:
++ Stronger
+- Weaker // العكس، فالشبه يقوّي الاستجابة
+- Extinct // الـ extinction تحتاج إلى تكرار الـ CS بلا UCS
+- Unlearned // الـ CR استجابة متعلمة دائمًا
+- Delayed // المحاضرة تربط الشبه بالقوة لا بالوقت
+= هذه قاعدة الـ ==generalization==: شبه أكبر = استجابة أكبر.
+Q M2 8-10 ~ After training, a bell alone makes a dog salivate because the bell has been:
++ Paired many times with food
+- Repeated many times without food // هذا يسبب extinction
+- Given as a reward for salivating // هذا operant conditioning
+- Linked to saliva since birth // هذا وصف الـ UCS، والجرس متعلم
+- Heard while another dog ate // هذا تعلّم بالملاحظة
+= ==الاقتران المتكرر== مع الـ UCS هو الذي يحوّل الـ neutral stimulus إلى CS.
+N الـ UCS في تجربة Pavlov ; Food ; 9
+N الـ bell قبل التدريب ; Neutral stimulus ; 8
+N الـ bell بعد التدريب ; Conditioned stimulus ; 9
+N الفرق بين generalization وdiscrimination ; Similar stimuli, same response vs different stimuli, different responses ; 16
+N ماذا نسمي تكرار الـ CS بلا UCS؟ ; Extinction ; 17
+# p3 | Operant Conditioning | 18-30
+~ ==Reinforcement== makes a behavior more likely {23}
+~ ==Punishment== makes a behavior less likely {28}
+~ ==Positive== = add something, ==negative== = remove it {22}
+~ ==Escape and avoidance== are negative reinforcement {26}
+~ ==Money== is a secondary reinforcer {24}
+## الفكرة {18-20}
+يُسمى أيضًا ==instrumental conditioning==، وصاحبه ==B.F. Skinner==. السلوك يأتي أولًا، ثم تأتي ==consequence== تزيد احتمال تكراره أو تقلله.
+في الـ ==Skinner box== يتعلم rat أن يضغط lever:
+- ينزل له ==food== بعد الضغط = positive reinforcement.
+- يتوقف ==electric shock== بعد الضغط = negative reinforcement.
+الـ ==Law of Effect==: الاستجابة التي تعطي نتيجة مرغوبة تثبت وتُتعلَّم.
+* السلايد 19 يضع الـ Law of Effect تحت اسم Skinner، لكن صاحب القانون هو Thorndike، وبنى Skinner عليه. في الامتحان: الـ operant conditioning والـ Skinner box = ==Skinner==. وإذا كان السؤال عن صاحب الـ Law of Effect فاختر ==Thorndike== إن وُجد بين الخيارات.
+## سؤالان يحلان كل مسألة {21-23, 26, 28}
+هل السلوك ==زاد أم قل==؟ وهل ==أضفنا شيئًا أم أزلناه==؟
+| النتيجة | Positive = نضيف | Negative = نزيل
+| ==Reinforcement==: السلوك يزيد | نضيف شيئًا ==محبوبًا==: أنهى الطفل واجبه فمدحناه | نزيل شيئًا ==مزعجًا==: ربط السائق الحزام فسكت صوت التنبيه
+| ==Punishment==: السلوك يقل | نضيف شيئًا ==مزعجًا==: واجب إضافي بسبب سوء السلوك | نزيل شيئًا ==محبوبًا==: منع الهاتف أسبوعًا
+%fig oper
+! الـ ==negative reinforcement ليس punishment==. كلمة negative تعني "إزالة" ولا تعني "سيئ". وكلمة reinforcement تعني دائمًا أن السلوك ==يزيد==.
+* النص العربي في السلايد 28 يقول إن العقوبة "تعزز" الالتزام بالقوانين. لا تعدّها reinforcement: المقصود أن السلوك ==السيئ يقل==، فهي punishment.
+## Negative reinforcement: Escape أم Avoidance؟ {22, 26-27}
+^ Escape ; المزعج موجود الآن ; warn ; السلوك ==ينهيه==. مريض panic disorder يشتد قلقه في mall مزدحم، فيخرج فيهدأ. في المرة القادمة يخرج أسرع.
+^ Avoidance ; المزعج لم يحدث بعد ; n ; السلوك ==يمنعه==. مريض social anxiety يقول إنه مريض كي لا يحضر اجتماع الغد.
+الراحة التي يشعر بها المريض هي التي تجعل الخروج أو الغياب ==أكثر تكرارًا==.
+## Primary أم Secondary reinforcer؟ {24}
+^ Primary ; طبيعي ; ok ; يلبي ==حاجة بيولوجية==: food, water, sleep, warmth.
+^ Secondary ; مكتسب ; n ; أخذ قيمته من ==ارتباطه بـ primary reinforcer==، مثل ==money==.
+## Shaping {25}
+نعزز ==خطوات تقترب بالتدريج== من السلوك المطلوب. في الـ toilet training نمدح الطفل عندما يطلب الذهاب، ثم عندما يدخل الحمام، ثم عندما يجلس، ثم عندما ينجح. ويأتي الـ reinforcer ==فورًا== بعد السلوك.
+## لماذا يفشل الـ punishment الشديد على المدى الطويل؟ {29}
+- يتجنب الطفل ==الشخص الذي يعاقبه==، لا السلوك الخاطئ.
+- يشجعه على ==الكذب==.
+- يولّد ==fear and anxiety==، وهذا لا يساعد على التعلم.
+- الضرب يقدم للطفل ==model== للـ aggression.
+## كيف يصبح أكثر فاعلية؟ {30}
+- ==Immediate==: بعد السلوك مباشرة.
+- ==Consistent==: نفّذ ما وعدت به، ولا تجعل العقوبة شديدة مرة وخفيفة مرة.
+- ==Paired==: أضف إليه reinforcement للسلوك الصحيح.
+=> Reinforcement = السلوك يزيد، وpunishment = السلوك يقل. Positive = نضيف، وnegative = نزيل. إذا زال شيء مزعج فزاد السلوك = negative reinforcement.
+Q C2 28 ~ A teenager keeps missing his curfew. His parents {take away his phone for a week}, and he then comes home late {less often}. This is:
++ Negative punishment
+- Negative reinforcement // نزيل شيئًا مزعجًا فيزيد السلوك
+- Positive punishment // نضيف شيئًا مزعجًا
+- Positive reinforcement // نضيف شيئًا محبوبًا فيزيد السلوك
+- Shaping // تعزيز خطوات تقترب من الهدف
+= السلوك ==قلّ== بعد ==إزالة شيء محبوب==.
+Q C2 27 ~ A woman is {expected to give a talk tomorrow} and dreads it. She {reports sick} and stays at home, and she does the same before the next talk. Her behavior is best described as:
++ Avoidance
+- Escape // المزعج موجود فعلًا والسلوك ينهيه
+- Shaping // تعزيز خطوات متدرجة
+- Positive punishment // إضافة شيء مزعج تقلل السلوك
+- Negative punishment // إزالة شيء محبوب تقلل السلوك
+= الموقف ==لم يحدث بعد==، والسلوك منعه. لو خرجت أثناء الـ talk لكان escape.
+Q C3 26 ~ A child {screams in the shop until his father buys sweets}, then goes quiet. On later visits the father {buys sweets sooner}. What maintains the father's behavior?
++ Negative reinforcement
+- Positive reinforcement // هذا ما يحدث للطفل: صراخ ثم حلوى
+- Negative punishment // إزالة شيء محبوب فيقل السلوك
+- Habituation // نقص الاستجابة لشيء متكرر
+- Extinction // الـ CS يتكرر بلا UCS
+= شراء الحلوى ==أوقف الصراخ المزعج==، فزاد سلوك الأب. انتبه إلى الشخص الذي يسأل عنه السؤال.
+Q C2 25 ~ A therapist wants a silent child to speak. She praises him first for {looking at her}, later only for {making a sound}, and finally only for {saying a word}. This technique is:
++ Shaping
+- Extinction // تضعف الاستجابة ولا تبني سلوكًا جديدًا
+- Avoidance // سلوك يمنع شيئًا مزعجًا
+- Negative punishment // تقلل السلوك بإزالة شيء محبوب
+- Generalization // انتقال الاستجابة إلى stimulus مشابه
+= تعزيز ==خطوات تقترب بالتدريج== من السلوك النهائي.
+Q D1 24 ~ Which of the following is a secondary reinforcer?
++ Money
+- Water // primary، يلبي العطش
+- Sleep // primary، يلبي الحاجة إلى الراحة
+- Warmth // primary، يقلل البرد
+- Food // primary، يلبي الجوع
+= المال لا يلبي حاجة بيولوجية بنفسه، بل اكتسب قيمته من ==ارتباطه بـ primary reinforcers==.
+Q M2 29 ~ Hitting a child for fighting may lead him to fight more, because hitting:
++ Gives him a model to copy
+- Removes something he likes // هذا negative punishment
+- Satisfies a biological need // هذا primary reinforcer
+- Follows the act too quickly // السرعة تجعل الـ punishment أفضل
+- Takes away his fear of adults // العقاب الشديد يزيد الخوف
+= الضرب نفسه ==مثال على الـ aggression==، والطفل يقلد ما يراه.
+Q X2 30 ~ Punishment works better under all of the following conditions EXCEPT:
++ It is severe one day and mild the next
+- It follows the behavior at once // شرط مذكور: immediate
+- It is carried out as promised // شرط مذكور: consistent
+- It stays at the same strength // شرط مذكور: consistent
+- It is combined with reward for good behavior // شرط مذكور: paired
+= العقوبة المتقلبة تجعل الطفل ==يجرّب حظه== ويكرر السلوك.
+N الـ negative reinforcement في جملة ; Removes something unpleasant, so the behavior increases ; 26
+N الـ negative punishment في جملة ; Removes something liked, so the behavior decreases ; 28
+N الفرق بين escape وavoidance ; Stops it now vs prevents it before it happens ; 26-27
+N الاسم الآخر للـ operant conditioning ; Instrumental conditioning ; 18
+N ثلاثة شروط لـ punishment أفضل ; Immediate, consistent, paired with reinforcement ; 30
+# p4 | Cognitive وObservational Learning | 31-38
+~ ==Insight== = a sudden solution, the "aha!" moment {32}
+~ ==Trial and error== = gradual success after mistakes {33}
+~ ==Köhler==: chimpanzee, box and banana = insight {34}
+~ ==Thorndike==: the cat = trial and error {34}
+~ ==Bandura==: attention, memory, imitation, motivation {35}
+## ما هو الـ cognitive learning؟ {31}
+تعلّم يعتمد على ==mental processes== مثل الـ attention والـ memory. يكوّن الشخص ==صورة ذهنية للعالم==، ثم يعمل على هذه الصورة لا على العالم نفسه.
+- تعلّم ==active==.
+- ==لا يحتاج إلى external reward== ولا إلى سلوك ظاهر.
+## Insight أم Trial and error؟ {32-34}
+| السؤال | ==Insight== | ==Trial and error==
+| كيف يأتي الحل؟ | ==فجأة==، بعد فهم العلاقة بين أجزاء المشكلة | ==بالتدريج==، بعد محاولات وأخطاء
+| التجربة | ==Köhler==: chimpanzee يضع box تحت الموزة، أو يصل عصا بأخرى | ==Thorndike==: cat يجرّب حركات كثيرة حتى يفتح الباب
+| مثال طبي | عطش وكثرة تبول ونقص وزن وglucose مرتفع، ثم فجأة: "Aha!" هذا diabetes mellitus | قياس blood pressure: خطأ في الـ cuff، ثم خطأ في الوضعية، ثم قياس صحيح
+| مثال يومي | يرى كرسيًا فيدرك أنه يستطيع الوقوف عليه ليصل إلى الكتاب | يجرّب أزرار الـ remote حتى يعمل الـ TV
+* المحاضرة تضع الـ trial and error مع الـ cognitive learning. كتب كثيرة تضعه مع الـ operant learning، لأن النجاح هو الذي يثبّت السلوك. في الامتحان ==اتبع تصنيف المحاضرة==.
+## Observational learning {35-37}
+صاحبه ==Bandura==. نتعلم ==بمشاهدة model== ثم تقليده. قد تأتي المكافأة من الداخل (==self-reward==)، فلا نحتاج إلى external reward، ولا إلى تنفيذ السلوك وقت التعلم.
+| العملية | بكلمة واحدة | امرأة تخاف من الـ spiders
+| 1. ==Attention== | Watch | تراقب شخصًا هادئًا يحمل spider
+| 2. ==Memory== | Remember | تحفظ المشهد في ذاكرتها
+| 3. ==Imitation== | Do | تستعمل ما حفظته وتحمل spider بهدوء مثله
+| 4. ==Motivation== | Want | تريد أن تتخلص من خوفها لتذهب إلى الـ camping مع صديقاتها
+? رتّبها هكذا: شاهِد، تذكّر، افعل، وليكن لديك سبب.
+## كيف يستفيد الطبيب؟ {38}
+- ==شجّع وامدح== المريض الذي يلتزم بالعلاج: هذا reinforcement يقوّي السلوك الصحي.
+- التوبيخ والعقاب ==ضعيفا الأثر== على المدى الطويل.
+- كن أنت الـ ==model==: المريض وأهله يتعلمون من سلوكك وطريقة كلامك.
+- تجارب المريض السابقة والـ conditioning تفسر ==خوفه أو رفضه== اليوم.
+=> حل مفاجئ = insight (Köhler). حل بعد أخطاء = trial and error (Thorndike). تعلّم بالمشاهدة = observational (Bandura) وله أربع عمليات.
+Q C2 32 ~ For an hour a student cannot explain a patient's thirst, weight loss and frequent urination. {Suddenly the findings fit together} and she says {"Of course!"} and names the disease. This is:
++ Insight learning
+- Trial-and-error learning // حل تدريجي بعد محاولات فاشلة
+- Observational learning // يحتاج إلى مشاهدة model
+- Classical conditioning // اقتران stimulus مع stimulus
+- Operant conditioning // consequence تغيّر السلوك
+= الحل جاء ==فجأة== بعد إدراك العلاقة بين الأعراض.
+Q C3 36 ~ A man who fears injections {watches his calm sister} being vaccinated and can {describe every step afterwards}. He {badly wants to travel}, which requires the vaccine. At his turn he {cannot do what she did}. Which process is missing?
++ Imitation
+- Attention // راقب أخته جيدًا
+- Memory // وصف الخطوات بعد ذلك
+- Motivation // يريد السفر بشدة
+- Insight // ليست من عمليات Bandura الأربع
+= شاهد وتذكّر ولديه سبب، لكنه لم يستطع ==تحويل ما حفظه إلى فعل==.
+Q C2 38 ~ A patient with hypertension has {taken every tablet this month}. Which reply from his doctor best applies reinforcement?
++ "Well done, you kept to the plan"
+- "You will have a stroke if you stop" // تخويف وليس reinforcement
+- "Why did you miss so many last year?" // توبيخ على الماضي
+- "Here is your next appointment date" // لا يعزز السلوك
+- "I expected you to forget again" // نقد يضعف السلوك الجيد
+= المدح بعد السلوك الصحي ==يزيد احتمال تكراره==.
+Q D2 33 ~ Which feature separates trial-and-error learning from insight learning?
++ The answer is reached gradually
+- The answer comes all at once // هذا insight
+- A model must be watched // هذا observational learning
+- No attempts are needed // المحاولات أساس هذا النوع
+- Two stimuli must be paired // هذا classical conditioning
+= ==محاولات وأخطاء ثم نجاح==. في الـ insight يأتي الحل فجأة.
+Q D1 34 ~ The chimpanzee that moved a box under a hanging banana and climbed on it was studied by:
++ Köhler
+- Thorndike // الـ cat والـ trial and error
+- Pavlov // الـ dog والـ classical conditioning
+- Skinner // الـ rat والـ operant conditioning
+- Bandura // الـ observational learning
+= تجربة ==box and banana== لـ Köhler مثال على الـ ==insight==.
+Q M2 35 ~ According to Bandura, a person can learn by observation even when there is no:
++ External reward
+- Attention to the model // العملية الأولى
+- Memory of what was seen // العملية الثانية
+- Ability to imitate // العملية الثالثة
+- Reason to act // الـ motivation، العملية الرابعة
+= الـ observational learning ==لا يشترط external reward==، بخلاف الـ operant conditioning. أما العمليات الأربع فضرورية.
+N صاحب الـ observational learning ; Bandura ; 35
+N عمليات Bandura الأربع ; Attention, memory, imitation, motivation ; 35-36
+N تجربة Thorndike ; Cat, trial-and-error learning ; 34
+N تجربة Köhler ; Chimpanzee, insight learning ; 34
+N نوع التعلّم في لحظة الـ "aha!" ; Insight learning ; 32

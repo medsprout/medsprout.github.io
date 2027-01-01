@@ -1,0 +1,313 @@
+@ y03 | Emotions | المشاعر: معناها وأنواعها ودوائرها في الدماغ | drive
+> 4 أجزاء: معنى emotion وfeeling وaffect وmood، ثم أنواع الـ emotions، ثم النظريات ودوائر الخوف في الدماغ، ثم الأعراض غير الطبيعية.
+# p1 | Emotion وFeeling وAffect وMood | 3-16
+~ ==Emotion== is short-lived, ==mood== is sustained {7, 10}
+~ ==Affect== = what the clinician observes {11}
+~ ==Mood== = what the patient reports over time {11}
+~ Fight or flight = ==sympathetic== nervous system {15}
+~ Emotions are ==subjective== and perception based {5}
+## ما هي الـ emotion؟ {5-7}
+حالة شعورية معقدة تسبب ==تغيرات في الجسم والنفس==، فتؤثر في التفكير والسلوك. وغالبًا تمس الـ ==ego==: حقوقي، واحترامي، وسلامتي.
+- ==قصيرة==، ويثيرها حدث محدد.
+- ==Subjective==: تعتمد على إدراك كل شخص. سيارة تقطع الطريق فجأة: سائق يغضب، وآخر يخاف، وثالث لا يهتم.
+## مكونات الـ emotion {4, 7}
+مثال: الأستاذ يسأل طالبًا سؤالًا صعبًا أمام الجميع.
+| المكوّن | المعنى | عند الطالب
+| ==Cognitive appraisal== | تفسير الموقف | "قد لا أعرف الجواب"
+| ==Subjective experience== | الشعور نفسه | قلق وإحراج
+| ==Physiological response== | تغيرات تلقائية في الجسم | تسارع القلب، تعرّق الكفين
+| ==Behavioral expression== | ما يراه الآخرون | تردد، صوت مرتجف، تجنب النظر
+* السلايد 7 يذكر ==ثلاثة مكونات==، والسلايد 4 يذكر ==أربعة== لأنه يضيف الـ cognitive appraisal. إذا سُئلت عن العدد فانظر إلى الخيارات: إن ظهر appraisal بينها فالعدد أربعة.
+## الجسم أمام الخطر {14-16}
+^ Physiological response ; تلقائي ; bad ; يقوده الـ ==sympathetic nervous system==: sweating, racing heart, rapid breathing, ==dilated pupils==, decreased digestion.
+^ Behavioral response ; يراه الآخرون ; warn ; ==Freeze, flight or fight==، مع تعابير الوجه والـ body language. فهم هذه التعابير جزء من ==emotional intelligence==.
+## أربع كلمات متشابهة {7-13}
+| الكلمة | المعنى | مثال
+| ==Emotion== | استجابة ==قصيرة== لحدث محدد | خوف عند رؤية snake
+| ==Feeling== | تجربة ==ذاتية==، جسدية أو عاطفية | ألم القدم بعد الدوس على مسمار، أو دفء العناق
+| ==Affect== | التعبير ==الظاهر== في الوجه والصوت ولغة الجسد | وجه عابس وذراعان متقاطعتان
+| ==Mood== | حالة ==منتشرة ومستمرة== تلوّن نظرة الشخص إلى العالم، وقد لا يكون لها سبب محدد | irritable لعدة أيام
+! ==Mood== = ما ==يقوله المريض== عن شعوره خلال مدة. ==Affect== = ما ==يراه الطبيب== وقت الفحص. وقد ==لا يتطابقان== (not congruent).
+## كيف نصف كل واحد؟ {8, 10-11}
+- الـ mood: النوع وintensity وduration وfluctuations.
+- الـ affect: normal range أو ==constricted أو blunt أو flat==.
+=> Emotion قصيرة ولها سبب، وmood طويل ويقوله المريض، وaffect ظاهر ويراه الطبيب. والـ sympathetic يقود تغيرات الجسم.
+Q C2 10,11 ~ A patient {tells his doctor} that he has felt low {for most of the past month}, with no clear reason. In psychiatric terms he is describing his:
++ Mood
+- Affect // ما يلاحظه الطبيب وقت الفحص
+- Cognitive appraisal // تفسير موقف معين
+- Behavioral response // سلوك ظاهر مثل الهروب
+- Emotional intelligence // فهم تعابير المشاعر
+= حالة ==مستمرة يقولها المريض بنفسه== = mood.
+Q C2 8,11 ~ During the interview a psychiatrist writes: {"His face hardly moves, and his voice stays on one tone."} What is being recorded?
++ Affect
+- Mood // يُعرف من كلام المريض خلال مدة
+- Feeling // تجربة ذاتية داخلية
+- Cognitive appraisal // تفسير المريض للموقف
+- Physiological response // مثل تسارع القلب
+= الوجه ونبرة الصوت ==تعبير ظاهر يراه الطبيب==.
+Q C3 8 ~ A woman says she has been {deeply sad since she lost her job}, yet she {smiles and jokes} throughout the visit. Her affect is best described as:
++ Not congruent with her mood
+- Congruent with her mood // المزاج حزين والوجه ضاحك
+- Flat, with no expression // هي تبتسم وتمزح
+- Blunted in its intensity // التعبير عندها واضح
+- Constricted in its range // هذا تعبير محدود، وهي تعبّر بوضوح
+= ما ==تقوله== (حزن) لا يطابق ما ==نراه== (ضحك).
+Q C2 15,16 ~ A hiker meets a snake. {His heart races, his palms sweat and his pupils widen.} Which system controls these changes?
++ Sympathetic nervous system
+- Parasympathetic nervous system // يعمل في الراحة، لا في الـ fight or flight
+- Somatic motor nerves // للحركة الإرادية
+- Visual cortex // يحلل الصورة
+- Prefrontal cortex // للتفكير والقرار
+= الـ ==sympathetic== يجهز الجسم للـ ==fight or flight==.
+Q D2 14-16 ~ Which reaction to a threat is a behavioral response rather than a physiological one?
++ Freezing on the spot
+- Sweating of the palms // physiological
+- Widening of the pupils // physiological
+- Rapid breathing // physiological
+- Slowing of digestion // physiological
+= ==Freeze, flight, fight== أفعال يراها الآخرون. الباقي تغيرات تلقائية في الجسم.
+Q D1 10,13 ~ Compared with an emotion, a mood is:
++ Longer lasting
+- Always abnormal // قد يكون إيجابيًا وطبيعيًا
+- Always triggered by an event // قد لا يكون له سبب محدد
+- Seen only by the clinician // هذا وصف الـ affect
+- Without effect on thinking // الـ mood يلوّن نظرة الشخص إلى العالم
+= الـ mood ==pervasive and sustained==، والـ emotion قصيرة.
+Q M2 5,6 ~ The same car cuts in front of two drivers. One is furious and the other is frightened. They react differently because emotions:
++ Depend on personal perception
+- Are fixed by the event itself // الحدث واحد والاستجابة مختلفة
+- Are the same in all people // هي خاصة بكل فرد
+- Involve the body but not thought // تؤثر في الاثنين
+- Last for weeks once they start // هذا أقرب إلى الـ mood
+= الـ emotion ==subjective==: كل شخص يفهم الحدث بطريقته.
+N Mood أم affect: ما يقوله المريض عن شعوره؟ ; Mood ; 11
+N Mood أم affect: ما يلاحظه الطبيب؟ ; Affect ; 11
+N أوصاف الـ affect ; Normal, constricted, blunt, flat ; 8
+N الجهاز الذي يقود الـ fight or flight ; Sympathetic nervous system ; 15
+N ثلاث استجابات سلوكية للخطر ; Freeze, flight, fight ; 16
+# p2 | Primary وSecondary وTertiary Emotions | 17-20, 37
+~ The lecture lists ==8 primary== emotions {17}
+~ ==Secondary== emotions need cognitive processing {17}
+~ ==Tertiary==: nostalgia, existential angst, fulfillment {18}
+~ Joy + "I achieved something" → ==pride== {20}
+~ Fear or sadness + "I did wrong" → ==guilt== {20}
+## ثلاث طبقات {17-18, 37}
+| الطبقة | الصفة | القائمة
+| ==Primary== | ==أول استجابة== فورية للحدث | Love, joy, surprise, anger, sadness, fear, disgust, anticipation
+| ==Secondary== | تنشأ من الـ primary بعد ==تفكير وتقييم==، وتتأثر بالمجتمع والثقافة | ==Guilt, shame, pride, embarrassment, jealousy==
+| ==Tertiary== | أعمق: ==self-reflection== وتاريخ الشخص وعلاقاته، وتختلف كثيرًا بين الناس | ==Nostalgia, existential angst, fulfillment==
+الـ secondary emotion كثيرًا ما ==تُخفي== الـ primary emotion التي تحتها.
+- ==Nostalgia==: الحنين إلى الماضي.
+- ==Existential angst==: القلق الوجودي.
+- ==Fulfillment==: الشعور بالإنجاز والرضا.
+* قوائم أخرى معروفة، مثل قائمة Plutchik، تضع trust مكان love. في الامتحان اعتمد قائمة المحاضرة: ==love واحدة من الثمانية==.
+## ما الذي يثير كل primary emotion؟ {19}
+| Emotion | يثيرها
+| ==Surprise== | شيء ==غير متوقع==: صوت مفاجئ أو خبر مفاجئ
+| ==Anticipation== | ==انتظار== شيء قادم: نتيجة امتحان أو سفر
+| ==Disgust== | طعم أو رائحة أو سلوك ننفر منه
+| ==Anger== | ظلم أو إحباط
+| ==Sadness== | فقدان أو خيبة أو رفض
+| ==Fear== | خطر حقيقي أو متخيَّل
+| ==Joy, love== | نجاح أو خبر سار، ومحبة الأهل والأصدقاء
+## من primary إلى secondary: الفكرة هي التي تحوّلها {20}
+| الموقف | الـ primary | الفكرة | الـ secondary
+| خطأ أثناء تقديم عرض | Fear | "تصرفتُ بشكل سيئ، ماذا سيقول الناس؟" | ==Shame==
+| خطأ طبي أضرّ بمريض | Fear, sadness | "فعلتُ شيئًا خاطئًا" | ==Guilt==
+| نجاح في امتحان صعب | Joy | "أنجزتُ شيئًا مهمًا" | ==Pride==
+| جواب خاطئ أمام الصف | Fear, shame | "الجميع ينظر إليّ" | ==Embarrassment==
+| شخص يحبه يتحدث مع غيره | Love, anger | ==مقارنة==: "قد أخسره" | ==Jealousy==
+? Guilt عن الفعل: "فعلتُ خطأ". Shame عن رأي الناس: "ماذا سيقولون؟". Embarrassment عن النظرات: "الجميع ينظر إليّ".
+* السلايد 20 يكتب shame مع الـ primary في مثال الـ embarrassment، والسلايد 17 يضعها مع الـ secondary. إذا سُئلت عن نوع shame فاختر ==secondary==.
+=> Primary = فوري، وsecondary = primary + فكرة، وtertiary = تأمل في الحياة كلها. سؤال السلايد 37 عن الـ nostalgia، وجوابه tertiary.
+Q C2 20 ~ A junior doctor gives the wrong dose and the patient is harmed. He feels {afraid and sad}, and keeps thinking {"I did something wrong"}. Which secondary emotion is this?
++ Guilt
+- Embarrassment // الفكرة: الجميع ينظر إليّ
+- Jealousy // فيها مقارنة مع شخص آخر
+- Anger // primary، ولا يوجد غضب في القصة
+- Sadness // هذه primary
+= الفكرة تدور حول ==الفعل الخاطئ نفسه==.
+Q C2 20 ~ A man sees his fiancée laughing with a colleague. He feels love mixed with anger and thinks {"Maybe she prefers him"}. This emotion develops from {comparison} and is called:
++ Jealousy
+- Guilt // الفكرة: فعلتُ شيئًا خاطئًا
+- Shame // الفكرة: ماذا سيقول الناس عني؟
+- Anger // هذه primary، وهي جزء من البداية فقط
+- Disgust // primary، نفور من شيء
+= ==Love أو anger + مقارنة== مع شخص آخر.
+Q C2 18 ~ An old man hears a song from his school days and feels a {warm longing for the past}. In the lecture's classification this feeling is a:
++ Tertiary emotion
+- Primary emotion // استجابة فورية مثل fear أو joy
+- Secondary emotion // مثل guilt أو pride
+- Physiological response // تغير في الجسم مثل sweating
+- Behavioral response // فعل مثل الهروب
+= الحنين إلى الماضي هو ==nostalgia==، وينشأ من ==self-reflection== وتاريخ الشخص.
+Q M2 17,20 ~ A student passes a hard exam. What turns her joy into pride?
++ The thought that she achieved something
+- The speed of her heartbeat // استجابة جسدية ترافق الـ joy أيضًا
+- The smile on her face // تعبير ظاهر، لا فكرة
+- The fact that joy lasts for hours // المدة لا تغيّر نوع الـ emotion
+- The surprise of the good news // هذه primary أخرى
+= الـ secondary emotion تحتاج إلى ==cognitive interpretation== بعد الـ primary.
+Q X2 17 ~ All of the following are secondary emotions EXCEPT:
++ Anticipation
+- Embarrassment // secondary
+- Jealousy // secondary
+- Guilt // secondary
+- Pride // secondary
+= الـ ==anticipation== من الثمانية الـ primary.
+N الثمانية الـ primary emotions ; Love, joy, surprise, anger, sadness, fear, disgust, anticipation ; 17
+N خمس secondary emotions ; Guilt, shame, pride, embarrassment, jealousy ; 17
+N ثلاث tertiary emotions ; Nostalgia, existential angst, fulfillment ; 18
+N "فعلتُ شيئًا خاطئًا" تنتج أي emotion؟ ; Guilt ; 20
+N "ماذا سيقول الناس عني؟" تنتج أي emotion؟ ; Shame ; 20
+# p3 | النظريات ودوائر الخوف في الدماغ | 21-29, 32-35, 38
+~ ==James-Lange==: the body changes, then we feel {22}
+~ ==Facial feedback==: our face shapes what we feel {22}
+~ ==Cognitive appraisal==: meaning decides emotion {21}
+~ ==Fast circuit==: thalamus straight to the amygdala {25}
+~ ==Slow circuit== takes about 0.12 second {23}
+## لماذا نشعر بالخوف؟ ثلاث إجابات {21-22, 32}
+مثال المحاضرة: مديرك يتصل بك فجأة ويقول: "تعال إلى مكتبي".
+| المدخل | من أين تأتي الـ emotion؟ | في المثال
+| ==Peripheral theories== | من ==تغيرات الجسم== بعد الـ stimulus | يسرع قلبك وتتعرق، ==ثم== تشعر بالقلق
+| ==Cognitive appraisal theory== | من ==تفسيرك== للموقف | "أخطأتُ في شيء" ← قلق. "سيهنئني" ← فرح
+| ==Affective neuroscience== | من ==neural circuits== تقيّم الـ stimulus | Amygdala نشطة وضبط أقل من الـ prefrontal ← قلق
+## نوعان من الـ peripheral theories {22}
+^ James-Lange ; الجسم أولًا ; n ; ==Stimulus → body changes → feeling==. نحن قلقون ==لأن== القلب يسرع، وليس العكس.
+^ Facial feedback ; الوجه أولًا ; n ; يصل إلى الدماغ feedback من عضلات الوجه فيغيّر الشعور. ==الابتسام== يزيد الفرح، و==العبوس== يزيد القلق.
+%fig emo
+* السلايد 22 يقول إن الـ facial feedback يصل عبر الـ facial nerve. هذا العصب حركي أساسًا، والإحساس من الوجه ينقله الـ trigeminal nerve. إذا جاء السؤال من السلايد فاختر ==facial nerve==.
+? ابحث في السؤال عن كلمة واحدة: القلب والتعرق = James-Lange، الوجه = facial feedback، المعنى والتفسير = appraisal، الدوائر = neuroscience.
+## طريقان إلى الـ amygdala {23-26, 29, 33, 35}
+| السؤال | ==Slower circuit== | ==Faster circuit==
+| الطريق | Eyes → thalamus → ==visual cortex== → amygdala | Eyes → thalamus → ==amygdala==
+| الوقت | ==نحو 0.12 second== | أسرع، شبه فوري
+| الفائدة | يحدد ==ما هو== الشيء بدقة | ==إنذار== قبل أن تدرك ما رأيت، وهذا يساعد على البقاء
+## دور كل منطقة {22-29, 34, 38}
+| المنطقة | دورها
+| ==Thalamus== | Relay: يستقبل المعلومة من العين ويوزعها
+| ==Visual cortex== | يحلل الشكل والحجم واللون
+| ==Amygdala== | تكشف الخطر وتطلق الـ ==fear response==، وتدفع أيضًا نحو الـ reward
+| ==Prefrontal cortex== | ==Planning, decision-making, reasoning==. يوازن بين rewards and punishments، و==ينظم الـ emotions==، ويستعيد ذكرى الشعور
+- في الـ anxiety والـ phobias: ==نشاط الـ amygdala أعلى==، ويتغير اتصالها بالـ prefrontal cortex، فيضعف الضبط.
+- طالب يعرف أن عليه أن يدرس (prefrontal cortex)، لكن متعة الحفلة أقوى (amygdala)، فيذهب ثم يندم بعد الامتحان.
+=> الجسم أولًا = James-Lange، والتفسير أولًا = appraisal. الطريق السريع يتخطى الـ visual cortex. والـ amygdala تدق الإنذار، والـ prefrontal cortex يضبطه.
+Q C2 22 ~ After a near accident a driver says: {"My heart was pounding and my hands shook, and only then did I feel afraid."} His account fits best with the:
++ James-Lange theory
+- Cognitive appraisal theory // تبدأ بتفسير الموقف
+- Facial feedback hypothesis // تبدأ بتعبير الوجه
+- Affective neuroscience approach // يدرس neural circuits
+- Behavioral learning theory // تدرس التعلم لا مصدر الشعور
+= ==تغيرات الجسم جاءت أولًا==، ثم الشعور بالخوف.
+Q C2 21,22 ~ Two nurses get the same message: "See me at noon." One thinks {"I am in trouble"} and feels anxious. The other thinks {"I will be thanked"} and feels happy. Which approach explains this best?
++ Cognitive appraisal theory
+- James-Lange theory // تبدأ بتغيرات الجسم
+- Facial feedback hypothesis // تبدأ بتعبير الوجه
+- Psychoanalytic theory // تركّز على اللاوعي
+- Peripheral theories in general // تركز على الجسم لا على المعنى
+= الموقف واحد، و==التفسير مختلف==، فاختلفت الـ emotion.
+Q C2 25 ~ A walker {jumps back} from a dark curved shape {before he realises} that it is only a rope. Which pathway triggered the jump?
++ Thalamus to amygdala
+- Thalamus to visual cortex to amygdala // الطريق الأبطأ، وفيه يتحدد ما هو الشيء
+- Amygdala to visual cortex // الـ amygdala نهاية الطريق لا بدايته
+- Visual cortex to prefrontal cortex // للتحليل والتفكير، لا للإنذار الأول
+- Prefrontal cortex to thalamus // الـ prefrontal للقرار والتنظيم
+= الاستجابة جاءت ==قبل الإدراك الواعي== = faster circuit.
+Q C2 27,38 ~ A student compares {the fun of a trip tonight} with {the risk of failing tomorrow}, and decides to stay in and study. Which brain region weighs these outcomes?
++ Prefrontal cortex
+- Amygdala // تكشف الخطر وتدفع نحو المتعة
+- Thalamus // ينقل المعلومات
+- Visual cortex // يحلل الصورة
+- Cerebellum // للحركة والتوازن
+= تقدير ==rewards and punishments== واتخاذ القرار من عمل الـ prefrontal cortex.
+Q C3 22 ~ A man has a {severe phobia} of dogs. Brain imaging is done while he looks at a picture of a dog. Which pattern is most likely?
++ More amygdala activity, less prefrontal control
+- Less amygdala activity, more prefrontal control // العكس، وهذا يعني ضبطًا أفضل للخوف
+- Less amygdala activity, less thalamic relay // الـ amygdala أنشط في الـ phobia
+- More visual cortex activity, no amygdala response // الخوف يحتاج إلى الـ amygdala
+- No change from a person without fear // المحاضرة تذكر تغيرًا في التصوير
+= ==إنذار قوي وضبط ضعيف== = خوف زائد.
+Q D2 22 ~ According to the facial feedback hypothesis, holding a smile on the face tends to:
++ Increase the feeling of happiness
+- Change the meaning of the event // هذا cognitive appraisal
+- Speed up the heart before any feeling // هذا James-Lange
+- Hide the emotion without altering it // الفرضية تقول إن الشعور يتغير
+- Send signals straight to the thalamus // هذا وصف طريق النظر في دوائر الخوف
+= feedback من ==عضلات الوجه== إلى الدماغ يغيّر ما نشعر به.
+Q M2 23-26 ~ Compared with the slower fear circuit, the faster circuit saves time because it skips the:
++ Visual cortex
+- Thalamus // موجود في الطريقين
+- Amygdala // نهاية الطريقين
+- Eyes // بداية الطريقين
+- Body response // هي نتيجة الطريقين
+= الـ thalamus يرسل المعلومة ==مباشرة إلى الـ amygdala== بلا تحليل مفصل.
+N الترتيب في James-Lange ; Stimulus, body changes, feeling ; 22
+N نوعا الـ peripheral theories ; James-Lange, facial feedback ; 22
+N طريق الـ slower circuit ; Eyes, thalamus, visual cortex, amygdala ; 23
+N طريق الـ faster circuit ; Eyes, thalamus, amygdala ; 25
+N زمن الـ slower circuit ; About 0.12 second ; 23
+# p4 | Normal وAbnormal Emotional Reactions | 30-31, 36
+~ ==Grief== after a death is a normal reaction {30}
+~ Abnormal = ==prolonged impairment== in functioning {30}
+~ ==Anhedonia== = reduced ability to feel pleasure {31}
+~ ==Apathy== = reduced motivation or engagement {31}
+~ ==Flat affect== = almost no visible emotion {31}
+## متى تصبح الاستجابة غير طبيعية؟ {30}
+^ Normal ; استجابة مفهومة لحدث ; ok ; ==Grief== بعد وفاة شخص عزيز، أو خوف شخص كان سليمًا من ==تشخيص خطير==.
+^ Abnormal ; تعطل الحياة ; bad ; قد نفهم سببها أيضًا، لكن معها ==prolonged impairment== في الأداء اليومي.
+! وجود سبب واضح ==لا يكفي== لتحكم بأنها طبيعية. اسأل: كم طالت؟ وهل عطّلت عمله وحياته؟
+## كلمات يخلط بينها الطلاب {31, 36}
+| الكلمة | المعنى | ما يقابلها
+| ==Blunted affect== | التعبير ==أقل بكثير== من المعتاد | ==Flat affect==: التعبير ==غائب تقريبًا==
+| ==Anhedonia== | ==لا يستمتع== بما كان يحبه | ==Apathy==: ==لا دافع لديه== ولا يتفاعل
+| ==Euphoria== | سعادة ==مرتفعة بشكل غير عادي== | ==Dysphoria==: ضيق وعدم رضا ==مستمر==
+? Hedonia = متعة، فالـ anhedonia بلا متعة. Eu = جيد، وdys = سيئ.
+## باقي الأعراض {31}
+| العرض | المعنى
+| ==Depression== | حزن مستمر وlow mood وفقدان الاهتمام أو المتعة
+| ==Anxiety== | خوف وقلق زائد مع ترقب
+| ==Irritability== | ينزعج أو يغضب ==بسهولة==
+| ==Pathological guilt== | شعور بالذنب ==زائد أو في غير مكانه==
+| ==Fearfulness== | خوف ==أكبر من حجم الخطر==
+=> الاستجابة الطبيعية مفهومة ولا تعطّل الحياة طويلًا. لا متعة = anhedonia، ولا دافع = apathy، ولا تعبير = flat affect.
+Q C2 30 ~ {Three weeks} after his mother's death a man is tearful and misses her. He {has returned to work and looks after his children}. His reaction is best described as:
++ Normal grief
+- Abnormal emotional reaction // تحتاج إلى تعطل طويل في الأداء
+- Pathological guilt // لا يلوم نفسه
+- Dysphoria // ضيق مستمر، وليس حزنًا مفهومًا بعد وفاة
+- Apathy // ما زال يعمل ويهتم بأولاده
+= حزن مفهوم بعد فقدان، و==الأداء محفوظ==.
+Q C2 31,36 ~ A woman still {cooks, meets friends and goes to the market}, but says that {nothing gives her pleasure} any more. This symptom is:
++ Anhedonia
+- Apathy // نقص الدافع، وهي ما زالت نشيطة
+- Irritability // غضب سريع
+- Euphoria // سعادة زائدة
+- Flat affect // غياب التعبير الظاهر
+= الدافع موجود، لكن ==القدرة على الاستمتاع== نقصت.
+Q C2 31 ~ While describing a fire that destroyed his home, a patient shows {no change in face, voice or posture} {at any point}. This sign is called:
++ Flat affect
+- Blunted affect // التعبير قليل لكنه موجود
+- Anhedonia // فقدان المتعة، عرض يقوله المريض
+- Dysphoria // ضيق مستمر يشعر به المريض
+- Irritability // ينزعج بسهولة
+= غياب ==شبه كامل== للتعبير الظاهر.
+Q D1 31 ~ Reduced motivation and emotional engagement is the definition of:
++ Apathy
+- Anhedonia // نقص المتعة
+- Dysphoria // ضيق وعدم رضا مستمر
+- Anxiety // خوف وقلق زائد
+- Euphoria // سعادة مرتفعة بشكل غير عادي
+= الـ ==apathy== مشكلة في ==الدافع والاهتمام==، لا في المتعة.
+Q D2 30 ~ Which feature marks an emotional reaction to a stressful event as abnormal?
++ Prolonged loss of daily functioning
+- A clear link to the stressful event // موجود في النوعين
+- Crying in front of other people // قد يحدث في الـ grief الطبيعي
+- Onset within hours of the event // لا تجعلها السرعة غير طبيعية
+- Sadness that other people understand // هذا وصف الاستجابة الطبيعية
+= الحد الفاصل هو ==طول التعطل== في الأداء، لا وجود السبب.
+N نقص القدرة على الشعور بالمتعة ; Anhedonia ; 31
+N نقص الدافع والاهتمام ; Apathy ; 31
+N الفرق بين blunted وflat affect ; Markedly reduced vs almost absent ; 31
+N سعادة مرتفعة بشكل غير عادي ; Euphoria ; 31
+N مثال على استجابة طبيعية شديدة ; Grief after a loved one dies ; 30

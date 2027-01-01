@@ -1,0 +1,336 @@
+@ y10 | Thinking and Cognitive Distortions | أنواع التفكير وأخطاء التفكير | mind
+> 4 أجزاء: أنواع الـ thinking ونموذج Beck، ثم 18 نوعًا من الـ cognitive distortions في ثلاث مجموعات. لكل نوع جملة تكشفه.
+# p1 | Thinking ونموذج Beck | 2-10
+~ ==Concrete== thinking takes words literally {4}
+~ ==Abstract== thinking: apple and orange are both fruits {4}
+~ ==Critical== thinking checks evidence before concluding {6}
+~ Distortions also occur in ==healthy== people under stress {7}
+~ Beck: core → intermediate → ==automatic thoughts== {8-9}
+## خمسة أنواع من الـ thinking {3-6}
+| النوع | الفكرة | المثال
+| ==Concrete== | المعنى ==الحرفي== وما نراه مباشرة | يفهم مثل الـ glass houses على أنه ناس يسكنون بيوتًا من زجاج
+| ==Abstract== | ما وراء الكلام: similarities, ==metaphors==, concepts | Apple and orange: ==both are fruits==
+| ==Logical== | نتيجة مبنية على ==facts and valid reasoning== | Fever, productive cough, consolidation ← pneumonia
+| ==Creative== | فكرة ==new, original and useful== | طريقة جديدة لتحسين treatment adherence
+| ==Critical== | ==تقييم الأدلة== قبل قبول النتيجة | Fatigue وweight loss: نبحث عن anemia وthyroid disorders ونراجع الأدوية قبل أن نقول depression
+^ Logical ; يستنتج ; n ; الحقائق موجودة، فيربطها ويصل إلى النتيجة.
+^ Critical ; يتوقف ويفحص ; ok ; عنده احتمال، لكنه ==لا يقبله== قبل فحص الأسباب الأخرى.
+## ما هو الـ cognitive distortion؟ {7}
+==Systematic errors or biases in thinking==. يفسر الشخص الموقف أو نفسه أو المستقبل بطريقة غير دقيقة أو مبالغ فيها.
+- اسم آخر: ==thinking errors==.
+- ==ليس psychiatric disorder== بحد ذاته. يحدث عند الأصحاء أيضًا، وخصوصًا مع الـ ==stress==.
+- إذا تكرر وصار عادة، يسبب negative emotions وmaladaptive behaviors.
+## Beck: ثلاثة مستويات من الأعمق إلى الأسرع {8-9}
+| المستوى | ما هو | مثال
+| ==Core beliefs (schemas)== | عميقة وعامة: عن النفس والآخرين والعالم | "I am worthless", "I am unlovable"
+| ==Intermediate beliefs== | ==Rules, assumptions, attitudes== | "I must always succeed", "If I make a mistake, people will reject me"
+| ==Automatic thoughts== | ==سريعة== ومرتبطة بموقف محدد | "I will fail", "Everyone is judging me"
+الـ ==CBT== يكشف الـ unhelpful beliefs ويغيّرها في ==كل المستويات==.
+## من الموقف إلى السلوك {10}
+| الخطوة | المثال
+| 1. Situation | الطالب يحصل على 70%
+| 2. ==Automatic thought== | "I am a failure"
+| 3. Emotion | Sadness, anxiety, shame
+| 4. Behavior | يتجنب الدراسة والناس
+| 5. ==Consequence== | درجات أقل وdistress أكثر، ==فيقوى الاعتقاد الأول==
+! الموقف وحده لا يصنع الـ emotion. الذي يصنعه هو ==تفسير الشخص للموقف== (interpretation).
+=> Core belief عميق، وintermediate belief قاعدة، وautomatic thought فكرة سريعة. والـ thought يأتي قبل الـ emotion، والسلوك يقوّي الاعتقاد.
+Q C1 4 ~ A man is asked what "People who live in glass houses shouldn't throw stones" means. He answers, {"The glass of their house would break."} This answer shows:
++ Concrete thinking
+- Abstract thinking // يفهم المعنى البعيد: لا تنتقد غيرك وفيك العيب نفسه
+- Critical thinking // يقيّم الأدلة قبل قبول النتيجة
+- Creative thinking // يصنع فكرة جديدة ومفيدة
+- Logical thinking // يصل إلى نتيجة من facts وevidence
+= فهم المثل ==حرفيًا== ولم يصل إلى الـ metaphor. هذا ==concrete thinking==.
+Q C2 6 ~ A woman has fatigue and weight loss. Depression is {possible but not yet proven}. Which action by her physician shows critical thinking?
++ Checking for anemia and thyroid disease first
+- Starting an antidepressant at the first visit // قبِل النتيجة قبل فحص الأدلة
+- Accepting the diagnosis of an earlier doctor // قبول بلا تقييم
+- Asking her to explain a common proverb // يختبر الـ abstract thinking عندها
+- Inventing a new way to improve drug adherence // هذا creative thinking
+= الـ critical thinking يعني ==تقييم الأدلة والأسباب الأخرى== قبل قبول التشخيص.
+Q D2 7 ~ Which statement about cognitive distortions is correct?
++ They can appear in healthy people under stress
+- They are psychiatric disorders in their own right // المحاضرة تنفي ذلك صراحة
+- They are random mistakes that follow no pattern // هي systematic errors
+- They affect views of the self but not the future // تشمل الموقف والنفس والمستقبل
+- They lose their effect when they become habitual // التكرار يزيد أثرها
+= الـ distortions تحدث عند ==healthy individuals== أيضًا، وتصبح مهمة عندما ==تستمر==.
+Q C2 9 ~ A woman with depression runs her life by one {rule}: {"If I make a mistake, people will reject me."} In Beck's model, this sentence is:
++ An intermediate belief
+- A core belief // أعمق وأعم، مثل "I am unlovable"
+- An automatic thought // فكرة سريعة في موقف محدد
+- An emotional response // الـ emotion شعور مثل sadness
+- A behavioral consequence // نتيجة السلوك في آخر الدائرة
+= القواعد والـ ==assumptions== من نوع "إذا حدث كذا، فسيحدث كذا" هي ==intermediate beliefs==.
+Q D2 9 ~ Which patient statement is the best example of a core belief (schema)?
++ "I am unlovable."
+- "I must always succeed." // قاعدة، أي intermediate belief
+- "I will fail this test today." // automatic thought في موقف محدد
+- "Everyone in this room is judging me." // automatic thought في موقف محدد
+- "If I am late, they will be angry." // assumption، أي intermediate belief
+= الـ core belief ==عميق وعام== عن النفس، ولا يرتبط بموقف واحد.
+Q M2 10 ~ Two students receive the same mark of 70%. One feels ashamed and the other is pleased. In the cognitive model, this difference comes from their:
++ Interpretation of the mark
+- Situation on that day // الموقف نفسه عند الاثنين
+- Behavior after the exam // يأتي بعد الـ emotion
+- Marks in the next exam // نتيجة لاحقة في الدائرة
+- Avoidance of social contact // سلوك يأتي بعد الـ emotion
+= الموقف واحد. الذي يحدد الـ emotion هو ==automatic thought==، أي تفسير الشخص للموقف.
+Q C3 10 ~ A student thinks, "I am a failure." He then {avoids studying and his friends}, and his next mark is {even lower}. In the cognitive model, this avoidance will:
++ Strengthen the original belief
+- Correct the automatic thought // التجنب لا يعطيه دليلًا ضد الفكرة
+- Reduce his distress in the long run // الـ distress يزداد
+- Create the first situation // الموقف جاء قبل السلوك
+- Turn the core belief into a rule // لا تذكر الدائرة هذه الخطوة
+= السلوك يعطي نتيجة أسوأ، فيبدو الاعتقاد صحيحًا. هذا هو ==reinforcement of the original belief==.
+N ماذا يفعل الـ CBT بالـ beliefs؟ ; Identifies and changes unhelpful ones ; 9
+N يعرف أن apple وorange كلاهما fruit ; Abstract thinking ; 4
+N فكرة جديدة ومفيدة لحل مشكلة ; Creative thinking ; 5
+N مستويات Beck الثلاثة من الأعمق ; Core beliefs, intermediate beliefs, automatic thoughts ; 8
+N خطوات الـ cognitive model ; Situation, thought, emotion, behavior, consequence ; 10
+# p2 | من All-or-nothing إلى Fortune telling | 11-21, 45-46
+~ "Not full marks, so I failed" = ==all-or-nothing== {11}
+~ One event becomes a rule = ==overgeneralization== {13}
+~ Sees only the one bad comment = ==mental filtering== {15}
+~ "It was just luck" = ==discounting the positive== {17, 46}
+~ ==Mind reading== = others; ==fortune telling== = future {20}
+## ستة أنواع: ماذا يقول المريض؟ {11-21, 46}
+| النوع | الخطأ في التفكير | الجملة
+| ==All-or-nothing== (black-and-white) | فئتان فقط: نجاح كامل أو فشل كامل، و==لا يوجد وسط== | "I got 85%, not full marks, so I am a failure"
+| ==Overgeneralization== | حدث سلبي واحد يصبح ==قاعدة لكل المواقف== | نوبة panic واحدة في mall: "I will never be able to go shopping again"
+| ==Mental filtering== (selective abstraction) | يرى ==السلبي فقط== ولا ينتبه إلى الإيجابي | 19 تعليقًا جيدًا وتعليق واحد سيئ، ولا يفكر إلا في السيئ
+| ==Discounting the positive== | يرى الإيجابي لكنه ==يرفض قيمته== | "It was just luck", "They are just being polite"
+| ==Mind reading== | يظن أنه يعرف ==ما يفكر فيه غيره== | "The examiner dislikes me"
+| ==Fortune telling== | يتوقع شيئًا سيئًا في ==المستقبل== ويعدّه حقيقة | "I will definitely fail the examination"
+الـ mind reading والـ fortune telling هما شكلا الـ ==jumping to conclusions==: نتيجة سلبية بلا دليل كافٍ.
+## فرّق بين المتشابهين {17, 20, 45}
+^ Mental filtering ; لم ينتبه ; warn ; الإيجابي موجود، لكنه ==لا يلاحظه==.
+^ Discounting the positive ; انتبه ورفض ; bad ; يعرف أن النتيجة جيدة، لكنه ==يسقط قيمتها==.
+^ Mind reading ; عقول الآخرين ; warn ; افتراض عن ==أفكار شخص آخر== الآن.
+^ Fortune telling ; المستقبل ; bad ; توقع عن ==حدث لم يقع بعد==.
+^ All-or-nothing ; طرفان بلا وسط ; warn ; يقيّم نتيجة ==واحدة== بأحد طرفين: كامل أو فاشل.
+^ Overgeneralization ; من واحد إلى الكل ; bad ; ينقل الحكم من ==حدث واحد== إلى كل الأحداث.
+## لماذا هي أخطاء؟ {11, 13, 15, 17}
+- All-or-nothing: يهمل ==الدرجات الكثيرة== بين الكمال والفشل.
+- Overgeneralization: لا يوجد ==دليل كافٍ== لتعميم تجربة واحدة.
+- Mental filtering: ينتقي السلبي ويترك ==الصورة كاملة==.
+- Discounting: لا يُدخل الدليل الإيجابي في ==تقييمه لنفسه==.
+## بماذا ترتبط غالبًا؟ {11, 13, 15}
+| النوع | Common association
+| All-or-nothing | Depression, ==perfectionism==, anxiety disorders
+| Overgeneralization | Depression, ==social anxiety==, low self-esteem
+| Mental filtering | Depression, anxiety disorders
+* السلايدات تضع الكلمتين "Always" و"Never" مع الـ all-or-nothing ومع الـ overgeneralization معًا. لا تعتمد على الكلمة وحدها. اسأل: هل يقيّم نتيجة واحدة بطرفين، أم يعمم حدثًا واحدًا على كل شيء؟
+=> طرفان بلا وسط = all-or-nothing. واحد صار قاعدة = overgeneralization. لم يرَ الجيد = filtering. رآه ورفضه = discounting.
+Q M2 11 ~ A student scores 85% and says, "Only a perfect mark is a pass for me. Anything less is failure." Her thinking is distorted because she ignores:
++ The range between perfection and failure
+- The feelings she had during the exam // تجاهل المشاعر ليس هو الخطأ هنا
+- The opinions of the other students // لم تذكر رأي أحد
+- The chance that the next exam is harder // لم تتوقع شيئًا عن المستقبل
+- The single question she answered wrongly // التركيز على الخطأ هو mental filtering
+= هذا ==all-or-nothing thinking==: فئتان فقط، ولا مكان لنتيجة ==جيدة وغير كاملة==.
+Q C2 13 ~ On his {first ever visit} to a hospital, a man waits for two hours. He concludes, {"All hospitals waste people's time."} This is:
++ Overgeneralization
+- Mental filtering // يهمل إيجابيات موجودة، وهذه أول زيارة له
+- Personalization // لم يأخذ التأخير على أنه بسببه
+- Fortune telling // لم يتوقع حدثًا في المستقبل
+- Should statements // لم يضع قاعدة بكلمة should
+= ==تجربة واحدة== أصبحت قاعدة عن ==كل== المستشفيات.
+Q C2 15 ~ A lecturer receives {nineteen kind comments and one critical comment}. All evening he talks {only about the critical one} and never mentions the others. This is:
++ Mental filtering
+- Discounting the positive // لو قال إن المدح مجاملة، أي رآه ورفض قيمته
+- Overgeneralization // لم يصنع قاعدة عامة من التعليق
+- All-or-nothing thinking // لم يقسم النتيجة إلى كامل أو فاشل
+- Labeling // لم يطلق اسمًا على أحد
+= ==انتباهه== ذهب إلى السلبي وحده، والإيجابي لم يدخل في الصورة.
+Q C2 17 ~ A resident {wins an award} for excellent clinical work. She {remembers it well} but says, {"It was just luck."} This is:
++ Discounting the positive
+- Mental filtering // هي انتبهت إلى الجائزة ولم تهملها
+- Emotional reasoning // لم تستعمل شعورها دليلًا
+- Mind reading // لم تفترض أفكار أحد
+- Blaming // لم تلم أحدًا
+= رأت الدليل الإيجابي ثم ==أسقطت قيمته==. جملة ==just luck== هي المفتاح.
+Q C2 19 ~ During an oral exam the examiner {looks at the clock}. The student decides, {"He thinks I am stupid."} This is:
++ Mind reading
+- Fortune telling // يخص حدثًا في المستقبل
+- Magnification // لم يكبّر نتيجة خطأ ارتكبه
+- Emotional reasoning // لم يقل إن شعوره هو الدليل
+- Overgeneralization // لم يصنع قاعدة لكل المواقف
+= افترض أنه يعرف ==ما يفكر فيه== الممتحن، ولا دليل إلا نظرة إلى الساعة.
+Q C2 20 ~ A woman with panic disorder avoids the bus. She says, {"I will certainly collapse on it,"} although {this has never happened to her}. This is:
++ Fortune telling
+- Mind reading // يخص أفكار الآخرين
+- Overgeneralization // يبدأ من حدث سابق، وهنا لا يوجد حدث
+- Discounting the positive // لا يوجد إنجاز تسقط قيمته
+- All-or-nothing thinking // لا تقيّم نتيجة بطرفين
+= تتوقع حدثًا ==في المستقبل== وتعدّه ==حقيقة== بلا دليل.
+Q D2 17,45 ~ In discounting the positive, unlike mental filtering, the person:
++ Notices the good event but rejects it
+- Fails to notice the good event at all // هذا هو mental filtering
+- Predicts that a bad event will follow // هذا fortune telling
+- Guesses what other people are thinking // هذا mind reading
+- Makes one bad event into a general rule // هذا overgeneralization
+= الفرق في ==الانتباه==: في الـ filtering لا يُلاحَظ الإيجابي، وفي الـ discounting ==يُلاحَظ ثم يُرفض==.
+N "I did not get full marks, so I am a failure" ; All-or-nothing thinking ; 11
+N حدث سلبي واحد يصبح قاعدة ; Overgeneralization ; 13
+N الاسم الآخر للـ mental filtering ; Selective abstraction ; 15
+N "They are just being polite" ; Discounting the positive ; 17
+N شكلا الـ jumping to conclusions ; Mind reading and fortune telling ; 19-20
+# p3 | من Magnification إلى Labeling | 22-30, 45-47
+~ "My mistakes are enormous" = ==magnification== {24}
+~ "My achievements mean nothing" = ==minimization== {24}
+~ "I feel it, therefore it is true" = ==emotional reasoning== {46}
+~ Should, must, ought, have to = ==should statements== {27}
+~ ==Labeling== is an extreme form of overgeneralization {29}
+## Magnification وMinimization {22-24, 45}
+المحاضرة تجمعهما تحت عنوان ==catastrophizing==: حجم الأمر في الذهن ==أكبر أو أصغر== من حقيقته.
+^ Magnification ; يكبّر السلبي ; bad ; خطأ صغير يصبح ==enormous==، والقلق يتصاعد حتى ==worst-case scenario==. يظهر عندما توجد أمور ==مجهولة لا يتحكم بها== الشخص.
+^ Minimization ; يصغّر الإيجابي ; warn ; رياضي يفوز بـ award ويقول إنها ==لا تعني شيئًا== لأن غيره حصل عليها.
+^ Catastrophizing ; يتوقع كارثة ; n ; "I will fail and my life will be ruined".
+* السلايد 22 يجعل الـ magnification نوعًا من الـ catastrophizing، والسلايد 24 يفرّق بينهما ثم يقول إنهما يتداخلان. في الامتحان: أمر ==حدث== وكبّره الشخص = magnification. كارثة ==متوقعة== = catastrophizing.
+* الـ minimization قريب جدًا من الـ discounting the positive. اتبع كلمات المحاضرة: "just luck" أو "just polite" = discounting. "My achievement is nothing" = minimization.
+## Emotional reasoning {25-26, 46}
+الشعور يصبح ==دليلًا على الحقيقة==. الصيغة: "I feel it, ==therefore== it is true".
+- "I feel guilty, therefore I must have done something wrong".
+- مريض depression: "I feel like a burden, so I must be a burden".
+الـ emotions معلومة مفيدة، لكنها ==ليست دائمًا دقيقة== عن الواقع.
+## Should statements {27-28}
+==Rigid rules== وتوقعات غير واقعية على ==النفس أو الآخرين==: "I should never make mistakes", "People should always treat me fairly". النتيجة: pressure, perfectionism, guilt, anxiety, low mood, ==burnout==.
+## Labeling {29-30, 45}
+حكم على ==الشخص كله== من ==موقف واحد==. زميل مشغول لم يساعدك مرة ← "He is a selfish jerk". والتفسير الآخر: عنده ضغط ومواعيد قريبة.
+^ Overgeneralization ; قاعدة عن الأحداث ; warn ; حدث واحد ← ==كل المواقف والمستقبل==.
+^ Labeling ; اسم للشخص ; bad ; حدث واحد ← ==هوية سلبية==. وهو شكل ==extreme== من الـ overgeneralization.
+=> تغيّر الحجم = magnification أو minimization. الشعور دليل = emotional reasoning. قاعدة صارمة = should. اسم سيئ للشخص = labeling.
+Q C2 22,24 ~ A nurse records a temperature {ten minutes late}, and {no one is harmed}. She tells herself, {"This is an enormous mistake."} This is:
++ Magnification
+- Minimization // يصغّر الأمر، وهي كبّرته
+- Labeling // لم تطلق اسمًا سلبيًا على نفسها
+- Mind reading // لم تفترض أفكار أحد
+- Emotional reasoning // لم تستعمل شعورها دليلًا
+= خطأ صغير بلا ضرر أصبح ==enormous==. ==الحجم== هو الذي تغيّر.
+Q C2 23 ~ An athlete {wins a national award} and tells his family, {"It is a very small thing. Many people have one."} This is:
++ Minimization
+- Magnification // عكس ما فعله، لأنه يكبّر
+- Should statements // لم يضع قاعدة صارمة
+- Fortune telling // لم يتوقع حدثًا سيئًا
+- Overgeneralization // لم يعمم حدثًا سلبيًا
+= إنجاز كبير أصبح ==شيئًا صغيرًا==. هذا مثال الـ minimization في المحاضرة.
+Q M2 25 ~ A man with depression says, "I feel like a burden to my family, so I must be one." His reasoning is faulty because he:
++ Treats a feeling as proof of a fact
+- Turns a small event into a huge one // هذا magnification
+- Judges a whole person by one mistake // هذا labeling
+- Forces strict rules on other people // هذا should statements
+- Predicts a bad event as if it were certain // هذا fortune telling
+= هذا ==emotional reasoning==. الشعور نفسه حقيقي، لكنه ==ليس دليلًا== على أنه عبء فعلًا.
+Q C3 25,27 ~ A passenger on a calm flight says, {"I am terrified, so this plane must be in danger."} This is:
++ Emotional reasoning
+- Should statements // كلمة must هنا استنتاج، وليست قاعدة يجب اتباعها
+- Labeling // لم يحكم على شخص
+- Minimization // لم يصغّر إنجازًا
+- Mental filtering // لم ينتقِ معلومة سلبية من بين معلومات كثيرة
+= دليله الوحيد هو ==خوفه==. لا تنخدع بكلمة must: المهم معناها في الجملة.
+Q C2 27 ~ A young doctor repeats, {"I ought never to make a mistake, and patients have to be polite at all times."} This is:
++ Should statements
+- Emotional reasoning // لم يعتمد على شعوره
+- Approval-seeking // هدفه القواعد، وليس أن يحبه الناس
+- Magnification // لم يكبّر حدثًا وقع
+- Fortune telling // لم يتوقع حدثًا
+= ==Rigid rules== على ==نفسه وعلى غيره==. الكلمات: should, must, ought, have to.
+Q C2 29 ~ A colleague is {too busy to help on one occasion}. The doctor tells everyone, {"He is a selfish man."} This is:
++ Labeling
+- Minimization // لم يصغّر شيئًا إيجابيًا
+- Emotional reasoning // لم يقل إن شعوره دليل
+- Comparison // لم يقس نفسه بأحد
+- Fortune telling // لم يتوقع المستقبل
+= ==موقف واحد== صار ==اسمًا سلبيًا== للشخص كله، ولم يفكر في ضغط العمل.
+Q D2 29,45 ~ Labeling differs from simple overgeneralization because one negative event is turned into:
++ A negative identity for a person
+- A rule about every future event // هذا overgeneralization
+- A forecast of the next bad event // هذا fortune telling
+- A disaster far beyond its real size // هذا magnification
+- A sign of what someone is thinking // هذا mind reading
+= الـ overgeneralization يعمم على ==المواقف==، والـ labeling يعطي ==هوية== للشخص.
+N "My achievement is nothing" ; Minimization ; 46
+N "This is a disaster" ; Magnification ; 46
+N "I feel anxious, therefore I must be in danger" ; Emotional reasoning ; 25
+N كلمات الـ should statements ; Should, must, ought, have to ; 27
+N شكل extreme من الـ overgeneralization ; Labeling ; 29
+# p4 | من Personalization إلى Comparison | 31-47
+~ "It is because of me" = ==personalization== {31, 47}
+~ "It is entirely their fault" = ==blaming== {33, 47}
+~ "Fate decides, not me" = ==external control fallacy== {35-36}
+~ "Their happiness is my job" = ==internal control fallacy== {37}
+~ "Change, so I can be happy" = ==fallacy of change== {39, 47}
+## من المسؤول؟ {31-38, 45}
+^ Personalization ; أنا السبب أو الهدف ; warn ; يأخذ كلام الناس وأفعالهم على أنها ==عنه== وإن كانت لا تخصه. قد يلوم نفسه، أو يظن أنهم ==استبعدوه عمدًا==.
+^ Blaming ; هم السبب ; bad ; يضع اللوم ==على الآخرين== ويأخذ دور ==victim==، ولا يتحمل جزءًا من المسؤولية.
+^ External control ; القدر هو السبب ; n ; حياته تتحكم بها ==fate== وعوامل خارجية، و==لا سيطرة له== على شيء. فيقل جهده.
+^ Internal control ; أنا أتحكم بكل شيء ; n ; يظن أنه ==مسؤول عن سعادة وألم من حوله==. إذا حزن أحد فالذنب ذنبه.
+* مثال السلايد 35: شخص يغش شريكه ويكذب عليه، وعندما يتركه الشريك يقول إن الذنب كله ذنب الشريك. هذا يشبه الـ blaming، لكن السلايد يضعه تحت الـ external control لأنه يقول ==no control==. في الامتحان: يلوم شخصًا = blaming. لا يملك أي سيطرة أو fate = external control.
+## ماذا يريد من الناس؟ {39-44}
+| النوع | الفكرة | الجملة
+| ==Fallacy of change== | يظن أن على ==الآخرين أن يتغيروا== حتى يسعد هو، فيضغط عليهم | "They must change so I can be happy"
+| ==Approval-seeking== | يظن أن ==الجميع يجب أن يحبوه== دائمًا، فيهمل حاجاته | متعبة جدًا لكنها توافق: "If I say no, my friend may not like me"
+| ==Comparison== | يقيس نفسه بغيره من ==معلومات قليلة أو حدث واحد==، فيشعر أنه أقل أو ==أفضل== | زميل حصل على promotion: "I am less capable"
+## فرّق بين المتشابهين {45}
+| الزوج | الأول | الثاني
+| Should أم approval-seeking | ==قواعد== صارمة | الحاجة إلى ==القبول== من الناس
+| All-or-nothing أم comparison | يقيّم نفسه ==كاملًا أو فاشلًا== | يقيّم نفسه ==بالمقارنة مع غيره==
+| External أم internal control | القوة ==خارجه== | المسؤولية الزائدة ==عليه==
+* ترقيم الـ distortions في الملف يقفز من 13 إلى 18. الأرقام 14 إلى 17 غير موجودة في الملف، فلا تبحث عنها.
+=> الأمر عني = personalization. الذنب ذنبهم = blaming. القدر يقرر = external control. سعادة الجميع عليّ = internal control. ليتغيروا حتى أسعد = fallacy of change.
+Q C2 31 ~ The Friday meeting is cancelled because the {room is being painted}. A trainee thinks, {"They cancelled it because of me."} This is:
++ Personalization
+- Blaming // يضع اللوم على غيره، وهنا وجّه الأمر إلى نفسه
+- Comparison // لم يقس نفسه بشخص آخر
+- Fortune telling // لم يتوقع المستقبل
+- Fallacy of change // لم يطلب أن يتغير أحد
+= حدث ==لا علاقة له به==، لكنه أخذه على أنه ==عنه==.
+Q C2 33 ~ A couple have argued for months, and {both have behaved badly}. The husband says, {"It is entirely her fault. I am the victim here."} This is:
++ Blaming
+- Personalization // يوجّه الأمر إلى نفسه، وهنا وجّهه إلى زوجته
+- Internal control fallacy // يرى نفسه مسؤولًا عن مشاعر الجميع
+- Approval-seeking // لا يسعى إلى القبول
+- Should statements // لم يضع قاعدة بكلمة should
+= ==اللوم كله على الآخر== مع دور ==victim== ورفض المشاركة في المسؤولية.
+Q C2 35,36 ~ A student stops revising and says, {"My result was decided long ago. Nothing I do can change it."} This is:
++ External control fallacy
+- Internal control fallacy // العكس: يظن أنه يتحكم بكل شيء
+- Blaming // يلوم أشخاصًا، وهنا لم يلم أحدًا
+- Comparison // لم يقس نفسه بغيره
+- Approval-seeking // لا يبحث عن رضا الآخرين
+= يشعر أنه ==بلا أي سيطرة== وأن النتيجة مقررة من قبل، فترك الجهد.
+Q M2 37 ~ A woman feels guilty whenever any relative is sad, even when she was not involved. The belief behind her guilt is that she:
++ Controls how everyone around her feels
+- Has a life that is fixed by fate // هذا external control fallacy
+- Is less capable than her relatives // هذا comparison
+- Will be happy once her relatives change // هذا fallacy of change
+- Is the victim of her relatives' mistakes // هذا blaming
+= الـ ==internal control fallacy==: يرى الشخص نفسه ==مسؤولًا عن سعادة وألم== من حوله.
+Q C2 39 ~ A man tells his wife that she is {perfect except for a few small habits}. He {keeps pressing her} and says, {"Once you drop them, I will be happy."} This is:
++ Fallacy of change
+- Approval-seeking // يريد رضاها، وهنا يريد تغييرها
+- Internal control fallacy // يرى نفسه مسؤولًا عن سعادتها هي
+- Comparison // لا يقارن نفسه بأحد
+- Personalization // لم يأخذ أفعالها على أنها عنه
+= يربط ==سعادته== بأن ==يتغير شخص آخر==، فيضغط عليه.
+Q C2 41 ~ An exhausted nurse {accepts another extra shift}. She thinks, {"If I refuse, they will not like me anymore."} This is:
++ Approval-seeking
+- Should statements // تركز على القواعد الصارمة، وهنا الدافع هو محبة الناس
+- Fallacy of change // لا تطلب من أحد أن يتغير
+- External control fallacy // لم تقل إن القدر يتحكم بها
+- Comparison // لم تقارن نفسها بزميلة
+= أهملت ==حاجتها إلى الراحة== حتى تكسب ==قبول الآخرين==.
+Q M3 43 ~ A doctor feels inferior after one colleague is promoted. The colleague has worked there six years longer. Her main thinking error is that she:
++ Measures herself by one isolated event
+- Sees her work as either perfect or useless // هذا all-or-nothing
+- Believes that the promotion was fate // هذا external control fallacy
+- Expects her colleague to change for her // هذا fallacy of change
+- Thinks that the promotion was aimed at her // هذا personalization
+= الـ ==comparison== يعتمد على ==حدث واحد ومعلومات قليلة==، وأهملت فرق السنوات والمسؤوليات.
+N "I cannot control anything" ; External control fallacy ; 47
+N "I am responsible for everyone's happiness" ; Internal control fallacy ; 47
+N "They must change so I can be happy" ; Fallacy of change ; 47
+N Personalization أم blaming: أين يتجه اللوم؟ ; Personalization inward, blaming outward ; 45
+N يوافق دائمًا حتى يحبه الناس ; Approval-seeking ; 41

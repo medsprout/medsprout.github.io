@@ -1,0 +1,317 @@
+@ y07 | Social Psychology | كيف يؤثر الآخرون فينا | self
+> 4 أجزاء: كيف نحكم على الآخرين، ثم conformity وcompliance وobedience، ثم attitudes وcognitive dissonance وsocial learning، ثم سلوك المجموعة وsocial identity.
+# p1 | Social perception وAttribution | 3-8
+~ ==Halo effect==: one good trait colors the whole judgment {6}
+~ ==Horn effect==: one bad trait colors the whole judgment {6}
+~ ==Internal== attribution: the cause is in the person {7}
+~ ==External== attribution: the cause is in the situation {7}
+~ ==Self-serving bias==: success = me, failure = the situation {8}
+## ماذا تدرس الـ social psychology؟ {3-4}
+تدرس كيف تتأثر ==thoughts وfeelings وbehaviors== بوجود الآخرين أو بالتعامل معهم.
+| المكوّن | المعنى | مثال: طالب يرى زملاءه يدرسون
+| ==Thoughts== (cognition) | كيف نفكر في الآخرين وفي الموقف | "يجب أن أدرس، فالجميع يدرسون"
+| ==Feelings== (emotion) | ما نشعر به تجاه الآخرين | يقلق من أن يتأخر عنهم
+| ==Behaviors== (action) | ما نفعله | يبدأ الدراسة
+## Social perception {5}
+هي أن ==نلاحظ الآخرين ونفسّر ما نراه ثم نحكم عليهم==.
+نعتمد على facial expressions وbody language وspeech وappearance وsocial context، وعلى تجاربنا السابقة.
+مثال: مريض لا ينظر إلى عيني الطبيب. قد يكون السبب shyness أو anxiety أو depression أو suspiciousness، أو عادة في ثقافته.
+## First impressions {6}
+هي الحكم الأول عند لقاء شخص جديد. تؤثر في التعامل معه بعد ذلك، وقد تكون خاطئة.
+^ Halo effect ; صفة جيدة واحدة ; ok ; صفة ==إيجابية== واحدة تحسّن الحكم كله. مثال: الممثل جذاب ومشهور، إذن هو ذكي وطيب وأمين.
+^ Horn effect ; صفة سيئة واحدة ; bad ; صفة ==سلبية== واحدة تفسد الحكم كله. مثال: وصل المتقدم إلى المقابلة متأخرًا، إذن هو غير كفء.
+## Attribution: لماذا تصرّف هكذا؟ {7}
+الـ ==attribution== هي أن نفسّر ==سبب السلوك==، سلوكنا أو سلوك غيرنا.
+| النوع | أين السبب؟ | أمثلة | لماذا رسب الطالب؟
+| ==Internal (dispositional)== | في الشخص نفسه | Personality, intelligence, motivation, attitudes | لأنه لم يدرس
+| ==External (situational)== | في الظروف | Financial difficulties, family problems, illness, environmental stress | بسبب أزمة عائلية شديدة
+## خطآن شائعان في التفسير {8}
+^ Fundamental attribution error ; عن سلوك الآخرين ; bad ; نبالغ في دور ==الشخصية== ونهمل ==الظروف==. مثال: مريض يتغيب عن مواعيده، فيقول الطبيب إنه مهمل، ولا يسأل عن المواصلات أو المال أو الـ depression.
+^ Self-serving bias ; عن سلوكي أنا ; warn ; نجاحي سببه ==داخلي==، وفشلي سببه ==خارجي==. مثال: "نجحت لأني ذكي، ورسبت لأن الامتحان غير عادل".
+? الـ fundamental attribution error عن ==غيري==، والـ self-serving bias عن ==نفسي==.
+! الـ horn effect ينقل عيبًا واحدًا إلى ==باقي الصفات==. أما الـ fundamental attribution error فيفسّر ==سبب السلوك== وينسى الظروف.
+=> قبل أن تحكم على المريض اسأل عن ظروفه. فهم الـ attribution يمنع الطبيب من لوم المريض على مرضه أو سلوكه.
+Q C2 6 ~ An examiner sees {untidy handwriting} on a paper and decides that the student must be {unintelligent and dishonest}. This judgment shows the:
++ Horn effect
+- Halo effect // صفة إيجابية واحدة تحسّن الحكم
+- Self-serving bias // عن تفسير نجاحي وفشلي أنا
+- Bystander effect // مساعدة أقل عند وجود آخرين
+- Situational attribution // تفسير السلوك بالظروف
+= صفة ==سلبية== واحدة (الخط) أفسدت الحكم على ==باقي الصفات== = ==horn effect==.
+Q C2 8 ~ A doctor writes that a patient who {missed three visits} is {simply careless}. He {never asked} about transport, money or mood. This is an example of:
++ Fundamental attribution error
+- Self-serving bias // عن نجاحي وفشلي أنا، لا عن سلوك غيري
+- External attribution // لو فسّر الغياب بالظروف
+- Halo effect // صفة إيجابية واحدة تحسّن الحكم
+- Cognitive dissonance // انزعاج من تعارض الأفكار والأفعال
+= الطبيب لام ==شخصية== المريض وأهمل ==ظروفه== = ==fundamental attribution error==.
+Q C2 8 ~ A student {passes} anatomy and says, "I am clever." He {fails} physiology and says, "The questions were unfair." This pattern is called:
++ Self-serving bias
+- Fundamental attribution error // عن تفسير سلوك الآخرين
+- Horn effect // عيب واحد يفسد الحكم على شخص
+- Halo effect // ميزة واحدة تحسّن الحكم على شخص
+- Social facilitation // أثر وجود الآخرين في الأداء
+= النجاح له سبب ==داخلي== والفشل له سبب ==خارجي== = ==self-serving bias==.
+Q M2 8 ~ The fundamental attribution error occurs because the observer gives too little weight to the other person's:
++ Circumstances
+- Personality // هذا ما نبالغ فيه
+- Intelligence // صفة داخلية، ونحن نبالغ في الصفات الداخلية
+- Motivation // صفة داخلية، ونحن نبالغ في الصفات الداخلية
+- Attitudes // صفة داخلية، ونحن نبالغ في الصفات الداخلية
+= نبالغ في ==الصفات الشخصية== ونقلل من أثر ==الظروف==.
+Q D1 5 ~ Social perception is best defined as the process of:
++ Observing and judging other people
+- Changing behavior to match a group // تعريف الـ conformity
+- Following the orders of an authority // تعريف الـ obedience
+- Learning by copying another person // تعريف الـ social learning
+- Agreeing to a direct request // تعريف الـ compliance
+= الـ social perception: ==نلاحظ ثم نفسّر ثم نحكم== على الآخرين.
+Q X2 7 ~ Internal (dispositional) attribution explains behavior by all of the following EXCEPT:
++ Family problems
+- Personality traits // سبب داخلي
+- Level of intelligence // سبب داخلي
+- Lack of motivation // سبب داخلي
+- Personal attitudes // سبب داخلي
+= ==Family problems== من الظروف، أي ==external (situational)== attribution.
+N صفة جيدة واحدة تحسّن الحكم كله ; Halo effect ; 6
+N صفة سيئة واحدة تفسد الحكم كله ; Horn effect ; 6
+N تفسير السلوك بشخصية صاحبه ; Internal (dispositional) attribution ; 7
+N تفسير السلوك بالظروف ; External (situational) attribution ; 7
+N نلوم شخصية غيرنا وننسى ظروفه ; Fundamental attribution error ; 8
+# p2 | Conformity وCompliance وObedience | 9-14, 20
+~ ==Conformity== = group pressure {10, 20}
+~ ==Compliance== = a direct request {12, 20}
+~ ==Obedience== = an order from an authority figure {13, 20}
+~ ==Asch== used lines, ==Milgram== used fake shocks {11, 14}
+~ ==Foot-in-the-door==: a small request, then a larger one {12}
+## ثلاثة أشكال من الـ social influence {9, 20}
+الـ ==social influence== هو تأثير الآخرين في أفكارنا ومشاعرنا وسلوكنا.
+| السؤال | ==Conformity== | ==Compliance== | ==Obedience==
+| ما المؤثر؟ | ==Group pressure== | ==Direct request== | ==Authority command==
+| من المصدر؟ | Group | Individual | Authority figure
+| مثال | يوافق زملاءه | يقبل طلبًا من شخص | ينفذ أمر الـ senior
+! في كل vignette اسأل: ==من الذي أثّر؟== مجموعة، أم شخص طلب، أم صاحب سلطة أمر؟
+## Conformity {10}
+تغيير السلوك أو الرأي ==ليوافق المجموعة==. مثال: طالب يرى أن الجواب خطأ، لكنه يوافق أغلب زملائه حتى لا يبدو مختلفًا.
+^ Normative social influence ; أريد أن يقبلوني ; warn ; نوافق لأننا نريد ==القبول== ونخاف من ==الرفض==.
+^ Informational social influence ; هم يعرفون أكثر ; n ; نوافق لأننا نظن أن ==معلومات الآخرين أدق== من معلوماتنا.
+## تجربة Asch {11}
+- المهمة: أي خط يطابق الـ ==reference line==؟
+- بعض أفراد المجموعة أعطوا ==أجوبة خاطئة عمدًا==.
+- النتيجة: كثير من المشاركين وافقوا ==الأغلبية الخاطئة== أحيانًا.
+- الدرس: قد نوافق المجموعة ==علنًا== مع أن رأينا الخاص مختلف.
+## Compliance {12}
+تغيير السلوك بسبب ==طلب مباشر== من شخص آخر، ==حتى لو لم نقتنع==. مثال: مريض يترك التدخين لأن الطبيب طلب منه ذلك، وهو غير مقتنع.
+| الطريقة | كيف تعمل؟
+| ==Foot-in-the-door== | طلب ==صغير== أولًا، ثم طلب أكبر
+| ==Door-in-the-face== | طلب ==كبير== أولًا، ثم طلب أصغر
+| ==Reciprocity== | من أخذ معروفًا يشعر أن عليه ردّه
+? الـ foot صغيرة، فنبدأ بطلب صغير. والـ door كبير، فنبدأ بطلب كبير.
+## Obedience {13-14}
+تغيير السلوك بسبب ==أمر صريح== من ==authority figure==. مثال: موظف صحي مبتدئ ينفذ تعليمات الـ senior physician بلا سؤال، مع أنها تبدو غير آمنة.
+في تجربة ==Milgram== طلب الباحث من المشاركين أن يعطوا شخصًا آخر electric shocks تزداد شدتها. كانت الـ shocks ==وهمية== والشخص الآخر ==ممثلًا==، لكن المشاركين ظنوها حقيقية.
+النتيجة: أشخاص عاديون قد يطيعون السلطة ==حتى لو خالف الأمر ضميرهم==.
+! في المستشفى: اسأل عن كل أمر يبدو ==غير آمن==، مهما كانت رتبة من أصدره.
+=> مجموعة = conformity، وطلب = compliance، وأمر من سلطة = obedience. وتجربة Asch للخطوط، وتجربة Milgram للـ shocks.
+Q C2 10 ~ A student {knows that her answer is right}. She changes it because {everyone else at the table} chose another one. {Nobody asked her} to change it. This is:
++ Conformity
+- Compliance // يحتاج إلى طلب مباشر
+- Obedience // يحتاج إلى أمر من سلطة
+- Deindividuation // ضعف الوعي بالذات داخل حشد كبير
+- Social loafing // جهد أقل داخل المجموعة
+= وافقت ==المجموعة== بلا طلب ولا أمر = ==conformity==.
+Q C2 12 ~ A man thinks that walking is useless. He walks every evening because {his wife asks him to}, although he is {still not convinced}. This is:
++ Compliance
+- Conformity // سببها ضغط المجموعة
+- Obedience // سببها أمر من authority figure
+- Groupthink // رغبة المجموعة في الاتفاق تمنع النقد
+- Social facilitation // أثر وجود الآخرين في الأداء
+= ==طلب مباشر== من شخص، وهو ==غير مقتنع== = ==compliance==.
+Q C2 13 ~ A junior nurse {doubts the dose} but gives the drug because the {head of the department told her to}. Which type of social influence is this?
++ Obedience
+- Compliance // استجابة لطلب، لا لأمر من سلطة
+- Conformity // موافقة المجموعة
+- Reciprocity // ردّ معروف سابق
+- Normative influence // نوع من الـ conformity سببه الخوف من الرفض
+= المصدر ==authority figure== والمؤثر ==أمر== = ==obedience==.
+Q C2 10 ~ On his first day, an intern copies how the team prepares the trolley because he {believes that they know the correct method}. Why does he conform?
++ Informational social influence
+- Normative social influence // سببها الرغبة في القبول والخوف من الرفض
+- The foot-in-the-door technique // طلب صغير ثم أكبر
+- The door-in-the-face technique // طلب كبير ثم أصغر
+- Obedience to authority // لم يأمره أحد
+= يظن أن ==معلومات الآخرين أدق== = ==informational social influence==.
+Q D1 12 ~ Asking for a small favor first and for a much larger one later is known as:
++ Foot-in-the-door
+- Door-in-the-face // العكس: طلب كبير ثم أصغر
+- Reciprocity // ردّ معروف سابق
+- Conformity // موافقة المجموعة
+- Social comparison // مقارنة مجموعتي بغيرها
+= ==صغير ثم كبير== = foot-in-the-door، و==كبير ثم صغير== = door-in-the-face.
+Q D2 14 ~ Milgram's study with simulated electric shocks showed that ordinary people may:
++ Follow authority against their morals
+- Agree in public with a wrong majority // نتيجة تجربة Asch
+- Copy an aggressive adult they have watched // نتيجة تجربة Bandura
+- Work less hard when others share the task // الـ social loafing
+- Offer less help when others are present // الـ bystander effect
+= تجربة ==Milgram== عن ==obedience to authority== حتى ضد الضمير.
+N تجربة الخطوط والأغلبية الخاطئة ; Asch (conformity) ; 11
+N تجربة الـ shocks الوهمية ; Milgram (obedience) ; 14
+N أوافق المجموعة لأني أخاف من الرفض ; Normative social influence ; 10
+N أوافق المجموعة لأنهم يعرفون أكثر ; Informational social influence ; 10
+N طلب كبير أولًا ثم طلب أصغر ; Door-in-the-face ; 12
+# p3 | Attitudes وCognitive dissonance وSocial learning | 15-16, 22
+~ Attitude parts: ==affective, behavioral, cognitive== {15}
+~ ==Dissonance==: discomfort when beliefs and acts conflict {16}
+~ Ways out: change behavior, change belief, or ==justify== {16}
+~ ==Bandura==: children copied an adult hitting a doll {22}
+~ ==Retention== = remembering the observed behavior {22}
+## Attitude {15}
+هو ==تقييم ثابت نسبيًا== لشخص أو شيء أو فكرة أو موقف. قد يكون positive أو negative أو neutral.
+| المكوّن | ما هو؟ | مثال
+| ==Affective== | شعور | "أخاف من المرضى النفسيين"
+| ==Behavioral== | فعل أو نية للفعل | "أتجنب التعامل مع المرضى النفسيين"
+| ==Cognitive== | اعتقاد أو فكرة | "أعتقد أن المرضى النفسيين خطرون"
+? ABC: الـ Affect = أشعر، والـ Behavior = أفعل، والـ Cognition = أعتقد.
+الـ negative attitudes عند العاملين الصحيين تزيد الـ ==stigma== والـ discrimination، وتضعف الرعاية.
+* الـ learning outcomes تذكر stereotypes وprejudice وdiscrimination، لكن لا يوجد slide يعرّفها. المعنى المعروف: stereotype = اعتقاد عام عن مجموعة، وprejudice = موقف سلبي مسبق منها، وdiscrimination = معاملة غير عادلة لها.
+## Cognitive dissonance {16}
+هو ==انزعاج نفسي== يحدث عندما تتعارض معتقدات الشخص أو مواقفه أو أفعاله.
+مثال: طالب طب يعرف أن التدخين ضار (belief)، لكنه يستمر في التدخين (behavior).
+| كيف يخفف الانزعاج؟ | مثال
+| ==Change the behavior== | يترك التدخين
+| ==Change the belief== | "التدخين ليس خطيرًا كما يقولون"
+| ==Add a justification== | "أدخن لأن التدخين يخفف التوتر"
+! قد يفهم المريض الخطر ويرفض تغيير عاداته. الـ cognitive dissonance يساعدنا على فهم هذا الرفض.
+## Social learning theory {22}
+نتعلم السلوك عندما ==نلاحظ الآخرين ونقلدهم==. لا نحتاج دائمًا إلى تجربة مباشرة ولا إلى ==reinforcement==.
+تجربة ==Bandura (Bobo doll)==: شاهد الأطفال شخصًا بالغًا يضرب دمية منفوخة، ثم قلّد بعضهم هذا السلوك العدواني.
+| الخطوة | السؤال
+| ==Attention== | هل لاحظ السلوك؟
+| ==Retention== | هل يتذكره؟
+| ==Reproduction== | هل يقدر على تنفيذه؟
+| ==Motivation== | هل لديه سبب ليقلده؟
+=> الـ attitude شعور وفعل واعتقاد. إذا تعارض الفعل مع الاعتقاد ظهر الـ dissonance. والملاحظة وحدها قد تعلّم سلوكًا جديدًا.
+Q C2 15 ~ A nurse {asks her colleagues to take over} every patient with schizophrenia so that she {never has to speak to them}. Which component of her attitude does this show?
++ Behavioral
+- Affective // الشعور، مثل الخوف، ولم يُذكر هنا
+- Cognitive // الاعتقاد، ولم يُذكر هنا
+- Motivational // ليس من المكونات الثلاثة
+- Perceptual // ليس من المكونات الثلاثة
+= التجنب ==فعل== = ==behavioral component==.
+Q C2 16 ~ A doctor {tells his patients to exercise} but {never exercises himself}. He {feels uneasy} whenever he gives this advice. His discomfort is called:
++ Cognitive dissonance
+- Self-serving bias // نجاحي مني وفشلي من الظروف
+- Social facilitation // أثر وجود الآخرين في الأداء
+- Deindividuation // ضعف الوعي بالذات داخل الحشد
+- Fundamental attribution error // لوم شخصية الآخرين وإهمال ظروفهم
+= ==تعارض الاعتقاد مع الفعل== يسبب انزعاجًا = ==cognitive dissonance==.
+Q C3 16 ~ A smoker {agrees that cigarettes damage the lungs} and {has not cut down}. He says, "They help me get through my night shifts." How is he reducing his dissonance?
++ By adding a justification
+- By changing his behavior // ما زال يدخن بالقدر نفسه
+- By changing his belief // ما زال يقول إن التدخين ضار
+- By copying a model // هذا في الـ social learning
+- By obeying an authority // لم يأمره أحد
+= لم يغيّر ==الفعل== ولا ==الاعتقاد==، بل أضاف ==عذرًا== = justification.
+Q C2 22 ~ A boy watches a gymnast closely, {remembers every step} and {really wants to copy} her, but his {muscles are too weak} for the movement. Which process of observational learning has failed?
++ Reproduction
+- Attention // شاهدها بانتباه
+- Retention // يتذكر كل خطوة
+- Motivation // يرغب في التقليد
+- Identification // من social identity theory
+= لا يقدر على ==تنفيذ== السلوك = مشكلة في ==reproduction==.
+Q M2 22 ~ According to social learning theory, a child may acquire a new behavior even without:
++ Direct reinforcement
+- Attention to the model // الخطوة الأولى
+- Memory of the behavior // خطوة الـ retention
+- The ability to perform it // خطوة الـ reproduction
+- A reason to imitate it // خطوة الـ motivation
+= الخطوات الأربع لازمة، أما الـ ==reinforcement المباشر== فليس شرطًا دائمًا.
+Q D1 22 ~ Who carried out the Bobo doll experiment?
++ Bandura
+- Asch // تجربة الخطوط والـ conformity
+- Milgram // تجربة الـ shocks والـ obedience
+- Tajfel // الـ social identity theory
+- Turner // الـ social identity theory
+= ==Bandura==: ملاحظة شخص عدواني ثم ==تقليده==.
+N المكوّن العاطفي في الـ attitude ; Affective component ; 15
+N "أعتقد أنهم خطرون": أي مكوّن؟ ; Cognitive component ; 15
+N انزعاج من تعارض الاعتقاد والفعل ; Cognitive dissonance ; 16
+N ثلاث طرق لتخفيف الـ dissonance ; Change behavior, change belief, add a justification ; 16
+N خطوات الـ observational learning ; Attention, retention, reproduction, motivation ; 22
+# p4 | Group dynamics وSocial identity | 17-19, 21
+~ ==Groupthink==: agreement silences criticism {17}
+~ ==Social loafing==: less effort inside a group {18}
+~ An audience helps ==easy== tasks and harms ==difficult== ones {18}
+~ ==Bystander effect== = diffusion of responsibility {19}
+~ ==Tajfel and Turner==: social identity theory {21}
+## Group dynamics {17}
+هي العمليات النفسية والسلوكية داخل المجموعة. سلوك الإنسان وحده يختلف عن سلوكه مع المجموعة.
+## خمس ظواهر {17-19}
+| الظاهرة | ماذا يحدث؟ | مثال
+| ==Groupthink== | الرغبة في الاتفاق ==تمنع الاعتراض والنقد== | فريق يتفق على diagnosis لأن لا أحد يريد أن يعارض الـ senior consultant
+| ==Social loafing== | ==جهد أقل== مع المجموعة من الجهد الفردي | طالب لا يعمل في المشروع لأن زملاءه يكملونه
+| ==Social facilitation== | وجود الآخرين ==يغيّر الأداء== | جرّاح خبير يعمل جيدًا أمام من يراقبه
+| ==Deindividuation== | يضعف ==الوعي بالذات والشعور بالمسؤولية== | شخص مسالم يشارك في عنف الحشد
+| ==Bystander effect== | ==مساعدة أقل== في الطوارئ عند وجود آخرين | كل شخص يظن أن غيره سيساعد
+- خطر الـ groupthink في المستشفى: ==diagnostic errors== وعلاج غير مناسب.
+- من أهم أسباب الـ bystander effect: ==diffusion of responsibility==.
+## Social facilitation: هل المهمة سهلة؟ {18}
+^ Simple or well-practiced ; الأداء يتحسن ; ok ; جرّاح خبير يجري عملية ==مألوفة== بكفاءة وهو تحت المراقبة.
+^ Difficult or unfamiliar ; الأداء يضعف ; bad ; طالب طب يتوتر أكثر في ==فحص سريري== أمام الممتحن.
+! الـ social loafing في ==عمل مشترك==، والـ bystander effect في ==emergency==، والـ deindividuation في ==حشد==.
+## Social identity theory {21}
+وضعها ==Henri Tajfel== و==John Turner==. جزء من هويتنا ومن الـ ==self-esteem== يأتي من المجموعات التي ننتمي إليها، مثل family وuniversity وprofession وnationality.
+| العملية | المعنى
+| ==Social categorization== | أصنّف الناس إلى مجموعات
+| ==Social identification== | أرى نفسي عضوًا في مجموعة
+| ==Social comparison== | أقارن مجموعتي بغيرها
+مثال: طالب يفتخر بجامعته عندما تنجح. لكن الانتماء الزائد قد يؤدي إلى ==in-group favoritism== و==out-group prejudice==.
+=> في كل vignette ابحث عن الموقف: اجتماع يسكت فيه المعترضون، أو مشروع مشترك، أو حشد، أو حالة طوارئ.
+Q C2 17 ~ In a ward meeting, two doctors {doubt the diagnosis} but {say nothing} so that the {team stays in agreement}. The treatment turns out to be wrong. This is:
++ Groupthink
+- Social loafing // جهد أقل في عمل مشترك
+- Bystander effect // مساعدة أقل في حالة طوارئ
+- Obedience // لم يصدر أمر من سلطة
+- Compliance // لم يطلب منهما أحد شيئًا
+= الرغبة في ==الاتفاق== منعت ==الاعتراض== = ==groupthink==.
+Q C2 18 ~ A student {works hard on his own}. In a {shared research project} he does very little because {the others will finish it}. This is:
++ Social loafing
+- Bystander effect // في emergency يحتاج فيها شخص إلى مساعدة
+- Groupthink // اتفاق يمنع النقد
+- Reciprocity // ردّ معروف سابق
+- Social comparison // مقارنة مجموعتي بغيرها
+= ==جهد أقل== داخل المجموعة من جهده وحده = ==social loafing==.
+Q C2 19 ~ A peaceful man joins a {large angry crowd} and starts to break windows. He says later that he {felt like nobody in particular} and {not answerable for it}. This is:
++ Deindividuation
+- Groupthink // اتفاق يمنع النقد عند اتخاذ قرار
+- Social facilitation // أثر وجود الآخرين في الأداء
+- Obedience // لم يأمره أحد
+- Social comparison // مقارنة مجموعتي بغيرها
+= ضعف ==الوعي بالذات والمسؤولية الشخصية== داخل الحشد = ==deindividuation==.
+Q M3 18 ~ A student has {just learned} to insert a cannula. She succeeds when alone but {fails while three examiners watch}. The best explanation is that other people:
++ Impair performance on unfamiliar tasks
+- Lower the effort given to shared work // الـ social loafing
+- Weaken the sense of accountability // الـ deindividuation
+- Make each person wait for another to act // الـ bystander effect
+- Lead members to hide their disagreement // الـ groupthink
+= في الـ ==social facilitation== وجود الآخرين يحسّن المهمة ==السهلة== ويضعف المهمة ==الجديدة أو الصعبة==.
+Q M2 19 ~ {Forty people} watch a man collapse in a market, and {nobody calls an ambulance}. What best explains this?
++ Diffusion of responsibility
+- Out-group prejudice // موقف سلبي من مجموعة أخرى
+- Desire for group agreement // سبب الـ groupthink
+- Obedience to authority // لم يأمرهم أحد
+- Social identification // رؤية نفسي عضوًا في مجموعة
+= كل شخص يظن أن ==غيره سيساعد== = ==diffusion of responsibility== في الـ ==bystander effect==.
+Q D2 21 ~ In social identity theory, judging one's own group against other groups is called:
++ Social comparison
+- Social categorization // تصنيف الناس إلى مجموعات
+- Social identification // رؤية نفسي عضوًا في مجموعة
+- Social perception // الملاحظة والحكم على الأفراد
+- Social facilitation // أثر وجود الآخرين في الأداء
+= العمليات الثلاث: ==categorization, identification, comparison==. والمقارنة بين المجموعات هي ==comparison==.
+N الاتفاق أهم من النقد ; Groupthink ; 17
+N جهد أقل داخل المجموعة ; Social loafing ; 18
+N سبب الـ bystander effect ; Diffusion of responsibility ; 19
+N صاحبا social identity theory ; Henri Tajfel and John Turner ; 21
+N وجود الآخرين مع مهمة صعبة ; Performance gets worse (social facilitation) ; 18

@@ -1,0 +1,293 @@
+@ m07 | Symptoms of CVS | ألم الصدر والوذمة والإغماء والخفقان | pulm
+> 4 أجزاء: cardiac أم non-cardiac pain، ثم edema وdyspnoea، ثم syncope وpalpitations، ثم cyanosis وlimb symptoms.
+# p1 | هل الألم cardiac؟ | 2-12, 30
+~ Cardiac pain: ==central, tight==, comes with exertion {7}
+~ Ischaemic pain is relieved by ==rest and nitrates== {7}
+~ Pericarditis pain eases on ==leaning forward== {9}
+~ Relief by nitrates alone is ==not diagnostic== {5}
+~ Atypical pain: ==elderly, women, diabetics== {5}
+## قارن بين الألمين {5-7}
+| الصفة | Ischaemic cardiac pain | Non-cardiac pain
+| المكان | ==Central, diffuse== | Peripheral, ==localized==
+| Radiation | Jaw, neck, shoulder, ==arm==، وأحيانًا back | مكان آخر أو بلا radiation
+| النوع | ==Tight, squeezing, choking== | ==Sharp, stabbing, catching==
+| ما يثيره | ==Exertion, emotion== | Spontaneous، أو posture, respiration, ==palpation==
+| ما يخففه | ==Rest, nitrates== | لا يتحسن بالراحة، والـ nitrates بطيئة أو بلا أثر
+| معه | ==Breathlessness== | أعراض respiratory, GI, locomotor or psychological
+- ==Risk factors==: smoking, diabetes, hypertension, dyslipidaemia, family history.
+- التحسن بالـ nitrates ==لا يكفي وحده== للتشخيص.
+- القصة قد تكون ==atypical== عند كبار السن والنساء ومرضى الـ diabetes.
+## الأسباب الخطيرة {4}
+==ACS, aortic dissection, pulmonary embolism, oesophageal rupture, tension pneumothorax.==
+## أسباب خارج القلب {10-11}
+^ Respiratory ; الرئة ; n ; Pulmonary embolism, tension pneumothorax, pneumonia.
+^ GI ; المعدة والمريء ; n ; Oesophageal reflux, oesophageal rupture, ==pancreatitis==, peptic ulcer.
+## ثلاث حالات من المحاضرة {8-9, 12, 30}
+| القصة | الأقرب
+| عمره 50 أو 58، ألم retrosternal ينتقل إلى ==left arm and jaw==، يأتي مع صعود تلة ويختفي بالراحة | ==Ischaemic pain (angina)==
+| عمره 22، ألم ==sharp, pleuritic== بعد runny nose بأسبوع، أسوأ ==supine== ويخف عند ==الانحناء إلى الأمام==، وينتقل إلى ==trapezius ridge== | ==Acute pericarditis==
+| عمره 30، ==burning epigastric== مع alcohol وaspirin وlying down، ويخف بـ ==antacids== | ==GERD or peptic disease==
+* السلايدات تعرض الحالات كأسئلة بلا جواب مكتوب. التشخيصات هنا استنتاج من القصة.
+=> Tight + exertion + rest = cardiac. Sharp + breathing + posture = ابحث عن سبب آخر. ولا تسمِّ الألم angina من الـ history وحدها.
+Q C2 9 ~ A 22-year-old student had a sore throat last week. He now has sharp chest pain that is {worse when supine} and {relieved by leaning forward}. The most likely diagnosis is:
++ Acute pericarditis
+- Stable angina // ألم tight مع exertion
+- Pneumothorax // dyspnoea مفاجئ وbreath sounds غائبة
+- Aortic dissection // ألم ممزق مفاجئ في الظهر
+- Reflux oesophagitis // burning ويخف بـ antacids
+= ألم pleuritic يخف عند ==leaning forward== بعد viral illness = ==pericarditis==.
+Q C2 7 ~ Which description most strongly suggests {ischaemic} cardiac pain?
++ Central tightness on climbing stairs
+- Stabbing pain under one finger // localized وsharp
+- Pain reproduced by pressing a rib // musculoskeletal
+- Sharp pain on deep inspiration // pleuritic
+- Burning pain that eases with antacids // GI
+= ==Central + tight + exertion== = ischaemic cardiac pain.
+Q C2 30 ~ A 58-year-old smoker with hypertension has {central pressure when walking uphill} that {settles after a few minutes of rest}. This history best supports:
++ Myocardial ischaemia
+- Costochondritis // ألم عند الضغط على الضلع
+- Pleurisy // ألم مع التنفس
+- Oesophageal rupture // ألم شديد بعد vomiting
+- Herpes zoster // ألم على مسار nerve مع rash
+= ألم مع الجهد ويختفي بالراحة مع risk factors = ==myocardial ischaemia==.
+Q C3 5 ~ A 74-year-old woman with {diabetes} has sudden {breathlessness and sweating but no chest pain}. What should the doctor remember?
++ Cardiac ischaemia may present atypically
+- No chest pain excludes ischaemia // خطأ خطير
+- Diabetes protects against cardiac pain // العكس، فهو risk factor
+- Sweating always means infection // ليس صحيحًا
+- Women never develop myocardial infarction // غير صحيح
+= كبار السن والنساء ومرضى الـ diabetes قد تكون قصتهم ==atypical==.
+Q X2 11 ~ Gastrointestinal causes of chest pain include all of the following EXCEPT:
++ Pulmonary embolism
+- Peptic ulcer // سبب GI
+- Pancreatitis // سبب GI
+- Oesophageal reflux // سبب GI
+- Oesophageal rupture // سبب GI
+= الـ ==pulmonary embolism== سبب respiratory.
+Q D2 5 ~ Chest pain disappears after a nitrate tablet. What does this prove about the cause?
++ Nothing certain, more tests are needed
+- It must be coronary artery disease // الـ nitrates قد تخفف ألمًا غير قلبي
+- It must be oesophageal spasm // لا يُثبت ذلك
+- It must be pericarditis // لا يُثبت ذلك
+- It excludes a cardiac cause // غير صحيح
+= السلايد يقول: التحسن بالـ nitrates ==not diagnostic alone==.
+N وضعية تخفف ألم الـ pericarditis ; Sitting up and leaning forward ; 9
+N ما الذي يخفف الـ ischaemic pain؟ ; Rest and nitrates ; 7
+N من تأتي قصته atypical؟ ; Older adults, women, people with diabetes ; 5
+# p2 | Edema وDyspnoea | 13-20, 31
+~ Heart failure edema = ==raised hydrostatic pressure== {15}
+~ Cirrhosis edema = ==low oncotic pressure== {15}
+~ Sepsis edema = ==leaky capillaries== {15}
+~ Class IV dyspnoea is present ==at rest== {19}
+~ ==Orthopnoea and PND== suggest heart failure {20}
+## آلية الـ generalized edema {13-16}
+الـ edema = تجمّع زائد للسوائل في الـ tissues. قد يكون pitting أو non-pitting.
+| الآلية | الأسباب
+| ==↑ Hydrostatic pressure== | Fluid overload, ==heart failure==, pregnancy, CCBs, IV fluids
+| ==↓ Oncotic pressure== | ==Cirrhosis, nephrotic syndrome==, malnutrition
+| ==↑ Interstitial oncotic pressure== | ==Myxedema==
+| ==↑ Capillary permeability== | ==Severe sepsis==
+| Hormonal | Hypothyroidism, steroids, pregnancy, estrogens
+## أسباب الـ dyspnoea {17-18}
+- ==Cardiovascular== (elevated pulmonary venous pressure): acute MI, LV failure, valve disease, arrhythmia, tamponade.
+- ==Airway==: asthma, COPD, anaphylaxis, foreign body, mucus plugging.
+- ==Parenchyma==: pneumonia, interstitial lung disease.
+- ==Neuromuscular and chest wall==: myasthenia gravis, Guillain-Barré, polymyositis, kyphoscoliosis.
+- ==Others==: anxiety, anaemia, acidosis, CNS depressants, carbon monoxide.
+## Classes I–IV {19}
+| Class | الأعراض
+| ==I== | لا limitation
+| ==II== | أعراض خفيفة مع exertion، ولا شيء at rest
+| ==III== | Dyspnoea متوسط مع ==routine activities==، ولا شيء at rest
+| ==IV== | لا يستطيع أقل نشاط، وعنده dyspnoea ==at rest==
+* هذا تصنيف آخر غير الـ MRC scale في محاضرة الـ chest problems: هنا 4 classes، وهناك 5 grades.
+## متى نفكر في heart failure؟ {20, 31}
+- ==Orthopnoea and PND==، وexercise tolerance أقل.
+- ==Ankle swelling== أو زيادة سريعة في الوزن.
+- تاريخ MI أو hypertension أو valve disease.
+- الخطوة التالية: examination و==echocardiography==.
+=> Heart failure يرفع الـ hydrostatic pressure، والـ cirrhosis والـ nephrotic يخفضان الـ oncotic pressure. وعدة وسائد + ankle swelling = heart failure.
+Q M2 15 ~ Edema in nephrotic syndrome is mainly the result of:
++ Low plasma oncotic pressure
+- High hydrostatic pressure // آلية الـ heart failure
+- High interstitial oncotic pressure // آلية الـ myxedema
+- High capillary permeability // آلية الـ severe sepsis
+- Blocked lymph drainage // ليست في قائمة المحاضرة
+= فقدان الـ albumin ← ==hypoalbuminaemia== ← ==↓ oncotic pressure==.
+Q M2 15 ~ Widespread edema in a patient with severe sepsis is best explained by:
++ Increased capillary permeability
+- Increased plasma albumin // لا يسبب edema
+- Reduced venous pressure // عكس ما يسبب edema
+- Myxedema of the skin // في الـ hypothyroidism
+- Deposition of urate // في الـ gout
+= الـ ==severe sepsis== يجعل الـ capillaries تسرّب السوائل.
+Q C2 31 ~ A 72-year-old woman has progressive breathlessness, {needs extra pillows at night} and has {swelling of both ankles}. Which test best assesses the suspected cause?
++ Echocardiography
+- Sputum culture // للـ infection
+- Spirometry // للـ asthma والـ COPD
+- Upper GI endoscopy // للـ GI causes
+- Ultrasound of one calf // للـ DVT في ساق واحدة
+= ==Orthopnoea + bilateral edema== = heart failure، ونقيّمه بـ ==echocardiography==.
+Q C2 19 ~ A man is {breathless while sitting still} and cannot wash his face without stopping. His functional class is:
++ Class IV
+- Class I // لا limitation
+- Class II // أعراض خفيفة مع exertion
+- Class III // مرتاح at rest
+- Class 0 // لا يوجد
+= ==Dyspnoea at rest== مع العجز عن أقل نشاط = ==Class IV==.
+Q C2 15 ~ A woman starts a {calcium channel blocker} for hypertension and develops ankle swelling. The mechanism is:
++ Raised hydrostatic pressure
+- Lower albumin synthesis // في الـ cirrhosis
+- Protein loss in urine // في الـ nephrotic syndrome
+- Bacterial toxins // في الـ sepsis
+- Mucopolysaccharide deposits // في الـ myxedema
+= الـ ==CCBs== مذكورة تحت ==increased hydrostatic pressure==.
+Q X2 18 ~ Neuromuscular and chest wall causes of dyspnoea include all of the following EXCEPT:
++ Mucus plugging
+- Myasthenia gravis // سبب neuromuscular
+- Guillain-Barré syndrome // سبب neuromuscular
+- Kyphoscoliosis // سبب chest wall
+- Polymyositis // سبب عضلي
+= الـ ==mucus plugging== سبب من الـ ==airway==.
+N آلية الـ edema في الـ cirrhosis ; Decreased oncotic pressure ; 15
+N آلية الـ edema في الـ myxedema ; Increased interstitial oncotic pressure ; 15
+N الـ class الذي فيه dyspnoea at rest ; Class IV ; 19
+# p3 | Syncope وPalpitations | 21-26, 32
+~ Syncope = ==global cerebral hypoperfusion== {21}
+~ Syncope usually lasts ==less than 20 seconds== {21}
+~ The most common syncope is ==vasovagal (reflex)== {22}
+~ Syncope ==during exertion== is high risk {24}
+~ Completely irregular beats suggest ==AF== {26}
+## ما هو الـ syncope؟ {21}
+فقدان وعي مؤقت بسبب نقص دم ==مفاجئ في كل الـ brain==. بداية سريعة، ومدة ==أقل من 20 seconds==، ثم تحسن ==تلقائي وكامل==.
+## الأسباب {22}
+| النوع | أمثلة
+| ==Reflex== (الأشيع) | Vasovagal: emotion أو وقوف طويل
+| ==Orthostatic hypotension== | Diuretics, vasodilators, haemorrhage, dehydration
+| ==Cardiogenic== | Arrhythmia, ==severe aortic stenosis, HCM==
+| أخرى | Pulmonary embolism
+* السلايد يضع الـ epilepsy مع الأسباب، لكنها تسبب فقدان وعي بلا نقص دم، فهي ليست syncope حقيقية حسب تعريف السلايد 21 نفسه.
+## Vasovagal أم cardiac؟ {23-24}
+^ Cardiac ; خطير ; bad ; ==لا prodrome أو قصيرة==، مع ==exertion== أو supine، يسبقها palpitations أو chest pain، والتحسن ==سريع==.
+^ High risk ; انتبه ; warn ; Structural heart disease, previous MI, ==family history of sudden death==, abnormal ECG.
+ارتباك طويل أو علامات neurological focal = ابحث عن تشخيص آخر.
+## الـ palpitations {25-26}
+الـ palpitations = ==الإحساس بضربات القلب==.
+| ما يصفه المريض | فكّر في
+| بداية ونهاية ==مفاجئة==، سريع ومنتظم | ==Re-entrant SVT==
+| ==غير منتظم تمامًا== | ==Atrial fibrillation==
+| ==ضربة ناقصة== أو thump | ==Ectopic beats== (PACs, PVCs)
+| سريع ومنتظم مع exertion | Sinus tachycardia أو arrhythmia
+%fig rhy
+- أسباب ==sinus tachycardia==: thyrotoxicosis, pheochromocytoma, hypoglycaemia, anaemia, fever, stimulants, anticholinergics, panic attacks.
+! palpitations مع ==syncope أو chest pain أو dyspnoea شديد== = أولوية عاجلة.
+=> Syncope مع exertion أو supine، أو مع family history of sudden death = cardiac حتى يثبت العكس، وأول خطوة ECG.
+Q C2 32 ~ A 19-year-old {collapses while running} and recovers quickly. His {uncle died suddenly at 25}. What is the priority?
++ ECG and cardiac evaluation
+- Reassurance and discharge // القصة high risk
+- Advice to drink more water // للـ dehydration فقط
+- EEG as the only test // للـ epilepsy
+- Psychiatric referral // لا يوجد ما يدعمه
+= ==Exertional syncope + family history of sudden death== = high risk ← ==ECG== وتقييم القلب.
+Q C2 22 ~ A student {faints at the sight of blood} after feeling warm and sick, and wakes within seconds. This is:
++ Vasovagal syncope
+- Cardiogenic syncope // بلا prodrome وغالبًا مع exertion
+- Orthostatic hypotension // عند الوقوف مع drugs أو dehydration
+- Epileptic seizure // ارتباك طويل بعده
+- Pulmonary embolism // dyspnoea وألم
+= ==Emotional trigger== مع تحسن سريع = ==vasovagal (reflex)==، وهو الأشيع.
+Q C2 22 ~ An elderly man on {diuretics and a vasodilator} blacks out each time he {stands up quickly}. The mechanism is:
++ Orthostatic hypotension
+- Aortic stenosis // مع exertion
+- Re-entrant tachycardia // palpitations مفاجئة
+- Vasovagal reflex // مع emotion أو وقوف طويل
+- Hypertrophic cardiomyopathy // مع exertion عند الشباب
+= ==Drug-induced orthostatic hypotension== بسبب diuretics وvasodilators.
+Q C2 26 ~ A 70-year-old woman describes her heartbeat as fast and {completely irregular}. The most likely rhythm is:
++ Atrial fibrillation
+- Re-entrant SVT // سريع ومنتظم
+- Sinus tachycardia // منتظم
+- Complete heart block // بطيء
+- Isolated ectopic beats // ضربات ناقصة متفرقة
+= ==Completely irregular== = ==atrial fibrillation==.
+Q C2 26 ~ A 24-year-old feels rapid regular beats that {start and stop suddenly, like a switch}. This suggests:
++ Re-entrant SVT
+- Anxiety with sinus tachycardia // تبدأ وتنتهي تدريجيًا
+- Atrial fibrillation // غير منتظم
+- Ectopic beats // ضربات ناقصة
+- Ventricular fibrillation // يسبب cardiac arrest
+= ==Sudden onset and offset== مع نبض منتظم = ==re-entrant SVT==.
+Q M2 21 ~ Syncope is caused by:
++ A brief fall in blood flow to the whole brain
+- A local clot in one cerebral artery // يسبب stroke مع focal signs
+- Abnormal electrical discharge in the cortex // epilepsy
+- A slow rise in intracranial pressure // tumour
+- Loss of sensation in the legs // neuropathy
+= التعريف: ==acute, global cerebral hypoperfusion==.
+Q X3 23 ~ Features that suggest cardiac syncope include all of the following EXCEPT:
++ A long prodrome of nausea and warmth
+- Onset during exertion // يوجّه إلى cardiac
+- Onset while lying down // يوجّه إلى cardiac
+- Palpitations just before collapse // يوجّه إلى cardiac
+- Rapid recovery afterwards // يوجّه إلى cardiac
+= الـ prodrome في الـ cardiac syncope ==غائبة أو قصيرة==. الغثيان والحرارة قبلها = ==vasovagal==.
+N مدة الـ syncope عادة ; < 20 seconds ; 21
+N أشيع نوع من الـ syncope ; Reflex (vasovagal) ; 22
+N النبض غير المنتظم تمامًا ; Atrial fibrillation ; 26
+N النبض السريع الذي يبدأ وينتهي فجأة ; Re-entrant SVT ; 26
+# p4 | Cyanosis وLimb symptoms | 27-29
+~ Central cyanosis: ==warm skin==, blue tongue, low SaO2 {29}
+~ ==Peripheral== cyanosis improves with warming {29}
+~ ==Claudication==: pain on walking, relieved by rest {27}
+~ ==Rest pain== and ulcers = advanced limb ischaemia {27}
+## Central أم peripheral؟ {27-29}
+| الصفة | ==Central== | ==Peripheral==
+| أين | Tongue, oral mucosa, conjunctivae | ==Extremities== فقط، والـ mucosa وردية
+| السبب | ==Low SaO2== أو abnormal Hb (met- or sulf-haemoglobin) | ==Slow flow== أو vasoconstriction
+| SaO2 | منخفض | ==طبيعي==
+| الجلد | ==Warm== | ==Cool==
+| مع التدفئة أو المساج | ==لا يختفي== | ==يتحسن==
+## الأطراف {27}
+^ Intermittent claudication ; مبكر ; warn ; ألم عضلي يأتي ==مع المشي== ويختفي ==بالراحة==. اسأل عن مسافة المشي.
+^ Critical ischaemia ; متقدم ; bad ; ==Rest pain==، وulcers لا تشفى، وtissue loss.
+- ==Risk factors==: smoking, diabetes, hypertension, dyslipidaemia.
+? دفّئ اليد: إذا عاد اللون فهو peripheral. وإذا بقي اللسان أزرق فهو central.
+=> Central = لسان أزرق وجلد دافئ وSaO2 منخفض. والألم مع المشي أخف من ألم الراحة.
+Q C2 29 ~ A woman's fingers are blue and {cool}, but her {tongue is pink}, and the colour {returns after warming}. Her SaO2 is most likely:
++ Normal
+- Very low // في الـ central cyanosis
+- Impossible to measure // يمكن قياسه بعد التدفئة
+- Falsely raised by methaemoglobin // لا يوجد دليل عليه
+- Below 50% // لا يتوافق مع لسان وردي
+= ==Peripheral cyanosis== بسبب slow flow، والـ ==SaO2 طبيعي==.
+Q C2 27 ~ A 63-year-old smoker gets {calf pain after walking 200 metres} that {goes away when he stops}. The term for this is:
++ Intermittent claudication
+- Rest pain // يأتي في الراحة وهو أشد
+- Deep vein thrombosis // ألم وتورم مستمر
+- Sciatica // ألم على مسار nerve من الظهر
+- Gout // ألم joint مفاجئ
+= ألم عضلي يتكرر مع المشي ويختفي بالراحة = ==intermittent claudication==.
+Q C2 27 ~ Which symptom in a patient with {peripheral arterial disease} means the ischaemia is now advanced?
++ Foot pain at rest
+- Calf pain after one kilometre // مبكر
+- Cold feet in winter // ليس دليلًا كافيًا
+- Ankle swelling in the evening // venous أو heart failure
+- Itching of the legs // ليس علامة ischaemia
+= ==Rest pain, non-healing ulcers, tissue loss== = advanced limb ischaemia.
+Q M2 29 ~ Methaemoglobinaemia produces cyanosis of the tongue because:
++ The haemoglobin itself is abnormal
+- Skin vessels are constricted // peripheral cyanosis
+- Blood flow in the fingers is slow // peripheral cyanosis
+- The red cell count is low // anaemia تعطي pallor
+- Bilirubin is raised // jaundice
+= الـ central cyanosis سببه low SaO2 أو ==abnormal Hb== مثل met- and sulf-haemoglobin.
+Q X2 29 ~ Typical features of central cyanosis include all of the following EXCEPT:
++ Improvement with massage of the limb
+- Warm skin // من صفات الـ central
+- Blue oral mucosa // من صفات الـ central
+- Low arterial oxygen saturation // من صفات الـ central
+- No change with warming // من صفات الـ central
+= التحسن مع ==massage or warming== من صفات الـ ==peripheral==.
+N حرارة الجلد في الـ central cyanosis ; Warm ; 29
+N الـ SaO2 في الـ peripheral cyanosis ; Normal ; 29
+N ألم الساق مع المشي الذي يختفي بالراحة ; Intermittent claudication ; 27

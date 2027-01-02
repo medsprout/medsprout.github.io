@@ -2,7 +2,7 @@
 
 Medicine and psychology revision site for third-year medical students (Al-Ameed University). Arabic interface, English medical terms. Everything comes from the course lectures; each heading and question gives its slide number.
 
-- 20 lectures (12 Psychology, 5 Internal medicine, 2 Pulmonary, 1 Al-Zubaidi) in 76 short parts, 13 drawings where a picture explains more than a table
+- 20 lectures (12 Psychology, 8 Internal medicine including Pulmonary and Al-Zubaidi) in 76 short parts, 13 drawings where a picture explains more than a table
 - 483 questions, all single best answer, each with its own list of options and a reason for every wrong option
 - 342 cards scheduled with FSRS: four answers, swipe right for known and left for forgotten, undo; the table of all cards has its own tab
 - Search in lessons, questions and cards with Fuse.js: Arabic or English, British or American spelling, small typing mistakes; the match is marked
@@ -10,7 +10,9 @@ Medicine and psychology revision site for third-year medical students (Al-Ameed 
 - Made for iPad first: on its side the explanation or the map of questions stands beside the question; also phone, Split View and desktop
 - "Review today": a question comes back after 1, 3, 7, 14 and 30 days, a card on the day FSRS gives it; the steps get shorter near the exam date
 - Mock exams: 60 questions in 2 hours or 30 in 1 hour, from everything, Medicine only or Psychology only
-- Mistake log, saved questions, progress copy in a file, light and dark mode, works offline
+- Study mode (explanation after each answer) and exam mode (clock, results at the end, weakest lectures first)
+- Every slide reference opens its explanation in a sheet; the weakest slides have their own list; each lecture shows what is new, being learned and mastered
+- Mistake log, saved questions, progress copy in a file, light and dark mode, works offline first (sw.js, its file list is written by tools/build.py)
 
 No framework and no server. Progress is stored in the browser only (`localStorage`, keys `medStudy.*`).
 

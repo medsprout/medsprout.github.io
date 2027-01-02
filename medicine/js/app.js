@@ -1,10 +1,10 @@
 /* Medicine and psychology study app. No framework: the lessons come from data/*.js, the drawings from js/art*.js. Every question is a single best answer. */
 "use strict";
 /* ---------- what is on the site ---------- */
-/* the four groups of lectures: key, name, short name for the tabs, lectures in the order they are taught */
-const SECS=[["psy","Psychology","Psych",LECS.filter(l=>l.id[0]==="y").map(l=>l.id)],["int","Internal medicine","Internal",["m01","m02","m03","m04","m05"]],["pulm","Pulmonary","Pulmonary",["m06","m07"]],["zub","Al-Zubaidi","Zubaidi",["m08"]]];
+/* the two groups of lectures: key, name, short name for the tabs, lectures in the order they are taught */
+const SECS=[["psy","Psychology","Psych",LECS.filter(l=>l.id[0]==="y").map(l=>l.id)],["int","Internal medicine","Internal",LECS.filter(l=>l.id[0]==="m").map(l=>l.id)]];
 /* the drawing, step and window shown in the round pictures: of a section, and of a lecture that has a drawing of its own */
-const LENS={int:["soc",1,"190 20 250 250"],pulm:["scope",2,"200 92 176 176"],zub:["stri",0,"190 60 250 250"],env:["sun",0,"150 20 340 340"],psy:["scope",0,"8 116 176 176"],y06:["piag",0,"456 150 200 200"],y12:["hypn",1,"80 10 250 250"],
+const LENS={int:["soc",1,"190 20 250 250"],m07:["scope",2,"200 92 176 176"],m08:["stri",0,"190 60 250 250"],env:["sun",0,"150 20 340 340"],psy:["scope",0,"8 116 176 176"],y06:["piag",0,"456 150 200 200"],y12:["hypn",1,"80 10 250 250"],
  m01:["soc",0,"190 20 250 250"],m02:["club",4,"226 110 220 220"],m03:["scope",1,"144 132 176 176"],m04:["scope",3,"338 116 176 176"],m05:["sun",0,"150 20 340 340"],m06:["scope",1,"144 132 176 176"],y01:["cond",0,"362 44 220 220"],y02:["mem",1,"190 60 250 250"],y03:["emo",0,"190 60 250 250"],y04:["yd",1,"190 60 250 250"],y05:["gest",1,"190 60 250 250"]};
 /* mock exams: size, minutes, and what they cover */
 const SIZES=[[60,120,"امتحان كامل","ساعتان"],[30,60,"نصف امتحان","ساعة واحدة"]],SCOPE=[["a","الكل"],["m",'<bdi dir="ltr" lang="en">Medicine</bdi>'],["y",'<bdi dir="ltr" lang="en">Psych</bdi>']];
@@ -53,15 +53,14 @@ function swipe(el,{on,can,done,mouse}){
  el.addEventListener("click",e=>{if(Date.now()-eat<60){e.stopPropagation();e.preventDefault()}},true);
  return {sp,stop(){sp.stop()}}}
 /* ---------- interactive figures: each step is a set of numbers and the spring moves between them ---------- */
-function figure(id){const F=FIG[id];return `<figure class="fig" data-fig="${id}"><figcaption class="fh"><b>${inlH(F.t)}</b><span class="hint">${HAND}اسحب الرسم أو اختر مرحلة</span></figcaption><div class="stage"><svg viewBox="${FVB}" role="img" aria-label="${esc(F.st.map(s=>s[0]).join(", "))}"><g></g><g></g></svg></div><div class="steps" dir="ltr" lang="en" role="group" aria-label="${esc(F.t)}"><i class="th"></i>${F.st.map((s,i)=>`<button data-s="${i}" aria-pressed="${!i}">${s[0]}</button>`).join("")}</div><div class="caps">${F.st.map((s,i)=>`<p class="${i?"":"on"}">${inl(s[1])}</p>`).join("")}</div></figure>`}
+function figure(id){const F=FIG[id];return `<figure class="fig" data-fig="${id}"><figcaption class="fh"><b>${inlH(F.t)}</b><span class="hint">${HAND}اسحب الرسم أو اختر مرحلة</span></figcaption><div class="stage"><svg viewBox="${FVB}" role="img" aria-label="${esc(F.st.map(s=>s[0]).join(", "))}"><g></g><g></g></svg></div><div class="steps" dir="ltr" lang="en" role="group" aria-label="${esc(F.t)}">${F.st.map((s,i)=>`<button data-s="${i}" aria-pressed="${!i}"><i></i><span>${s[0]}</span></button>`).join("")}</div><div class="caps">${F.st.map((s,i)=>`<p class="${i?"":"on"}">${inl(s[1])}</p>`).join("")}</div></figure>`}
 /* mount: pills, captions, and dragging the drawing left or right to scrub through the steps */
 function mountFig(el,id,at=0,seen){
  const F=FIG[id],n=F.st.length,V=F.st.map((s,i)=>[...flat(s[2]),i]),svg=el.querySelector(".stage svg"),g=svg.querySelectorAll("g"),bg=g[0],dy=g[1],cid="cf"+(clipN++);
  const rng=V[0].map((_,k)=>Math.max(...V.map(v=>v[k]))-Math.min(...V.map(v=>v[k]))||1);
- const th=el.querySelector(".th"),btn=[...el.querySelectorAll("[data-s]")],cap=[...el.querySelectorAll(".caps p")];let R=null,cur=at;
- const measure=()=>{R=btn.map(b=>[b.offsetLeft,b.offsetTop,b.offsetWidth,b.offsetHeight])};
+ const btn=[...el.querySelectorAll("[data-s]")],lit=btn.map(b=>b.firstChild),cap=[...el.querySelectorAll(".caps p")];let cur=at;
  const on=x=>{const f=clamp(x[x.length-1],0,n-1);dy.innerHTML=F.dy(unflat(F.st[0][2],x),f,cid);
-  if(th){R||measure();const i=Math.min(n-2,f|0),q=R[i].map((a,k)=>lerp(a,R[i+1][k],f-i));th.style.transform=`translate(${n1(q[0])}px,${n1(q[1])}px)`;th.style.width=n1(q[2])+"px";th.style.height=n1(q[3])+"px"}};
+  lit.forEach((e,i)=>e.style.opacity=n1(100*clamp(1-Math.abs(f-i)))/100)};
  const mark=i=>{cur=i;btn.forEach((b,k)=>b.setAttribute("aria-pressed",k===i));cap.forEach((c,k)=>c.classList.toggle("on",k===i));seen&&seen(i)};
  const sp=spring(V[at],on,{r:.6,d:.92,e:rng.map(r=>r*.002)});
  const slide=spring([0],x=>svg.style.transform=Math.abs(x[0])<.05?"":`translateX(${n1(x[0])}px)`,{r:.4,e:[.1]});
@@ -80,8 +79,7 @@ function mountFig(el,id,at=0,seen){
   const a=d.h[0],b=d.h[d.h.length-1],vx=b[1]>a[1]&&e.timeStamp-b[1]<80?(b[0]-a[0])/(b[1]-a[1])*1000:0,f=sp.x[sp.x.length-1],vf=vx/per(),t=Math.round(clamp(f+clamp(vf*.18,-1.2,1.2),0,n-1)),i=Math.min(n-2,f|0);
   const over=slide.x[0];if(over)slide.to([0],[vx*.3]);go(t,over?null:V[i].map((q,k)=>(V[i+1][k]-q)*clamp(vf,-14,14)))};
  st.addEventListener("pointerup",up);st.addEventListener("pointercancel",up);
- let ro;if(th){ro=new ResizeObserver(()=>{measure();on(sp.x)});ro.observe(el)}
- return {stop(){sp.stop();slide.stop();ro&&ro.disconnect()},go,get cur(){return cur}}}
+ return {stop(){sp.stop();slide.stop()},go,get cur(){return cur}}}
 /* ---------- text ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const LU="(?:&[#a-z0-9]+;|[A-Za-z0-9\u00B2\u00B3\u00B5\u00B9\u00C0-\u024F\u0370-\u03FF\u2070-\u209F\uE000\uE001])";
@@ -143,8 +141,9 @@ const isDone=([l,p])=>rec(l.id,p.id).best!=null;
 const pct=(l,p)=>{const b=rec(l.id,p.id).best;return b==null?0:Math.min(100,Math.round(100*b/p.quiz.length))};
 const examDays=()=>{if(!/^\d{4}-\d\d-\d\d$/.test(S._exam||""))return null;const [y,m,d]=S._exam.split("-").map(Number),t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(y,m-1,d)-t)/864e5)};
 function nextUp(){const i=ALL.findIndex(([l,p])=>l.id+"/"+p.id===S._last);if(i>=0){if(!isDone(ALL[i]))return ALL[i];const a=ALL.slice(i+1).find(x=>!isDone(x));if(a)return a}return ALL.find(x=>!isDone(x))}
-/* progress of a lecture as a heart trace: a flat line, and one beat for every part that is finished */
-const segs=l=>{const n=l.parts.length,w=40;return `<svg class="segs" viewBox="0 0 ${n*w} 24" preserveAspectRatio="xMaxYMid" style="width:${n*30}px" aria-hidden="true">${l.parts.map((p,i)=>{const d=isDone([l,p]),x=(n-1-i)*w;return `<path class="${d?pct(l,p)>=80?"on g":"on":""}" d="M${x+1} 15${d?"h9q3 -6 6 0h3l2 3l4 -16l4 20l3 -7h6q-1 0 0 0":"h36"}"/>`}).join("")}</svg>`};
+/* how well a lecture is known: each of its questions and cards is mastered, being learned, or new. A question is mastered after two right answers in a row */
+const mast=l=>{let k=0,g=0,n=0;for(const p of l.parts){const id=l.id+"/"+p.id+"/";p.quiz.forEach((_,i)=>{const x=LOG[id+i];if(!x)n++;else if(x[2]>1)k++;else g++});p.cards.forEach((_,i)=>{const x=CD[id+i];if(!Array.isArray(x))n++;else if(x[7]===2)k++;else g++})}return [k,g,n]};
+const mastLeg=m=>`<ul class="leg"><li class="a"><b>${m[0]}</b>أتقنتها</li><li class="b"><b>${m[1]}</b>تتعلمها</li><li class="c"><b>${m[2]}</b>جديدة</li></ul>`;
 
 /* ---------- views ---------- */
 let route="",hideMarks=false,Q=null,figs=[],seek=null;const pos={};
@@ -159,14 +158,14 @@ function mountSeg(el){const id=el.dataset.sg,th=el.querySelector(".th"),b=[...el
 const fld=(label,c)=>`<div class="fld"><span class="lab">${label}</span>${c}</div>`;
 /* the bar at the bottom: the five places of the app. It leaves while you read, answer or review cards */
 const DOCK=[["","الرئيسية",HOME],["cards","البطاقات",DECK],["exam","الامتحان",TICK],["saved","المحفوظة",STAR],["search","البحث",FIND]],dock=document.getElementById("dock");
-function paintDock(){const [a,b,c]=route.split("/"),off=!!(c||a==="cards"&&b&&b!=="list"||lec(a)&&b&&b!=="sum"),cur=DOCK.some(x=>x[0]===a)?a:"",due=dueC().length;dock.hidden=off;root.classList.toggle("dk1",!off);if(off)return;
+function paintDock(){const [a,b,c]=route.split("/"),off=!!(c||a==="cards"&&b&&b!=="list"||lec(a)&&b&&b!=="sum"),cur=a==="weak"?"exam":DOCK.some(x=>x[0]===a)?a:"",due=dueC().length;dock.hidden=off;root.classList.toggle("dk1",!off);if(off)return;
  dock.innerHTML=DOCK.map(([r,t,i])=>`<a ${lnk(r)} ${r===cur?'aria-current="page"':""}><span class="di">${i}${r==="cards"&&due?`<b class="bdg">${due>99?"99+":due}</b>`:""}</span><span>${t}</span>${r==="cards"&&due?`<span class="sr">، ${cnt(due,CN)} حان وقتها</span>`:""}</a>`).join("")}
 /* a short message with a way back */
 let toT=0;const toastE=document.getElementById("toast");
 function toast(t,undo){clearTimeout(toT);toastE.innerHTML=`<span>${t}</span>${undo?"<button>تراجع</button>":""}`;toastE.hidden=false;const hide=()=>{toastE.hidden=true};if(undo)toastE.querySelector("button").onclick=()=>{hide();undo()};toT=setTimeout(hide,6e3)}
 const numOf=(lab,cls="")=>`<span class="no${lab.length>1&&/\D/.test(lab)?" s":""}${cls}">${lab}</span>`;
-function lecRow(id){const l=lec(id),dn=l.parts.filter(p=>isDone([l,p])).length;
- return `<a class="cell" ${lnk(id)}>${numOf(noOf(id),dn===l.parts.length?" ok":"")}<span><h3>${en(esc(l.title))}</h3><small>${inl(l.ar)}</small>${dn?segs(l):""}<span class="sr">أنهيت ${dn} من ${cnt(l.parts.length,PARTS)}</span></span>${FWD}</a>`}
+function lecRow(id){const l=lec(id),m=mast(l),dn=l.parts.filter(p=>isDone([l,p])).length;
+ return `<a class="cell" ${lnk(id)}>${numOf(noOf(id),dn===l.parts.length?" ok":"")}<span><h3>${en(esc(l.title))}</h3><small>${inl(l.ar)}</small>${m[0]+m[1]?`<span class="ms">${mixBar(m)}<small>أتقنت ${en(Math.round(100*m[0]/(m[0]+m[1]+m[2]))+"%")}</small></span>`:""}<span class="sr">أنهيت ${dn} من ${cnt(l.parts.length,PARTS)}</span></span>${FWD}</a>`}
 const TOTAL=ALL.reduce((n,[,p])=>n+p.quiz.length,0);
 const DAYS=["يوم واحد","يومان","أيام","يومًا","يوم"];
 /* one fact on the home page, another one on request */
@@ -209,7 +208,7 @@ function lecView(l){
  const all=l.parts.reduce((n,p)=>n+p.quiz.length,0),a=rec(l.id,"all"),sv=saved(l.id,null),x=saved(l.id,"x"),xr=rec(l.id,"x"),nc=l.parts.reduce((n,p)=>n+p.cards.length,0),sh=Math.min(XN,all);
  const way=(r,ic,t,sub,tag="")=>`<a class="cell" ${lnk(r)}><span class="no">${ic}</span><span><h3>${t}</h3><small>${sub}</small>${tag?`<span class="tags">${tag}</span>`:""}</span>${FWD}</a>`;
  const best=(r,n)=>r.best!=null?`<span class="tg ${r.best/n>=.8?"ok":"mid"}">أفضل درجة ${en(r.best+"/"+n)}</span>`:"",at=v=>v?`<span class="tg mid">تابع من السؤال ${v.i+1}</span>`:"",again=(v,r,t)=>v?`<button class="btn sec2" data-new="${l.id}/${r}">${t}</button>`:"";
- app.innerHTML=`${nav("",en(secOf(l.id)[2]+" "+noOf(l.id)))}<main class="wrap two-col"><div class="lh stick">${lens(l.id)}<h1>${en(esc(l.title))}</h1><p class="in">${inl(l.intro||"")}</p></div>
+ app.innerHTML=`${nav("",en(secOf(l.id)[2]+" "+noOf(l.id)))}<main class="wrap two-col"><div class="lh stick">${lens(l.id)}<h1>${en(esc(l.title))}</h1><p class="in">${inl(l.intro||"")}</p><div class="mst">${mixBar(mast(l))}${mastLeg(mast(l))}</div></div>
  <div class="main"><h2 class="gh">الأجزاء</h2><div class="rows">${l.parts.map((p,i)=>`<a class="cell" ${lnk(`${l.id}/${p.id}`)}>${numOf(i+1+"",isDone([l,p])?" ok":"")}<span><h3>${inlH(p.title)}</h3>${partTags(l,p)}</span>${FWD}</a>`).join("")}</div>
  <h2 class="gh">راجع المحاضرة كلها</h2><div class="rows g2">${way(l.id+"/sum",PAGE,"ملخص","أهم النقاط في صفحة واحدة")}${nc?way("cards/"+l.id,DECK,"بطاقات الحفظ",cnt(nc,CN)):""}${way(l.id+"/x/quiz",TICK,"امتحان قصير",`${cnt(sh,QN)}، مختلفة في كل مرة`,at(x)+best(xr,xr.n||sh))}${way(l.id+"/all/quiz",TICK,"كل الأسئلة",cnt(all,QN),at(sv)+best(a,a.n||all))}</div>${x||sv?`<div class="row">${again(x,"x","امتحان قصير جديد")}${again(sv,"all","كل الأسئلة من البداية")}</div>`:""}
  <div class="pan set">${modeSw("ml",0)}</div></div></main>`;
@@ -289,22 +288,22 @@ function drawMini(miss,seen=[]){const no=new Set(seen.concat(miss).map(it=>key(i
  return out}
 /* correction time: ml for a lecture, me for the mock exam; 1 = corrected at the end. _t: use the clock */
 const modeOf=l=>l==="exam"?(S._me??1):(S._ml??0);
-function make(l,p,items,m,sub){Q={l,p,sub:!!sub,i:0,picks:[],done:false,m:m?1:0,used:0,lim:l==="exam"&&m&&MIN[p]&&(S._t??1)?MIN[p]*6e4:0,items:deal(items)};keep()}
+function make(l,p,items,m,sub){Q={l,p,sub:!!sub,i:0,picks:[],done:false,m:m?1:0,used:0,lim:m&&(S._t??1)?(l==="exam"?MIN[p]||0:items.length*2)*6e4:0,items:deal(items)};keep()}
 function newQuiz(l,p){
- if(l==="exam"){const e={mini:()=>drawMini(weak()),saved:savedQ,review:()=>dueQ().slice(0,RN)}[p];if(e){const its=e();return its.length&&make(l,p,mix(its),0)}if(!MIN[p])return;return make(l,p,mix(drawExam(parseInt(p),p.slice(-1))),modeOf(l))}
+ if(l==="exam"){const e={mini:()=>drawMini(weak()),saved:savedQ,review:()=>dueQ().slice(0,RN),weak:()=>weak().slice(0,RN)}[p];if(e){const its=e();return its.length&&make(l,p,mix(its),0)}if(!MIN[p])return;return make(l,p,mix(drawExam(parseInt(p),p.slice(-1))),modeOf(l))}
  const L=lec(l);if(p==="x")return make(l,p,mix(drawLec(L)),modeOf(l));
  if(p)return make(l,p,shuffle(every(L,[L.parts.find(x=>x.id===p)])),0);make(l,p,mix(every(L)),modeOf(l))}
-const quizName=q=>q.sub?"إعادة الأخطاء":q.l==="exam"?({mini:"امتحان من أخطائك",saved:"الأسئلة المحفوظة",review:"مراجعة اليوم",one:"سؤال من البحث"}[q.p]||"الامتحان التجريبي"):q.p==="x"?"امتحان قصير":q.p?inlH(lec(q.l).parts.find(x=>x.id===q.p).title):"كل أسئلة المحاضرة";
-const UPTO={saved:"saved",review:"",one:"search"},upTo=q=>q.l==="exam"?(UPTO[q.p]??"exam"):q.p&&q.p!=="x"?q.l+"/"+q.p:q.l;
+const quizName=q=>q.sub?"إعادة الأخطاء":q.l==="exam"?({mini:"امتحان من أخطائك",saved:"الأسئلة المحفوظة",review:"مراجعة اليوم",weak:"أسئلة أضعف السلايدات",one:"سؤال من البحث"}[q.p]||"الامتحان التجريبي"):q.p==="x"?"امتحان قصير":q.p?inlH(lec(q.l).parts.find(x=>x.id===q.p).title):"كل أسئلة المحاضرة";
+const UPTO={saved:"saved",weak:"weak",review:"",one:"search"},upTo=q=>q.l==="exam"?(UPTO[q.p]??"exam"):q.p&&q.p!=="x"?q.l+"/"+q.p:q.l;
 /* clue words are marked in the question only after the answer */
 const clue=q=>{const s=q.q.toLowerCase(),r=(q.k||[]).map(k=>[s.indexOf(k.toLowerCase()),k.length]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0]);let o="",at=0;for(const [a,n] of r){if(a<at)continue;o+=esc(q.q.slice(at,a))+"<mark>"+esc(q.q.slice(a,a+n))+"</mark>";at=a+n}return o+esc(q.q.slice(at))};
+const cite=(id,s,cls="")=>`<button class="cite ${cls}" data-cite="${id}" data-s="${esc(s)}" aria-haspopup="dialog">${PAGE}<span>الشرح: <bdi dir="ltr" lang="en">${esc(lec(id.split("/")[0]).title)}, ${slides(s).toLowerCase()}</bdi></span></button>`;
 const wrongs=(q,ord,pick)=>`<ul class="why">${ord.map((k,j)=>[k,j]).filter(([k])=>k!==q.a&&q.w&&q.w[k]).map(([k,j])=>`<li${k===pick?' class="y"':""}><span class="l">${L5[j]}</span><div><b><bdi lang="en">${esc(q.o[k])}</bdi></b><p>${inlS(q.w[k])}</p></div></li>`).join("")}</ul>`;
-const srcOf=(it,l)=>{const q=ques(it,l),[L]=home2(it,l);return `<p class="src">المصدر: <bdi dir="ltr" lang="en">${esc(L.title)}, ${slides(q.s).toLowerCase()}</bdi></p>`};
-function why(q,it,pick,cls){const ok=pick===q.a,[L,p]=home2(it,Q.l);
+const srcOf=(it,l)=>{const q=ques(it,l),[L]=home2(it,l);return cite(L.id+"/"+it[0],q.s)};
+function why(q,it,pick,cls){const ok=pick===q.a,[L]=home2(it,Q.l);
  return `<div class="exp ${ok?"ok":"bad"}${cls}"><strong>${ok?"إجابة صحيحة، أحسنت":`خطأ. الصحيح: <bdi class="en" dir="auto" lang="en">${esc(q.o[q.a])}</bdi>`}</strong><div>${inlS(q.e)}</div>
  <h2>لماذا الخيارات الأخرى خاطئة</h2>${wrongs(q,it[2],pick)}
- <div class="tags"><span class="tg">${KIND[kind(q)]}</span>${LEVEL[q.v]?`<span class="tg">${LEVEL[q.v]}</span>`:""}</div>${srcOf(it,Q.l)}
- <a class="lk" ${lnk(`${L.id}/${p.id}`)}><span>راجع الشرح: ${inlH(p.title)}</span>${FWD}</a>${REPORT?`<a class="rpt" target="_blank" rel="noopener" href="${esc(REPORT+(REPORT.includes("?")?"":"?text=")+encodeURIComponent(`${L.title} (${secOf(L.id)[2]} ${noOf(L.id)}), ${slides(q.s)}: ${q.q}`))}">${FLAG}أبلغ عن خطأ في هذا السؤال</a>`:""}</div>`}
+ <div class="tags"><span class="tg">${KIND[kind(q)]}</span>${LEVEL[q.v]?`<span class="tg">${LEVEL[q.v]}</span>`:""}</div>${srcOf(it,Q.l)}${REPORT?`<a class="rpt" target="_blank" rel="noopener" href="${esc(REPORT+(REPORT.includes("?")?"":"?text=")+encodeURIComponent(`${L.title} (${secOf(L.id)[2]} ${noOf(L.id)}), ${slides(q.s)}: ${q.q}`))}">${FLAG}أبلغ عن خطأ في هذا السؤال</a>`:""}</div>`}
 const starB=it=>{const on=!!FL[key(it,Q.l)];return `<button class="star" data-f aria-pressed="${on}">${STAR}<span>${on?"محفوظ":"احفظ"}</span></button>`};
 const clock=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s/60)%60,z=x=>String(x).padStart(2,"0");return h?`${h}:${z(m)}:${z(s%60)}`:`${z(m)}:${z(s%60)}`};
 /* a screen with room for two columns: a tablet on its side, a computer */
@@ -353,7 +352,7 @@ function finish(){Q.done=true;if(Q.m)Q.items.forEach((it,i)=>{if(Q.picks[i]!=nul
  keep();move(route,route+"/~",null,()=>paint(0))}
 
 /* ---------- final report ---------- */
-const bars=rows=>`<ul class="brs">${rows.map(([t,a,b])=>{const v=Math.round(100*a/b);return `<li><span>${t}</span><b>${en(a+"/"+b)}</b><i class="${v>=80?"g":v>=60?"m":"r"}" style="--p:${v}"></i></li>`}).join("")}</ul>`;
+const bars=(rows,to)=>`<ul class="brs">${rows.map(([t,a,b,k])=>{const v=Math.round(100*a/b),x=`<span>${t}</span><b>${en(a+"/"+b)}</b><i class="${v>=80?"g":v>=60?"m":"r"}" style="--p:${v}"></i>`;return to?`<li><a ${lnk(to(k))}>${x}</a></li>`:`<li>${x}</li>`}).join("")}</ul>`;
 const group=(f,ok)=>{const m=new Map();Q.items.forEach((it,i)=>{const [k,t]=f(it,i),r=m.get(k)||[t,0,0,k];r[2]++;if(ok(i))r[1]++;m.set(k,r)});return [...m.values()]};
 const partBtn=(L,p,n)=>`<a class="cell nb" ${lnk(`${L.id}/${p.id}`)}><span><h3>${inlH(p.title)}</h3><small><bdi dir="ltr" lang="en">${esc(L.title)}</bdi></small><span class="tags"><span class="tg mid">أخطأت في ${cnt(n,[QN[0],"سؤالين",...QN.slice(2)])}</span></span></span>${FWD}</a>`;
 const byPart=its=>{const m=new Map();its.forEach(it=>{const [L,p]=home2(it,Q&&Q.l),k=L.id+p.id,r=m.get(k)||[L,p,0];r[2]++;m.set(k,r)});return [...m.values()].sort((a,b)=>b[2]-a[2])};
@@ -363,35 +362,71 @@ function result(){
  const n=Q.items.length,s=score(Q),v=Math.round(100*s/n),gv=given(Q),ok=i=>right(Q,i),ex=Q.l==="exam",l=ex?null:lec(Q.l),one=!ex&&Q.p&&Q.p!=="x",pi=one?l.parts.findIndex(x=>x.id===Q.p):-1,nx=pi>=0?l.parts[pi+1]:null;
  const mi=Q.items.map((_,i)=>i).filter(i=>!ok(i)),miss=mi.map(i=>Q.items[i]),mins=Math.max(1,Math.round((Q.used||0)/6e4));
  const msg=v>=80?"ممتاز، فهمك جيد.":v>=60?"جيد. راجع الأسئلة الخاطئة.":"اقرأ الشرح مرة أخرى، ثم أعد الأسئلة.";
- const top=one?[]:ex?group(it=>{const L=home2(it,Q.l)[0];return [L.id,`<bdi dir="ltr" lang="en">${esc(L.title)}</bdi>`]},ok).sort((a,b)=>a[3]<b[3]?-1:1):group(it=>{const p=home2(it,Q.l)[1];return [p.id,inlH(p.title)]},ok).sort((a,b)=>a[3]<b[3]?-1:1);
+ const worst=(a,b)=>a[1]/a[2]-b[1]/b[2]||b[2]-a[2]||(a[3]<b[3]?-1:1),top=one?[]:ex?group(it=>{const L=home2(it,Q.l)[0];return [L.id,`<bdi dir="ltr" lang="en">${esc(L.title)}</bdi>`]},ok).sort(worst):group(it=>{const p=home2(it,Q.l)[1];return [p.id,inlH(p.title)]},ok).sort(worst);
  const ty=group(it=>{const k=kind(ques(it,Q.l));return [k,`<bdi dir="ltr" lang="en">${KIND[k]}</bdi>`]},ok).sort((a,b)=>"CMDX".indexOf(a[3])-"CMDX".indexOf(b[3]));
  const mixUp=mi.filter(i=>Q.picks[i]!=null).map(i=>{const q=ques(Q.items[i],Q.l);return [q.o[Q.picks[i]],q.o[q.a],q]}).filter(x=>x[0].length<46&&x[1].length<46&&x[2].t!=="X").slice(0,6);
- app.innerHTML=`${nav(upTo(Q),"النتيجة")}<main class="wrap" style="--c:var(--${v>=80?"green":v>=60?"amber":"red"})"><div class="res">${Q.over?'<p class="tg no2">انتهى الوقت، وسُلّم الامتحان</p>':""}<h1>${s}<small> / ${n}</small></h1><div class="bar"><i style="transform:scaleX(${v/100})"></i></div><p>${v}%. ${msg}${Q.sub?" هذه إعادة للأخطاء فقط، ولا تغيّر درجتك المحفوظة.":""}</p>
+ app.innerHTML=`${nav(upTo(Q),"النتيجة")}<main class="wrap" style="--c:var(--${v>=80?"green":v>=60?"amber":"red"})"><div class="res">${Q.over?'<p class="tg no2">انتهى الوقت، وسُلّم الامتحان</p>':""}<h1>${s}<small> / ${n}</small></h1><div class="bar"><i style="transform:scaleX(${v/100})"></i></div><p>${en(v+"%")}. ${msg}${Q.sub?" هذه إعادة للأخطاء فقط، ولا تغيّر درجتك المحفوظة.":""}</p>
  <div class="tags"><span class="tg ok">الصحيح ${s}</span><span class="tg no2">الخاطئ ${gv-s}</span>${gv<n?`<span class="tg mid">بلا إجابة ${n-gv}</span>`:""}${ex||!one?`<span class="tg">الوقت ${cnt(mins,["دقيقة واحدة","دقيقتان","دقائق","دقيقة","دقيقة"])}</span>`:""}</div></div>
  ${nx?`<a class="btn" ${lnk(`${l.id}/${nx.id}`)}><span>الجزء التالي: ${inlH(nx.title)}</span></a>`:miss.length?`<button class="btn" data-mini>امتحان قصير من أخطائك</button>`:`<a class="btn" ${lnk(ex?upTo(Q):l.id)}>${ex?"رجوع":"العودة إلى الأجزاء"}</a>`}
- <div class="row">${miss.length?`<button class="btn sec2" data-w>إعادة الأخطاء، ${miss.length}</button>`:""}${nx&&miss.length?`<button class="btn sec2" data-mini>امتحان قصير من أخطائك</button>`:""}${ex&&Q.p==="one"||Q.p==="mini"&&!weak().length||Q.p==="saved"&&!savedQ().length||Q.p==="review"&&!dueQ().length?"":`<button class="btn sec2" data-new="${Q.l}/${Q.p||"all"}">${Q.p==="review"?`تابع المراجعة، ${cnt(Math.min(dueQ().length,RN),QN)}`:(ex&&Q.p!=="saved")||Q.p==="x"?"امتحان جديد":"إعادة الكل"}</button>`}${Q.p==="review"&&dueC().length?`<a class="btn sec2" ${lnk("cards/due")}>بطاقات اليوم، ${cnt(Math.min(dueC().length,RN),CN)}</a>`:""}${one?`<a class="btn sec2" ${lnk(`${l.id}/${Q.p}`)}>العودة إلى الشرح</a>`:""}</div>
- ${top.length>1?`<h2 class="gh">${ex?"الأداء حسب المحاضرة":"الأداء حسب الجزء"}</h2>${bars(top)}`:""}${ty.length>1&&n>5?`<h2 class="gh">الأداء حسب نوع السؤال</h2>${bars(ty)}`:""}
+ <div class="row">${miss.length?`<button class="btn sec2" data-w>إعادة الأخطاء، ${miss.length}</button>`:""}${nx&&miss.length?`<button class="btn sec2" data-mini>امتحان قصير من أخطائك</button>`:""}${ex&&Q.p==="one"||Q.p==="mini"&&!weak().length||Q.p==="saved"&&!savedQ().length||Q.p==="review"&&!dueQ().length||Q.p==="weak"&&!weak().length?"":`<button class="btn sec2" data-new="${Q.l}/${Q.p||"all"}">${Q.p==="review"?`تابع المراجعة، ${cnt(Math.min(dueQ().length,RN),QN)}`:(ex&&Q.p!=="saved")||Q.p==="x"?"امتحان جديد":"إعادة الكل"}</button>`}${Q.p==="review"&&dueC().length?`<a class="btn sec2" ${lnk("cards/due")}>بطاقات اليوم، ${cnt(Math.min(dueC().length,RN),CN)}</a>`:""}${one?`<a class="btn sec2" ${lnk(`${l.id}/${Q.p}`)}>العودة إلى الشرح</a>`:""}</div>
+ ${top.length>1?`<h2 class="gh">${ex?"المحاضرات، الأضعف أولًا":"الأجزاء، الأضعف أولًا"}</h2>${bars(top,k=>ex?k:l.id+"/"+k)}`:""}${ty.length>1&&n>5?`<h2 class="gh">الأداء حسب نوع السؤال</h2>${bars(ty)}`:""}
  ${mixUp.length?`<h2 class="gh">خلطت بين</h2><ul class="mx">${mixUp.map(([a,b])=>`<li dir="ltr" lang="en"><span class="y">${esc(a)}</span>${BCK}<span class="r">${esc(b)}</span></li>`).join("")}</ul><p class="note mxn">على اليسار ما اخترته، وعلى اليمين الصحيح.</p>`:""}
- ${!one&&miss.length?`<h2 class="gh">أجزاء تحتاج إلى مراجعة</h2><div class="rows">${byPart(miss).slice(0,6).map(r=>partBtn(...r)).join("")}</div>`:""}
- <h2 class="gh">مراجعة الأسئلة</h2>${miss.length&&miss.length<n?`${seg("rv","أي أسئلة تظهر",[[0,`الخاطئة (${miss.length})`,`data-rv="0"`],[1,`كل الأسئلة (${n})`,`data-rv="1"`]],0)}`:""}<ul class="miss">${(miss.length?mi:Q.items.map((_,i)=>i)).map(revLi).join("")}</ul></main>`;
+ ${!one&&miss.length?`<h2 class="gh">أجزاء تحتاج إلى مراجعة</h2><div class="rows">${byPart(miss).slice(0,6).map(r=>partBtn(...r)).join("")}</div>`:""}${miss.length?`<a class="lk" ${lnk("weak")}><span>أضعف السلايدات في كل المحاضرات</span>${FWD}</a>`:""}
+ <h2 class="gh">مراجعة الأسئلة</h2>${miss.length&&miss.length<n?`${seg("rv","أي أسئلة تظهر",[[0,`الخاطئة (${miss.length})`,`data-rv="0"`],[1,`كل الأسئلة (${n})`,`data-rv="1"`]],Q.rv?1:0)}`:""}<ul class="miss">${(miss.length&&!(Q.rv&&miss.length<n)?mi:Q.items.map((_,i)=>i)).map(revLi).join("")}</ul></main>`;
 }
 
 /* ---------- the mock exam page ---------- */
-const sw2=(lab,k,def,a,b,cls="")=>{const v=S["_"+k]??def;return `<div class="${cls}" ${cls&&!(S._me??1)?"hidden":""}>${fld(lab,seg("m"+k,lab,[[0,a,`data-m="${k}:0"`],[1,b,`data-m="${k}:1"`]],v))}</div>`};
-const modeSw=(k,def)=>sw2("التصحيح",k,def,"بعد كل سؤال","في النهاية");
+const sw2=(lab,k,def,a,b,cls="",on=1)=>{const v=S["_"+k]??def;return `<div class="${cls}" ${on?"":"hidden"}>${fld(lab,seg("m"+k,lab,[[0,a,`data-m="${k}:0"`],[1,b,`data-m="${k}:1"`]],v))}</div>`};
+/* study mode shows the explanation after each answer; exam mode has a clock and shows everything at the end */
+const MODE=["دراسة: يظهر الشرح بعد كل إجابة، بلا وقت.","امتحان: النتيجة والشرح في النهاية. المؤقت دقيقتان لكل سؤال."];
+const modeSw=(k,def)=>{const v=S["_"+k]??def;return sw2("الوضع",k,def,"دراسة","امتحان")+sw2("المؤقت","t",1,"بلا مؤقت","مع مؤقت","tm",v)+`<p class="md" data-md>${MODE[v]}</p>`};
 const bestTag=r=>r&&r.best!=null&&r.n?`<span class="tg ${r.best/r.n>=.8?"ok":"mid"}">أفضل درجة <bdi dir="ltr" lang="en">${r.best}/${r.n}</bdi></span>`:"";
 function examView(){
- const w=weak(),wt=new Map();w.forEach(it=>{const L=home2(it)[0];wt.set(L.id,(wt.get(L.id)||0)+1)});const mx=Math.max(1,...wt.values()),sm=saved("exam","mini"),sc=SCOPE.some(x=>x[0]===S._sc)?S._sc:"a",nl=LECS.filter(l=>sc==="a"||l.id[0]===sc).length;
+ const w=weak(),ws=weakS(),wt=new Map();w.forEach(it=>{const L=home2(it)[0];wt.set(L.id,(wt.get(L.id)||0)+1)});const mx=Math.max(1,...wt.values()),sm=saved("exam","mini"),sc=SCOPE.some(x=>x[0]===S._sc)?S._sc:"a",nl=LECS.filter(l=>sc==="a"||l.id[0]===sc).length;
  const row=([n,m,t,d])=>{const id=n+sc,sv=saved("exam",id);return `<a class="cell" ${lnk(`exam/${id}/quiz`)}>${numOf(n+"")}<span><h3>${t}</h3><small>${cnt(n,QN)}، ${d}</small><span class="tags">${sv?`<span class="tg mid">تابع من السؤال ${sv.i+1}${sv.lim?`، بقي <bdi dir="ltr" lang="en">${clock(sv.lim-sv.used)}</bdi>`:""}</span>`:""}${bestTag(S["exam-"+id])}</span></span>${FWD}</a>${sv?`<button class="btn sec2" data-new="exam/${id}">امتحان جديد</button>`:""}`};
  app.innerHTML=`<main class="wrap"><div class="ph"><h1>الامتحان التجريبي</h1><p class="in">${inlS(`أسئلة SBA موزعة بالتساوي على ${cnt(nl,LN)}، وكل امتحان جديد مختلف.`)}</p></div>
  <div class="pan set">${fld("المادة",seg("sc","مادة الامتحان",SCOPE.map(x=>[x[0],x[1],`data-sc="${x[0]}"`]),sc))}
- ${modeSw("me",1)}${sw2("المؤقت","t",1,"بلا مؤقت","مع مؤقت","tm")}</div>
+ ${modeSw("me",1)}</div>
  <div class="rows">${SIZES.map(row).join("")}</div>
  <h2 class="gh">نقاط ضعفك</h2>${w.length?`<p class="in">لديك ${cnt(w.length,QN)} في سجل الأخطاء. يخرج السؤال من السجل بعد إجابتين صحيحتين متتاليتين.</p>
  ${sm?`<a class="btn" ${lnk("exam/mini/quiz")}>تابع امتحان أخطائك، السؤال ${sm.i+1}</a>`:`<button class="btn" data-mini>امتحان قصير من أخطائك</button>`}
  <ul class="brs wk">${[...wt].sort((a,b)=>b[1]-a[1]).slice(0,8).map(([t,n])=>`<li><span><bdi dir="ltr" lang="en">${esc(lec(t).title)}</bdi></span><b>${n}</b><i class="r" style="--p:${Math.round(100*n/mx)}"></i></li>`).join("")}</ul>
- <h2 class="gh">ابدأ المراجعة من هنا</h2><div class="rows">${byPart(w).slice(0,5).map(r=>partBtn(...r)).join("")}</div>`:`<p class="empty">لا توجد أخطاء مسجلة بعد. كل سؤال تخطئ فيه في أي مكان من الموقع يظهر هنا مع الجزء الذي يشرحه.</p>`}</main>`;
+ `:`<p class="empty">لا توجد أخطاء مسجلة بعد. كل سؤال تخطئ فيه في أي مكان من الموقع يظهر هنا مع السلايد الذي يشرحه.</p>`}
+ ${ws.length?`<h2 class="gh">أضعف السلايدات</h2><div class="rows">${ws.slice(0,4).map(weakRow).join("")}</div><a class="lk" ${lnk("weak")}><span>كل السلايدات الضعيفة، ${ws.length}</span>${FWD}</a>`:""}</main>`;
 }
+
+/* ---------- the weakest slides: missed questions and forgotten cards, gathered under the heading that explains them ---------- */
+const RNG=s=>String(s).split(",").map(x=>x.match(/(\d+)(?:\s*[-–]\s*(\d+))?/)).filter(Boolean).map(m=>[+m[1],+(m[2]||m[1])]);
+/* the heading of a part that explains a slide: the shortest range that holds it, or the heading before it */
+function sect(p,s){const H=p.body.map((x,i)=>[i,typeof x==="string"&&x.match(/^## (.*?)\s*\{([^}]+)\}\s*$/)]).filter(x=>x[1]).map(([i,m])=>({i,t:m[1],s:m[2],r:RNG(m[2])})),R=RNG(s),size=h=>h.r.reduce((n,[a,b])=>n+b-a+1,0);
+ const on=H.filter(h=>h.r.some(([a,b])=>R.some(([u,v])=>u<=b&&v>=a))).sort((a,b)=>size(a)-size(b))[0],h=on||H.filter(h=>h.r[0][0]<=R[0][0]).pop()||H[0],j=H.indexOf(h)+1;return {...h,to:H[j]?H[j].i:p.body.length}}
+/* a weak card: forgotten, still being learned, or hard, until it is remembered for two weeks */
+const weakC=()=>CARDS.filter(c=>{const r=cs(c);return r&&(r[7]!==2||r[2]>=6&&r[1]<14)}).sort((a,b)=>recall(a)-recall(b));
+function weakS(){const m=new Map(),add=(l,p,s,k,n)=>{const h=sect(p,s),id=l.id+"/"+p.id+"/"+h.i,o=m.get(id)||{l,p,h,q:0,c:0,n:0};o[k]++;o.n+=n;m.set(id,o)};
+ weak().forEach(it=>{const [L,p]=home2(it);add(L,p,ques(it).s,"q",LOG[key(it)][1])});weakC().forEach(c=>add(c.l,c.p,c.s,"c",1+cs(c)[6]));return [...m.values()].sort((a,b)=>b.n-a.n||b.q-a.q)}
+const weakRow=o=>`<button class="cell nb" data-cite="${o.l.id}/${o.p.id}" data-s="${esc(o.h.s)}" aria-haspopup="dialog"><span><h3>${inlH(o.h.t)}</h3><small>${en(`${esc(o.l.title)}, ${slides(o.h.s).toLowerCase()}`)}</small><span class="tags">${o.q?`<span class="tg mid">أخطأت في ${cnt(o.q,[QN[0],"سؤالين",...QN.slice(2)])}</span>`:""}${o.c?`<span class="tg mid">${cnt(o.c,CN)} لم تثبت</span>`:""}</span></span>${FWD}</button>`;
+let wkOf="a";
+function weakView(){const a=weakS(),n=k=>a.filter(o=>o[k]).length,q=weak().length,c=weakC().length,sv=saved("exam","weak");if(wkOf!=="a"&&!n(wkOf))wkOf="a";const L=wkOf==="a"?a:a.filter(o=>o[wkOf]);
+ app.innerHTML=`${nav("exam","أضعف السلايدات")}<main class="wrap"><div class="ph"><h1>أضعف السلايدات</h1><p class="in">اضغط السلايد لترى شرحه. يختفي من هنا بعد أن تتقن أسئلته وبطاقاته.</p></div>
+ ${a.length?`${seg("wk","ما الذي أخطأت فيه",[["a",`الكل<small>${a.length}</small>`,'data-wk="a"'],["q",`الأسئلة<small>${n("q")}</small>`,'data-wk="q"',!n("q")],["c",`البطاقات<small>${n("c")}</small>`,'data-wk="c"',!n("c")]],wkOf)}
+ <div class="row">${q&&wkOf!=="c"?sv?`<a class="btn" ${lnk("exam/weak/quiz")}>تابع الأسئلة، السؤال ${sv.i+1}</a>`:`<button class="btn" data-new="exam/weak">أجب عن أسئلتها، ${Math.min(q,RN)}</button>`:""}${c&&wkOf!=="q"?`<a class="btn ${q&&wkOf==="a"?"sec2":""}" ${lnk("cards/weak")}>راجع بطاقاتها، ${Math.min(c,DN)}</a>`:""}</div>
+ <div class="rows wkl">${L.slice(0,60).map(weakRow).join("")}</div>`:`<p class="empty">لا سلايدات ضعيفة بعد. كل سؤال تخطئ فيه وكل بطاقة تنساها يظهران هنا مع السلايد الذي يشرحهما.</p>`}</main>`}
+
+/* ---------- the explanation of a slide, in a sheet over the card or the question ---------- */
+const pk=document.getElementById("peek");let pkF=[],pkS=null,pkOut=false;
+function peek(id,s){const [a,b]=id.split("/"),l=lec(a),p=l&&l.parts.find(x=>x.id===b);if(!p)return;const h=sect(p,s);
+ pk.innerHTML=`<div class="dim"></div><section class="pks"><header><i class="grip" aria-hidden="true"></i><div><h2 id="pkt">${inlH(p.title)}</h2><small>${en(`${esc(l.title)}, ${slides(s).toLowerCase()}`)}</small></div><button class="ib" data-x aria-label="إغلاق الشرح">${NOI}</button></header><div class="pkb" tabindex="-1"><article>${md(p.body.slice(0,h.i))}<div class="here">${md(p.body.slice(h.i,h.to))}</div>${md(p.body.slice(h.to))}</article></div><footer><a class="btn sec2" ${lnk(id)}>افتح الجزء كاملًا</a></footer></section>`;
+ pkOut=false;pk.showModal();pk.querySelectorAll("[data-fig]").forEach(f=>pkF.push(mountFig(f,f.dataset.fig)));pk.querySelectorAll("[data-tool]").forEach(t=>TOOL[t.dataset.tool].mount(t));
+ const box=pk.querySelector(".pks"),dim=pk.querySelector(".dim"),body=pk.querySelector(".pkb"),hd=pk.querySelector("header"),H=box.offsetHeight;body.scrollTop=Math.max(0,pk.querySelector(".here").offsetTop-6);body.focus({preventScroll:true});
+ pkS=spring([H],([y])=>{box.style.transform=`translateY(${n1(y)}px)`;dim.style.opacity=n1(100*clamp(1-y/H))/100;if(pkOut&&y>=H-1&&pk.open)pk.close()},{r:.42,e:[.4],end(){if(pkOut)pk.close()}});pkS.set([H]);pkS.to([0]);
+ /* pull the head of the sheet down to close it: far enough, or with a flick */
+ let D=null;hd.addEventListener("pointerdown",e=>{if(e.button||e.target.closest("button"))return;D={y:e.clientY,y0:pkS.x[0],h:[[e.clientY,e.timeStamp]],id:e.pointerId};try{hd.setPointerCapture(e.pointerId)}catch(_){}});
+ hd.addEventListener("pointermove",e=>{if(!D||e.pointerId!==D.id)return;const y=D.y0+e.clientY-D.y;D.h.push([e.clientY,e.timeStamp]);while(D.h.length>2&&e.timeStamp-D.h[0][1]>100)D.h.shift();pkS.set([y<0?rubber(y,H):y])});
+ const up=e=>{if(!D||e.pointerId!==D.id)return;const a=D.h[0],b=D.h[D.h.length-1],v=b[1]>a[1]&&e.timeStamp-b[1]<80?(b[0]-a[0])/(b[1]-a[1])*1000:0;D=null;if(e.type==="pointerup"&&v>-120&&(v>500||pkS.x[0]>H*.3))unpeek(v);else pkS.to([0],[v])};hd.addEventListener("pointerup",up);hd.addEventListener("pointercancel",up)}
+const unpeek=v=>{if(!pk.open||pkOut)return;pkOut=true;pkS.to([pk.querySelector(".pks").offsetHeight*1.15],v?[v]:undefined)};
+pk.addEventListener("cancel",e=>{e.preventDefault();unpeek()});
+pk.addEventListener("close",()=>{pkS&&pkS.stop();pkF.forEach(f=>f.stop());pkF=[];pkS=null;pk.innerHTML=""});
+pk.addEventListener("click",e=>{const t=e.target.closest("[data-x],[data-b],.dim");if(!t)return;if(!t.dataset.b)return unpeek();if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const to=t.dataset.b;pk.close();go(to,false,null)});
 
 /* ---------- saved questions ---------- */
 function savedView(){
@@ -412,7 +447,7 @@ const dueC=(a=CARDS)=>{const n=Date.now(),t=today();return a.filter(c=>{const r=
 /* every card is seen again before the exam day */
 const before=t=>{const d=examDays();if(!(d>0))return t;const m=new Date();m.setHours(4,0,0,0);return Math.min(t,+m+Math.max(1,d-1)*864e5)};
 /* one session: what is due, then new cards, first from the parts already studied. With nothing of both, the weakest cards */
-function inDeck(id){const a=lec(id)?CARDS.filter(c=>c.l.id===id):CARDS,due=dueC(a).slice(0,DN);if(id==="due")return due;
+function inDeck(id){const a=lec(id)?CARDS.filter(c=>c.l.id===id):CARDS,due=dueC(a).slice(0,DN);if(id==="due")return due;if(id==="weak")return weakC().slice(0,DN);
  const q=due.concat(shuffle(a.filter(c=>!cs(c))).sort((x,y)=>isDone([y.l,y.p])-isDone([x.l,x.p]))).slice(0,DN);return q.length?q:a.map(c=>[c,recall(c)]).sort((x,y)=>x[1]-y[1]).slice(0,DN).map(x=>x[0])}
 let deck=null;
 const newDeck=id=>{const q=inDeck(id);deck={id,q,t:q.length,ok:new Set(),bad:new Set(),open:false,pv:null,undo:null,was:[0,0],tip:!S._tip}};
@@ -433,35 +468,38 @@ function cardsHome(){const m=mix3(CARDS),due=dueC().length,q=Math.min(DN,due+m[2
 const openC=new Set();
 function cardsList(){app.innerHTML=`<main class="wrap"><div class="ph"><h1>بطاقات الحفظ</h1></div>${cardTabs("cards/list")}<p class="in lead">الأجوبة ظاهرة هنا. استعمل هذه القائمة للقراءة، لا للاختبار.</p>${LECS.map(l=>{const a=CARDS.filter(c=>c.l===l);return a.length?`<details class="dk" data-l="${l.id}" ${openC.has(l.id)?"open":""}><summary><span>${en(esc(l.title))}</span><span class="n">${a.length}</span></summary><dl class="dl">${a.map(c=>`<div><dt ${sideOf(c.a)}>${inl(c.a)}</dt><dd ${sideOf(c.v)}>${val(c.v)}</dd></div>`).join("")}</dl></details>`:""}).join("")}</main>`;
  app.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>openC[d.open?"add":"delete"](d.dataset.l)))}
+/* the front of a card. The next card lies ready under the first one */
+const face=c=>{const r=cs(c);return `<small class="sta">${!r?"جديدة":r[7]===2?"مراجعة":"قيد التعلّم"}</small><span class="q" ${sideOf(c.a)}>${inl(c.a)}</span>`},ASK='<span class="ask">فكّر في الجواب، ثم اضغط لتراه</span>';
 /* the session: one card on an empty page */
 function cardsView(id){
  if(!id)return cardsHome();if(id==="list")return cardsList();
  if(!deck||deck.id!==id)newDeck(id);const c=deck.q[0],l=lec(id),n=deck.ok.size,t=deck.t;
- if(!c){const a=l?CARDS.filter(x=>x.l===l):CARDS,left=dueC(a).length+(id==="due"?0:a.filter(x=>!cs(x)).length),nd=nextDue();
+ if(!c){const a=l?CARDS.filter(x=>x.l===l):CARDS,left=id==="weak"?weakC().length:dueC(a).length+(id==="due"?0:a.filter(x=>!cs(x)).length),nd=nextDue();
   app.innerHTML=`${nav("cards","بطاقات الحفظ")}<main class="wrap quiz"><div class="done">${t?`${OKI}<h1>أنهيت الجلسة</h1><p>تذكّرت ${t-deck.bad.size} من ${t} من أول مرة.${deck.bad.size?` البطاقات التي نسيتها (${deck.bad.size}) ستعود قريبًا.`:""}</p>`:`${OKI}<h1>لا بطاقات الآن</h1><p>${nd?`الموعد القادم ${whenDue(nd)}.`:"ابدأ جلسة جديدة من صفحة البطاقات."}</p>`}</div>
-  ${left?`<button class="btn" data-deck>جلسة أخرى، ${cnt(Math.min(left,DN),CN)}</button>`:""}<a class="btn ${left?"sec2":""}" ${lnk("cards")}>كل المحاضرات</a><a class="btn sec2" ${lnk("")}>الصفحة الرئيسية</a></main>`;return}
- const pv=deck.open?(deck.pv=deck.pv||FS.repeat(unpack(c),new Date())):null,now=Date.now(),r=cs(c),p2=Math.round(100*n/t);
- app.innerHTML=`${nav("cards",l?en(esc(l.title)):id==="due"?"بطاقات اليوم":"جلسة مراجعة",deck.undo?`<button class="pill" data-undo aria-label="تراجع عن آخر تقييم">${UNDO}<span>تراجع</span></button>`:"")}
- <main class="wrap quiz ses"><h1 class="sr">بطاقة ${n+1} من ${t}</h1><div class="prg"><div class="qbar" role="progressbar" aria-label="تقدم الجلسة" aria-valuemin="0" aria-valuemax="${t}" aria-valuenow="${n}"><i class="b"></i><i></i></div><p><span>بقي <b>${deck.q.length}</b></span><span>أتقنت <b>${n}</b> من ${t} (${p2}%)</span></p></div>
- <div class="stk">${deck.q.length>2?'<i class="u2"></i>':""}${deck.q.length>1?'<i class="u1"></i>':""}<button class="fc" data-open aria-expanded="${deck.open}"><i class="tn g"></i><i class="tn r"></i><span class="st y" aria-hidden="true">جيدة</span><span class="st n" aria-hidden="true">نسيت</span><small class="sta">${!r?"جديدة":r[7]===2?"مراجعة":"قيد التعلّم"}</small><span class="q" ${sideOf(c.a)}>${inl(c.a)}</span>${deck.open?`<span class="v fresh" ${sideOf(c.v)}>${val(c.v)}</span><small class="from">${en(`${esc(c.l.title)}, ${slides(c.s).toLowerCase()}`)}</small>`:'<span class="ask">فكّر في الجواب، ثم اضغط لتراه</span>'}</button></div>
- <div class="qn">${deck.open?`<div class="grd" role="group" aria-label="كيف كان تذكّرك؟">${GR.map(([g,t2,cl])=>`<button class="btn ${cl}" data-k="${g}"><span>${t2}</span><small>${gapOf((pv[g].card.state===2?before(+pv[g].card.due):+pv[g].card.due)-now)}</small></button>`).join("")}</div>${deck.tip?'<p class="swt">أو اسحب البطاقة: يمينًا إذا تذكّرتها، ويسارًا إذا نسيتها.</p>':""}`:`<button class="btn" data-open>أظهر الجواب</button>`}</div>
- <p class="keys">من لوحة المفاتيح: المسافة لإظهار الجواب، ثم ${en("1–4")} للتقييم، و${en("Z")} للتراجع</p></main>`;
+  ${left?`<button class="btn" data-deck>جلسة أخرى، ${cnt(Math.min(left,DN),CN)}</button>`:""}<a class="btn ${left?"sec2":""}" ${lnk("cards")}>كل المحاضرات</a><a class="btn sec2" ${lnk("")}>الصفحة الرئيسية</a>${deck.undo?`<button class="btn sec2" data-undo>${UNDO}<span>تراجع عن آخر بطاقة</span></button>`:""}</main>`;return}
+ const pv=deck.open?(deck.pv=deck.pv||FS.repeat(unpack(c),new Date())):null,now=Date.now(),p2=Math.round(100*n/t);
+ app.innerHTML=`${nav("cards",l?en(esc(l.title)):id==="due"?"بطاقات اليوم":id==="weak"?"بطاقات أضعف السلايدات":"جلسة مراجعة")}
+ <main class="wrap quiz ses"><h1 class="sr">بطاقة ${n+1} من ${t}</h1><div class="prg"><div class="qbar" role="progressbar" aria-label="تقدم الجلسة" aria-valuemin="0" aria-valuemax="${t}" aria-valuenow="${n}"><i class="b"></i><i></i></div><p><span>بقي <b>${deck.q.length}</b></span><span>أتقنت <b>${n}</b> من ${t}، ${en(p2+"%")}</span></p></div>
+ <div class="stk">${deck.q.length>2?'<div class="u"></div>':""}${deck.q.length>1?`<div class="u" aria-hidden="true">${face(deck.q[1])}${ASK}</div>`:""}<div class="fc"><i class="tn g"></i><i class="tn r"></i><button class="tap" data-open aria-expanded="${deck.open}" aria-label="${deck.open?"أخفِ الجواب":"أظهر الجواب"}: ${esc(plain(c.a))}"></button><span class="st y" aria-hidden="true">جيدة</span><span class="st n" aria-hidden="true">نسيت</span>${face(c)}${deck.open?`<span class="v fresh" ${sideOf(c.v)}>${val(c.v)}</span>${cite(c.l.id+"/"+c.p.id,c.s,"from")}`:ASK}</div></div>
+ <div class="qn${deck.undo?" un":""}">${deck.undo?`<button class="btn undo" data-undo aria-label="تراجع عن آخر تقييم">${UNDO}<small>تراجع</small></button>`:""}${deck.open?`<div class="grd" role="group" aria-label="كيف كان تذكّرك؟">${GR.map(([g,t2,cl])=>`<button class="btn ${cl}" data-k="${g}"><span>${t2}</span><small>${gapOf((pv[g].card.state===2?before(+pv[g].card.due):+pv[g].card.due)-now)}</small></button>`).join("")}</div>${deck.tip?'<p class="swt">أو اسحب البطاقة: يمينًا إذا تذكّرتها، ويسارًا إذا نسيتها.</p>':""}`:`<button class="btn" data-open>أظهر الجواب</button>`}</div>
+ <p class="keys">من لوحة المفاتيح: المسافة لقلب البطاقة، ثم ${en("1–4")} للتقييم، أو السهم الأيمن إذا تذكّرتها والأيسر إذا نسيتها، و${en("Z")} للتراجع</p></main>`;
  const [bb,bg]=app.querySelectorAll(".qbar i"),w=[n/t,(n+deck.q.filter(x=>deck.bad.has(x.k)).length)/t],pb=spring(deck.was,x=>{bg.style.transform=`scaleX(${n1(1000*x[0])/1000})`;bb.style.transform=`scaleX(${n1(1000*x[1])/1000})`},{r:.5,d:.9});pb.set(deck.was);pb.to(w);deck.was=w;figs.push(pb);
- const f=app.querySelector(".fc"),W=f.clientWidth,y=f.querySelector(".y"),no=f.querySelector(".n"),tg=f.querySelector(".tn.g"),tr=f.querySelector(".tn.r"),u=[...app.querySelectorAll(".stk>i")],b1=app.querySelector('[data-k="1"]'),b3=app.querySelector('[data-k="3"]');let hot=0;
+ const f=app.querySelector(".fc"),W=f.clientWidth,y=f.querySelector(".y"),no=f.querySelector(".n"),tg=f.querySelector(".tn.g"),tr=f.querySelector(".tn.r"),u=[...app.querySelectorAll(".stk>.u")],b1=app.querySelector('[data-k="1"]'),b3=app.querySelector('[data-k="3"]');let hot=0;
  /* the card follows the finger and turns green or red; past the point of no return its button lights up and the phone ticks once */
  const on=x=>{f.style.transform=Math.abs(x)<.3?"":`translateX(${n1(x)}px) rotate(${n1(x/W*8)}deg)`;const k=deck.open?clamp(Math.abs(x)/(W*.26)):0,h=k===1?Math.sign(x):0;y.style.opacity=tg.style.opacity=x>0?k:0;no.style.opacity=tr.style.opacity=x<0?k:0;
-  if(h!==hot){hot=h;b3&&b3.classList.toggle("hot",h>0);b1&&b1.classList.toggle("hot",h<0);if(h&&f.classList.contains("drag"))try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}}
-  const q=clamp(Math.abs(x)/W);u.forEach((e,i)=>{const d=u.length-i-q;e.style.transform=`translateY(${n1(d*8)}px) scale(${n1(1000*(1-d*.04))/1000})`})};on(0);
+  if(h!==hot){hot=h;b3&&b3.classList.toggle("hot",h>0);b1&&b1.classList.toggle("hot",h<0);if(h&&f.classList.contains("drag"))try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}}
+  const q=clamp(Math.abs(x)/W);u.forEach((e,i)=>{const d=u.length-i-q;e.style.transform=`translateY(${n1(d*8)}px) scale(${n1(1000*(1-d*.05))/1000})`})};on(0);
  const fly=cardsView.fly=(g,v=0,x=0)=>{if(f.dataset.gone)return;f.dataset.gone=1;const d=g>1?1:-1;if(calm())return grade(g);const o=spring([x],z=>{on(z[0]);if(Math.abs(z[0])>W*1.15&&f.dataset.gone==="1"){f.dataset.gone=2;o.stop();grade(g)}},{r:.5,e:[4]});o.set([x]);o.to([d*W*1.5],[v||d*300]);figs.push(o)};
  figs.push(swipe(f,{on,mouse:1,can:()=>deck.open,done:(d,v,x)=>fly(d>0?3:1,v,x)}))}
-const redraw=()=>{figs.forEach(f=>f.stop());figs=[];cardsView(deck.id);scrollTo({top:0,behavior:"instant"});const n=app.querySelector(".fc,h1");n&&n.focus({preventScroll:true})};
+const redraw=()=>{figs.forEach(f=>f.stop());figs=[];cardsView(deck.id);scrollTo({top:0,behavior:"instant"});const n=app.querySelector(".tap,h1");n&&n.focus({preventScroll:true})};
 /* 1 forgotten, 2 hard, 3 good, 4 easy. A card that is not in review yet comes back in this session */
 function grade(g){const c=deck.q.shift();if(!c)return;const x=deck.pv[g].card,back=x.state!==2;deck.undo={c,cd:CD[c.k],ok:new Set(deck.ok),bad:new Set(deck.bad),q:[c,...deck.q]};
  if(!back)x.due=new Date(before(+x.due));CD[c.k]=pack(x);put(CKEY,CD);stay();
  if(g===1)deck.bad.add(c.k);if(back)deck.q.splice(Math.min(g===1?4:8,deck.q.length),0,c);else deck.ok.add(c.k);
  deck.open=false;deck.pv=null;if(deck.tip){S._tip=1;put(KEY,S);deck.tip=false}redraw();live.textContent=deck.q.length?`بقي ${deck.q.length}`:"أنهيت الجلسة"}
 function undoCard(){const u=deck&&deck.undo;if(!u)return;if(u.cd)CD[u.c.k]=u.cd;else delete CD[u.c.k];put(CKEY,CD);deck.q=u.q;deck.ok=u.ok;deck.bad=u.bad;deck.undo=null;deck.open=true;deck.pv=null;redraw();live.textContent="رجعت البطاقة السابقة"}
-function openCard(){if(deck.open)return;deck.open=true;figs.forEach(f=>f.stop());figs=[];cardsView(deck.id);app.querySelector('[data-k="3"]').focus({preventScroll:true});live.textContent=plain(deck.q[0].v)}
+/* a tap, or the space bar, turns the card over and back */
+function flip(){deck.open=!deck.open;figs.forEach(f=>f.stop());figs=[];cardsView(deck.id);app.querySelector(".tap").focus({preventScroll:true});live.textContent=deck.open?plain(deck.q[0].v):""}
 /* ---------- every fact of the capsule in one list ---------- */
 const openF=new Set([LECS[0].id]);
 function factsView(){
@@ -526,8 +564,8 @@ function searchList(){const h=hits(term),e=app.querySelector("[data-hits]");live
  e.innerHTML=(h.near?`<p class="in near">لا كلمة مطابقة تمامًا. هذه أقرب النتائج:</p>`:"")+seg("kd","نوع النتائج",[[-1,"الكل",`data-kd="-1"`],...KN.map((n,i)=>[i,`${n}<small>${r[i].length}</small>`,`data-kd="${i}"`,!r[i].length])],kindOf)+(kindOf<0?r.map((a,k)=>a.length?`<h2 class="gh">${KN[k]}</h2>${rows(k,a.slice(0,3))}${a.length>3?`<button class="more" data-kd="${k}">كل نتائج ${KN[k]} (${a.length})</button>`:""}`:"").join(""):rows(kindOf,r[kindOf]));
  searchList.sg&&searchList.sg.stop();figs.push(searchList.sg=mountSeg(e.querySelector(".seg")));live.textContent=`${all} نتيجة`}
 function searchView(){app.innerHTML=`<main class="wrap"><div class="ph"><h1>البحث</h1></div><div class="sb" role="search">${FIND}<input type="search" name="q" dir="rtl" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="مثل clubbing أو ضيق التنفس…" aria-label="ابحث في الشرح والأسئلة والبطاقات"><button class="ib" data-clr aria-label="امسح البحث" hidden>${NOI}</button></div><div data-hits></div></main>`;
- const i=app.querySelector("input"),x=app.querySelector("[data-clr]");let tm=0;const run=()=>{x.hidden=!i.value;i.dir=i.value?"auto":"rtl";if(app.contains(i))searchList()};i.value=term;
- i.addEventListener("input",()=>{term=i.value;kindOf=-1;clearTimeout(tm);tm=setTimeout(run,60)});x.addEventListener("click",()=>{i.value=term="";run();i.focus()});run()}
+ const i=app.querySelector("input"),x=app.querySelector("[data-clr]");let tm=0,ts=0;const run=()=>{x.hidden=!i.value;i.dir=i.value?"auto":"rtl";if(app.contains(i))searchList()};i.value=term;
+ i.addEventListener("input",()=>{term=i.value;kindOf=-1;clearTimeout(tm);tm=setTimeout(run,60);clearTimeout(ts);ts=setTimeout(()=>{if(route==="search")sync()},350)});x.addEventListener("click",()=>{i.value=term="";run();sync();i.focus()});run()}
 /* after opening a result, go to the line that has the words */
 function goSeek(){const w=seek.split(" ");seek=null;const a=[...app.querySelectorAll("article li,article p,article tr,article h2,.box,.cc")].filter(x=>!x.closest(".caps")).map(x=>[x,fold(x.textContent)]),e=(a.find(x=>every1(x[1],w))||a.find(x=>x[1].includes(w[0]))||[])[0];if(!e)return;e.scrollIntoView({block:"center",behavior:"instant"});e.classList.add("hit")}
 /* ---------- a copy of the progress: a file to keep or to open on another device ---------- */
@@ -546,7 +584,7 @@ function exportAll(){const t=JSON.stringify({app:"medicine-study",v:1,at:new Dat
  const file=typeof File==="function"?new File([t],name,{type:"application/json"}):null,down=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3);m.textContent="حُفظ الملف في مجلد التنزيلات."};
  if(file&&IOS&&navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({files:[file]}).then(()=>{m.textContent="تم."}).catch(e=>{if(e&&e.name!=="AbortError")down()});else down()}
 
-/* ---------- page motion: the tapped row grows into the page, and the page shrinks back into its row ---------- */
+/* ---------- page motion: the page opens out of the tapped row and closes back into it. Only transform and opacity move ---------- */
 let M=null;const isIn=(a,b)=>b!==a&&(a===""||b.startsWith(a+"/")||(b.startsWith(a.split("/")[0]+"/all")&&a===b.split("/")[0]));
 const esc2=r=>(window.CSS&&CSS.escape?CSS.escape(r):r);
 const box=e=>{const r=e.getBoundingClientRect();return {t:r.top,b:r.bottom,l:r.left,r:r.right}};
@@ -555,43 +593,35 @@ const seen=r=>r&&r.b>0&&r.t<innerHeight;
 function lift(){const y=scrollY,u=document.createElement("div"),c=document.createElement("div");u.className="under";u.inert=true;u.setAttribute("aria-hidden","true");c.style.top=-y+"px";
  u.style.width=document.documentElement.clientWidth+"px";while(app.firstChild)c.appendChild(app.firstChild);u.appendChild(c);const n=c.querySelector(".nav");if(n){n.style.position="relative";n.style.top=y+"px"}document.body.appendChild(u);return u}
 function settle(){if(!M)return;const m=M;M=null;m.sp&&m.sp.stop();clearTimeout(m.tm);m.u.remove();app.removeAttribute("style");app.querySelectorAll("[data-mv]").forEach(e=>{e.style.opacity=e.style.transform="";e.removeAttribute("data-mv")});root.classList.remove("mv")}
-/* parts of a page that fade in while its title travels */
-const fades=(p,h)=>{const out=[];const walk=(e,d)=>{for(const c of e.children){if(h&&c.contains(h)){if(c!==h&&d<5)walk(c,d+1)}else if(!c.matches("script,style"))out.push(c)}};walk(p,0);return out};
+const tabs2=(a,b)=>a!==b&&[a,b].every(x=>DOCK.some(d=>d[0]===x)||x==="cards/list");
+const gone=p=>n1(100*clamp(1-p*3))/100,come=p=>n1(100*clamp((p-.32)/.45))/100;
 function move(from,to,src,draw){
+ /* the places of the bottom bar change at once, as in any app. Elsewhere the old page is gone before the new one shows, so two texts never lie over each other */
+ if(tabs2(from,to)){settle();draw();return}
  const back=M&&M.from===to&&M.to===from?{p:M.sp?M.sp.x[0]:1,v:M.sp?M.sp.v[0]:0}:null;
  const down=isIn(from,to),upw=isIn(to,from);
  if(calm()||!app.firstChild){settle();draw();return}
- const s0=down&&src&&src.isConnected?box(src):null,col0=src?getComputedStyle(src).backgroundColor:"",h30=down&&src&&src.querySelector("h3,h2"),t0=h30?{...box(h30),f:parseFloat(getComputedStyle(h30).fontSize),x:h30.textContent}:null;
- const oh=app.querySelector("h1"),oh1=upw&&oh?{...box(oh),f:parseFloat(getComputedStyle(oh).fontSize),x:oh.textContent}:null;
- const keepStyle=back?{p:back.p,v:back.v}:null;settle();
+ const s0=down&&src&&src.isConnected?box(src):null;settle();
  const u=lift();try{draw()}catch(e){u.remove();throw e}
  const W=root.clientWidth,H=innerHeight,m=M={from,to,u};root.classList.add("mv");
- const end=()=>{if(M===m)settle()};m.tm=setTimeout(end,1500);
+ const end=()=>{if(M===m)settle()},mid=r=>[(r.l+r.r)/2,clamp((r.t+r.b)/2,0,H)];m.tm=setTimeout(end,1500);
  if(down&&s0&&seen(s0)){
-  /* grow */
-  app.style.zIndex=2;u.style.zIndex=1;const h=app.querySelector("h1"),tw=t0&&h&&h.textContent===t0.x&&seen(t0)?{...box(h),f:parseFloat(getComputedStyle(h).fontSize)}:null,F=fades(app,tw?h:null);F.concat(tw?h:[]).forEach(e=>e.setAttribute("data-mv",""));
-  const A=app.offsetHeight,uc=u.firstChild,mn=app.querySelector("main"),Y=tw?t0.t-tw.t:(s0.t-64)*.3;mn.setAttribute("data-mv","");if(tw)h.style.transformOrigin="100% 0";
-  m.sp=spring([0],([p])=>{const q=clamp(p),o=clamp((q-.25)/.6),t=lerp(s0.t,0,q),b=lerp(s0.b,H,q);
-   app.style.clipPath=`inset(${n1(Math.max(0,t))}px ${n1(lerp(W-s0.r,0,q))}px ${n1(Math.max(0,A-b))}px ${n1(lerp(s0.l,0,q))}px round ${n1(lerp(22,q>.98?0:30,q))}px)`;
-   app.style.background=`color-mix(in srgb,${col0} ${n1(100*(1-clamp(q*1.5)))}%,var(--bg))`;F.forEach(e=>e.style.opacity=o);uc.style.opacity=n1(100*(1-.45*q))/100;mn.style.transform=`translateY(${n1(Y*(1-p))}px)`;
-   if(tw){const k=lerp(t0.f/tw.f,1,p);h.style.transform=`translateX(${n1((t0.r-tw.r)*(1-p))}px) scale(${Math.round(k*1000)/1000})`}},{r:.5,e:[.0015],end});
-  m.sp.set([0]);m.sp.to([1]);
- }else if(upw&&(()=>{let t=app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *):not(.next)`)||app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *)`);if(!t)return false;let r=box(t);if(r.b<70||r.t>H-20){t.scrollIntoView({block:"center"});r=box(t)}m.t=t;m.r=r;return seen(r)})()){
-  /* shrink */
-  u.style.zIndex=2;app.style.zIndex=1;const r=m.r,t=m.t,uc=u.firstChild,h=uc.querySelector("h1"),th=t.querySelector("h3,h2"),same=oh1&&th&&th.textContent===oh1.x&&seen(oh1),tb=same?{...box(th),f:parseFloat(getComputedStyle(th).fontSize)}:null,F=fades(uc,same?h:null),col=getComputedStyle(t).backgroundColor,mn=uc.querySelector("main"),Y=same?tb.t-oh1.t:(r.t-64)*.3;if(same)h.style.transformOrigin="100% 0";
-  F.forEach(e=>e.style.transition="none");
-  m.sp=spring([1],([p])=>{const q=clamp(p);
-   u.style.clipPath=`inset(${n1(lerp(r.t,0,q))}px ${n1(lerp(W-r.r,0,q))}px ${n1(lerp(H-r.b,0,q))}px ${n1(lerp(r.l,0,q))}px round ${n1(lerp(22,30,q))}px)`;
-   u.style.background=`color-mix(in srgb,${col} ${n1(100*(1-clamp(q*1.5)))}%,var(--bg))`;F.forEach(e=>e.style.opacity=clamp((q-.3)/.55));u.style.opacity=clamp(q/.1);mn.style.transform=`translateY(${n1(Y*(1-p))}px)`;
-   if(same){const k=lerp(tb.f/oh1.f,1,p);h.style.transform=`translateX(${n1((tb.r-oh1.r)*(1-p))}px) scale(${Math.round(k*1000)/1000})`}},{r:.46,e:[.0015],end});
-  m.sp.set([keepStyle?clamp(keepStyle.p):1]);m.sp.to([0],keepStyle?[keepStyle.v]:null);
+  /* open: the new page grows from the row, over the old one */
+  app.style.zIndex=2;u.style.zIndex=1;const [x,y]=mid(s0),uc=u.firstChild;app.style.transformOrigin=`${n1(x)}px ${n1(y+scrollY)}px`;
+  m.sp=spring([0],([p])=>{app.style.opacity=come(p);app.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;uc.style.opacity=gone(p)},{r:.42,e:[.0015],end});
+  m.sp.set([back?clamp(back.p):0]);m.sp.to([1],back?[back.v]:null);
+ }else if(upw&&(()=>{let t=app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *):not(.next)`)||app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *)`);if(!t)return false;let r=box(t);if(r.b<70||r.t>H-20){t.scrollIntoView({block:"center"});r=box(t)}m.r=r;return seen(r)})()){
+  /* close: the old page shrinks into its row */
+  u.style.zIndex=2;app.style.zIndex=1;const [x,y]=mid(m.r);u.style.transformOrigin=`${n1(x)}px ${n1(y)}px`;
+  u.style.background="none";m.sp=spring([1],([p])=>{u.style.opacity=gone(1-p);u.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;app.style.opacity=come(1-p)},{r:.38,e:[.0015],end});
+  m.sp.set([back?clamp(back.p):1]);m.sp.to([0],back?[back.v]:null);
  }else{
   /* beside each other: next goes left, previous comes from the right */
-  const dir=to.endsWith("<")||order2(to)<order2(from)?1:-1,x0=swX,v0=swV,go0=x0?-dir*W*.7:-30*dir,in0=x0?dir*W*.45:44*dir;swX=swV=0;const F=[...app.children].filter(e=>!e.matches(".nav,.qbar"));F.forEach(e=>e.setAttribute("data-mv",""));u.style.zIndex=2;app.style.zIndex=1;const un=[...u.firstChild.children].filter(e=>!e.matches(".nav,.qbar"));u.style.background="none";u.querySelectorAll(".nav,.qbar").forEach(e=>e.style.visibility="hidden");
-  m.sp=spring([0],([p])=>{const q=clamp(p);F.forEach(e=>{e.style.opacity=clamp((q-.15)/.7);e.style.transform=`translateX(${n1(in0*(1-p))}px)`});un.forEach(e=>{e.style.opacity=clamp(1-q*(x0?1.5:2.4));e.style.transform=`translateX(${n1(x0+go0*p)}px)`})},{r:x0?.46:.42,e:[.002],end});
+  const dir=to.endsWith("<")||backing||order2(to)<order2(from)?1:-1,x0=swX,v0=swV,go0=x0?-dir*W*.7:-30*dir,in0=x0?dir*W*.45:44*dir;swX=swV=0;const F=[...app.children].filter(e=>!e.matches(".nav,.qbar"));F.forEach(e=>e.setAttribute("data-mv",""));u.style.zIndex=2;app.style.zIndex=1;const un=[...u.firstChild.children].filter(e=>!e.matches(".nav,.qbar"));u.style.background="none";u.querySelectorAll(".nav,.qbar").forEach(e=>e.style.visibility="hidden");
+  m.sp=spring([0],([p])=>{const q=clamp(p);F.forEach(e=>{e.style.opacity=come(q);e.style.transform=`translateX(${n1(in0*(1-p))}px)`});un.forEach(e=>{e.style.opacity=gone(q);e.style.transform=`translateX(${n1(x0+go0*p)}px)`})},{r:x0?.46:.42,e:[.002],end});
   m.sp.set([0]);m.sp.to([1],x0?[clamp(Math.abs(v0)/(W*.7),0,7)]:null)}
 }
-const order2=r=>{const [a,b,c]=r.split("/"),i=a==="cards"?95:a==="exam"?96:a==="saved"?97:a==="search"?98:a==="facts"||a==="backup"?99:LECS.findIndex(x=>x.id===a);return i*1000+(b?(b==="all"?500:b==="x"?490:b==="sum"?480:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
+const order2=r=>{const [a,b,c]=r.split("/"),i=a==="cards"?95:a==="exam"?96:a==="saved"?97:a==="search"?98:a==="weak"?96.5:a==="facts"||a==="backup"?99:LECS.findIndex(x=>x.id===a);return i*1000+(b?(b==="all"?500:b==="x"?490:b==="sum"?480:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
 
 /* ---------- visits: a free counter service gets "one more visit" and "still here", nothing about answers or progress ----------
    Each open, visible page adds 1 to "beat" every 30 s, so what "beat" grew by in the last 30 s is the number of people here now.
@@ -637,9 +667,16 @@ async function liveOn(){if(!LNS)return;own=ls(OWN)==="1"||(ls(OWN)==null&&(ls(OW
  tick()}
 /* ---------- routing: #m04, #m04-p2, #m04-p2-quiz, #m04-all-quiz, #m04-sum, #exam, #exam-60a-quiz, #cards-m04, #cards-due, #saved, #search, #facts, #backup ---------- */
 const toHash=r=>r?"#"+r.replace(/\//g,"-"):"";
-const parse=h=>{h=h.replace(/^#/,"");if(/^(saved|search|cards|facts|backup)$/.test(h))return h;let m=h.match(/^cards-(due|go|list|[my]\d\d)$/);if(m)return /^[dgl]/.test(m[1])||lec(m[1])?"cards/"+m[1]:"cards";
- m=h.match(/^exam(?:-([63]0[amy]|mini|review|one|saved)-quiz)?$/);if(m)return m[1]?"exam/"+m[1]+"/quiz":"exam";m=h.match(/^([my]\d\d)(?:-(p\d+|all|x|sum))?(?:-(quiz))?$/);if(!m||!lec(m[1]))return "";
+const parse=h=>{h=h.replace(/^#/,"").split("?")[0];if(/^(saved|search|cards|facts|backup|weak)$/.test(h))return h;let m=h.match(/^cards-(due|go|list|weak|[my]\d\d)$/);if(m)return /^[dglw]/.test(m[1])||lec(m[1])?"cards/"+m[1]:"cards";
+ m=h.match(/^exam(?:-([63]0[amy]|mini|review|one|saved|weak)-quiz)?$/);if(m)return m[1]?"exam/"+m[1]+"/quiz":"exam";m=h.match(/^([my]\d\d)(?:-(p\d+|all|x|sum))?(?:-(quiz))?$/);if(!m||!lec(m[1]))return "";
  const l=lec(m[1]);if(!m[2])return m[1];if(m[2]==="sum")return m[1]+"/sum";if(m[2]==="all"||m[2]==="x")return m[3]?m[1]+"/"+m[2]+"/quiz":m[1];return l.parts.some(p=>p.id===m[2])?m[1]+"/"+m[2]+(m[3]?"/quiz":""):m[1]};
+/* the address also keeps the view inside a page: the words of the search, the kind of results, the open group of lectures, the subject of the exam */
+const look=()=>{const o=new URLSearchParams();if(route==="search"){if(term.trim())o.set("q",term.trim());if(kindOf>=0)o.set("k",kindOf)}else if(route===""&&S._sub)o.set("g",S._sub);else if(route==="exam"&&S._sc)o.set("c",S._sc);else if(route==="weak"&&wkOf!=="a")o.set("k",wkOf);const t=o.toString();return t?"?"+t:""};
+const tail=()=>{const h=location.hash,i=h.indexOf("?");return new URLSearchParams(i<0?"":h.slice(i+1))};
+const readLook=()=>{const r=parse(location.hash),o=tail(),k=o.get("k"),g=o.get("g"),c=o.get("c");if(r==="search"){term=o.get("q")||"";kindOf=/^[012]$/.test(k||"")?+k:-1}else if(r==="weak")wkOf=/^[qc]$/.test(k||"")?k:"a";else if(r===""&&SECS.some(x=>x[0]===g))S._sub=g;else if(r==="exam"&&SCOPE.some(x=>x[0]===c))S._sc=c};
+const addr=()=>{const h=toHash(route),t=look();return h||t?(h||"#")+t:location.pathname+location.search};
+const note2=o=>{try{history.replaceState({...history.state,...o},"",pend||/^#v-/.test(location.hash)?undefined:addr())}catch(e){}};
+const sync=()=>{if(!pend&&addr()!==(location.hash||location.pathname+location.search))note2({})};
 function show(){view();app.querySelectorAll(".seg").forEach(e=>{if(!e.closest("[data-hits]"))figs.push(mountSeg(e))});paintDock()}
 function view(){
  figs.forEach(f=>f.stop());figs=[];
@@ -648,12 +685,12 @@ function view(){
   if(!(valid(Q)&&Q.l===a&&Q.p===pid)){const q=QS[qkey(a,pid)];if(valid(q))Q=q;else{Q=null;newQuiz(a,pid)}}
   if(!Q){route=a==="exam"&&UPTO[b]!=null?UPTO[b]:"exam";try{history.replaceState(history.state,"",toHash(route))}catch(e){}view()}else Q.done?result():quizView();return}
  Q=null;
- if(a==="exam")examView();else if(a==="saved")savedView();else if(a==="search")searchView();else if(a==="cards")cardsView(b);else if(a==="facts")factsView();else if(a==="backup")backupView();
+ if(a==="exam")examView();else if(a==="saved")savedView();else if(a==="weak")weakView();else if(a==="search")searchView();else if(a==="cards")cardsView(b);else if(a==="facts")factsView();else if(a==="backup")backupView();
  else if(!l)home();else if(b==="sum")sumView(l);else{const p=b&&l.parts.find(x=>x.id===b);p?partView(l,p):lecView(l)}}
 const title1=()=>{const h=app.querySelector("h1");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
-const paint=y=>{show();scrollTo({top:y||0,behavior:"instant"});if(seek)goSeek();readBar();title1()};
+const paint=y=>{show();scrollTo({top:y||0,behavior:"instant"});if(seek)goSeek();readBar();title1();sync()};
 /* "رجوع" steps the browser history back instead of piling up entries. The page changes at once; one step back may be pending, and taps made meanwhile wait for it */
-let pend=null;const popped=()=>{const q=pend.q;clearTimeout(pend.t);pend=null;q&&q()};
+let pend=null;const popped=()=>{const q=pend.q;clearTimeout(pend.t);pend=null;q?q():sync()};
 function go(r,fresh,src){
  if(pend){pend.q=()=>go(r,fresh,src);return}
  const [a,b,c]=r.split("/"),old=route;
@@ -661,22 +698,27 @@ function go(r,fresh,src){
  jump(r,old,src)}
 /* the two tabs of the cards page */
 const twin=(a,b)=>[a,b].every(x=>x==="cards"||x==="cards/list");
+/* "رجوع" goes back to the page the reader came from: the same words, tab and place. Inside one lecture it goes up a level */
+let backing=false,at0=0;
+function goBack(up,src){const p=(history.state||{}).prev;if(pend||p==null||p===route||p.split("/")[0]===route.split("/")[0])return go(up,false,src);backing=true;try{jump(p,route,src)}finally{backing=false}}
 function jump(r,old,src){
- pos[old]=scrollY;const y=isIn(r,old)?pos[r]||0:0;
+ pos[old]=scrollY;note2({y:scrollY});const y=backing||isIn(r,old)?pos[r]||0:0;
  const hs=history.state;
- if(old!==r&&isIn(r,old)&&hs&&hs.prev===r&&history.length<50){pend={t:setTimeout(()=>{try{history.replaceState(null,"",toHash(route)||location.pathname+location.search)}catch(e){}popped()},500)};history.back()}
- else if(old!==r)try{history.pushState({prev:old},"",toHash(r)||location.pathname+location.search)}catch(e){try{location.hash=toHash(r)}catch(_){}}
+ if(old!==r&&(backing||isIn(r,old))&&hs&&hs.prev===r&&history.length<50){pend={t:setTimeout(()=>{try{history.replaceState(null,"",toHash(route)||location.pathname+location.search)}catch(e){}popped()},500)};history.back();at0--}
+ else if(old!==r)try{history.pushState({prev:old,n:++at0},"",toHash(r)||location.pathname+location.search)}catch(e){try{location.hash=toHash(r)}catch(_){}}
  route=r;if(old!==r&&deck&&!deck.q.length)deck=null;old===r||twin(old,r)?(settle(),paint(y)):move(old,r,src,()=>paint(y))}
-const arrive=e=>{const r=parse(location.hash);if(pend&&r===route)return popped();if(r===route)return;const old=route;pos[old]=scrollY;route=r;const d=()=>paint(pos[r]);if(old!==r&&deck&&!deck.q.length)deck=null;if(e&&e.hasUAVisualTransition||twin(old,r)){settle();d()}else move(old,r,app.querySelector(`[data-b="${esc2(r)}"]:not(.toc *)`),d)};
+const arrive=e=>{const r=parse(location.hash);if(pend&&r===route)return popped();if(r===route){if(r==="search"&&tail().toString()!==look().slice(1)){readLook();paint(0)}return}
+ if(pk.open)pk.close();const old=route,hs=history.state||{},n=hs.n||0;pos[old]=scrollY;readLook();route=r;const d=()=>paint(pos[r]??hs.y);if(deck&&!deck.q.length)deck=null;backing=n<at0;at0=n;
+ try{if(e&&e.hasUAVisualTransition||twin(old,r)){settle();d()}else move(old,r,app.querySelector(`[data-b="${esc2(r)}"]:not(.toc *)`),d)}finally{backing=false}};
 addEventListener("popstate",arrive);addEventListener("hashchange",()=>arrive());
 try{history.scrollRestoration="manual"}catch(e){}
 const again=(r,t)=>r===route?move(route+"/x",r,null,()=>paint(0)):go(r,true,t);
 const bare=i=>x=>[x[0],x[1],0,x[3]||i];
 app.addEventListener("click",e=>{
- const t=e.target.closest("[data-b],[data-o],[data-n],[data-p],[data-g],[data-end],[data-m],[data-mini],[data-new],[data-w],[data-h],[data-f],[data-un],[data-rv],[data-th],[data-open],[data-undo],[data-nf],[data-sub],[data-k],[data-deck],[data-q],[data-sc],[data-kd],[data-one],[data-exp],[data-wipe],.hide mark:not(.on)");if(!t||!app.contains(t))return;const d=t.dataset;
- if(d.b!=null){if(t.tagName==="A"){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault()}if(d.seek)seek=d.seek;go(d.b,false,t)}
+ const t=e.target.closest("[data-b],[data-o],[data-n],[data-p],[data-g],[data-end],[data-m],[data-mini],[data-new],[data-w],[data-h],[data-f],[data-un],[data-rv],[data-th],[data-open],[data-undo],[data-cite],[data-wk],[data-nf],[data-sub],[data-k],[data-deck],[data-q],[data-sc],[data-kd],[data-one],[data-exp],[data-wipe],.hide mark:not(.on)");if(!t||!app.contains(t))return;const d=t.dataset;
+ if(d.b!=null){if(t.tagName==="A"){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault()}if(d.seek)seek=d.seek;t.classList.contains("back")?goBack(d.b,t):go(d.b,false,t)}
  else if("nf" in d)home.fact();
- else if(d.sub){S._sub=d.sub;put(KEY,S);app.querySelectorAll("[data-of]").forEach(x=>{x.hidden=x.dataset.of!==d.sub;x.classList.toggle("fresh2",!x.hidden)})}
+ else if(d.sub){S._sub=d.sub;put(KEY,S);app.querySelectorAll("[data-of]").forEach(x=>{x.hidden=x.dataset.of!==d.sub});sync()}
  else if(d.o!=null)answer(+d.o);
  else if("n" in d)advance();
  else if(d.new){const [a,b]=d.new.split("/");newQuiz(a,b==="all"?null:b);again(a+"/"+b+"/quiz",t)}
@@ -684,18 +726,20 @@ app.addEventListener("click",e=>{
  else if(d.p)step(Q.i+ +d.p,+d.p<0);
  else if(d.g)step(+d.g,+d.g<Q.i);
  else if("end" in d)handIn(t);
- else if(d.m){const [k,v]=d.m.split(":");S["_"+k]=+v;put(KEY,S);const x=app.querySelector(".tm");if(x&&k==="me")x.hidden=!+v}
+ else if(d.m){const [k,v]=d.m.split(":");S["_"+k]=+v;put(KEY,S);if(k!=="t"){app.querySelector(".tm").hidden=!+v;app.querySelector("[data-md]").textContent=MODE[+v]}}
  else if("w" in d){const w=Q.items.filter((_,i)=>!right(Q,i)).map(bare(Q.l));make(Q.l,Q.p,mix(w),0,1);move(route+"/x",route,null,()=>paint(0))}
  else if("h" in d){hideMarks=!hideMarks;setHide()}
  else if("f" in d)star(t);
  else if(d.un){const k=d.un,was=FL[k],again1=()=>{put(FKEY,FL);if(route==="saved"){const y=scrollY;show();scrollTo({top:y,behavior:"instant"})}};delete FL[k];again1();toast("أزيل السؤال من المحفوظة.",()=>{FL[k]=was;again1()})}
- else if(d.rv){app.querySelector(".miss").innerHTML=Q.items.map((_,i)=>i).filter(i=>+d.rv||!right(Q,i)).map(revLi).join("")}
+ else if(d.rv){Q.rv=+d.rv;keep();app.querySelector(".miss").innerHTML=Q.items.map((_,i)=>i).filter(i=>+d.rv||!right(Q,i)).map(revLi).join("")}
  else if("th" in d){const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;S._th=root.dataset.theme=dark?"light":"dark";put(KEY,S);barColor()}
- else if("open" in d)openCard();
+ else if("open" in d)flip();
+ else if(d.cite)peek(d.cite,d.s);
+ else if(d.wk){wkOf=d.wk;const y=scrollY;show();scrollTo({top:y,behavior:"instant"});sync();app.querySelector(`[data-wk="${d.wk}"]`).focus({preventScroll:true})}
  else if("undo" in d)undoCard();
  else if(d.k!=null)cardsView.fly(+d.k);
- else if(d.sc){S._sc=d.sc;put(KEY,S);const y=scrollY;show();scrollTo({top:y,behavior:"instant"});app.querySelector(`[data-sc="${d.sc}"]`).focus({preventScroll:true})}
- else if(d.kd!=null){kindOf=+d.kd;searchList();if(t.matches(".more"))scrollTo({top:0,behavior:"instant"})}
+ else if(d.sc){S._sc=d.sc;put(KEY,S);const y=scrollY;show();scrollTo({top:y,behavior:"instant"});app.querySelector(`[data-sc="${d.sc}"]`).focus({preventScroll:true});sync()}
+ else if(d.kd!=null){kindOf=+d.kd;searchList();sync();if(t.matches(".more"))scrollTo({top:0,behavior:"instant"})}
  else if(d.one){const [a,b,i]=d.one.split("/");make("exam","one",[[b,+i,0,a]],0);go("exam/one/quiz",true,t)}
  else if("exp" in d)exportAll();
  else if("wipe" in d){if(!d.sure){d.sure=1;t.textContent="اضغط مرة أخرى لمسح كل شيء"}else{KEYS.forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});reloadAll();go("",false,t)}}
@@ -704,22 +748,20 @@ app.addEventListener("click",e=>{
  else if(t.matches("mark"))reveal(t)});
 dock.addEventListener("click",e=>{const t=e.target.closest("a");if(!t||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();pos[t.dataset.b]=0;go(t.dataset.b,false,null)});
 document.querySelector(".skip").addEventListener("click",()=>{const m=app.querySelector("main");m.tabIndex=-1;m.focus()});
-const barColor=()=>{const d=S._th?S._th==="dark":matchMedia("(prefers-color-scheme:dark)").matches;document.querySelectorAll("meta[name=theme-color]").forEach(m=>{m.content=d?"#0d1417":"#f4f6f7";m.removeAttribute("media")})};if(S._th)barColor();
+const barColor=()=>{const d=S._th?S._th==="dark":matchMedia("(prefers-color-scheme:dark)").matches;document.querySelectorAll("meta[name=theme-color]").forEach(m=>{m.content=d?"#0f172a":"#f4f6f7";m.removeAttribute("media")})};if(S._th)barColor();
 let wasWide=innerWidth>=700;addEventListener("resize",()=>{const w=innerWidth>=700;if(w!==wasWide){wasWide=w;if(route===""){settle();const y=scrollY;show();scrollTo({top:y,behavior:"instant"})}}});
 addEventListener("keydown",e=>{
  if(e.target.matches&&e.target.matches(".hide mark:not(.on)")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();return reveal(e.target)}
- if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches("input"))return;
- if(/^cards\/(?!list)/.test(route)&&deck&&(deck.q[0]||deck.undo)){if(e.key===" "&&!deck.open&&!e.target.closest("a,button:not([data-open])")){e.preventDefault();openCard()}else if(deck.open&&/^[1-4]$/.test(e.key))cardsView.fly(+e.key);else if(e.code==="KeyZ")undoCard();return}
+ if(pk.open||e.ctrlKey||e.metaKey||e.altKey||e.target.matches("input"))return;
+ if(/^cards\/(?!list)/.test(route)&&deck&&(deck.q[0]||deck.undo)){if(e.repeat)return;if(e.key===" "&&deck.q[0]&&!e.target.closest("a,button")){e.preventDefault();flip()}else if(deck.open&&/^[1-4]$/.test(e.key))cardsView.fly(+e.key);else if(deck.open&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();cardsView.fly(e.key==="ArrowRight"?3:1)}else if(e.code==="KeyZ")undoCard();return}
  if(!Q||Q.done||!route.endsWith("/quiz"))return;
  if(e.key==="ArrowRight")return step(Q.i-1,true);if(e.key==="ArrowLeft")return Q.m?step(Q.i+1):Q.picks[Q.i]!=null&&advance();
  const k=e.key.toLowerCase(),j=k.length===1?"abcde".indexOf(k):-1,o=Q.items[Q.i][2];if(j>=0&&j<o.length)answer(o[j])});
-addEventListener("pagehide",()=>{if(Q&&!Q.done)keep()});
-/* a page left open since an older version loads the new one when it is opened again: from the home page only, and once for each version */
-const stamps=s=>(s.match(/\?v=[0-9a-f]+/g)||[]).join(""),HERE=stamps([...document.querySelectorAll("link[href*='?v='],script[src*='?v=']")].map(e=>e.getAttribute("href")||e.getAttribute("src")).join(" "));let newAt=Date.now(),newV="";
-const renew=()=>{if(!newV||route!=="")return;try{if(sessionStorage.getItem("medStudy.new")===newV)return;sessionStorage.setItem("medStudy.new",newV)}catch(e){return}location.reload()};
-const askNew=()=>{if(document.hidden||!HERE||Date.now()-newAt<6e4)return;newAt=Date.now();fetch(location.pathname,{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{const v=stamps(t);if(v&&v!==HERE){newV=v;renew()}}).catch(()=>{})};
-document.addEventListener("visibilitychange",askNew);addEventListener("pageshow",e=>{if(e.persisted)askNew()});
+addEventListener("pagehide",()=>{if(Q&&!Q.done)keep();note2({y:scrollY})});
+/* the offline worker fetches a new version as a whole. An open page keeps working and loads it at the next visit of the home page */
+let newV=false;const renew=()=>{if(newV&&route===""){newV=false;location.reload()}};
 /* the bold letters are fetched at once: arriving late, they left some columns too narrow in Safari */
 if(document.fonts)for(const w of [600,700])document.fonts.load(w+' 16px "IBM Plex Sans","IBM Plex Sans Arabic"',"aع").catch(()=>{});
-route=parse(location.hash);show();liveOn();
-if("serviceWorker" in navigator&&location.protocol==="https:"&&location.hostname.endsWith("github.io"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+readLook();route=parse(location.hash);at0=(history.state||{}).n||0;show();if((history.state||{}).y)scrollTo({top:history.state.y,behavior:"instant"});liveOn();
+if("serviceWorker" in navigator&&location.protocol==="https:"&&location.hostname.endsWith("github.io")){const sw=navigator.serviceWorker,had=!!sw.controller;let chk=Date.now();if(had)sw.addEventListener("controllerchange",()=>{newV=true;if(document.hidden)renew()});
+ sw.register("sw.js").then(g=>document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-chk>6e4){chk=Date.now();g.update().catch(()=>{})}})).catch(()=>{})}

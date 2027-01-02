@@ -154,9 +154,6 @@ css = re.sub(r'light-dark\(([^(),]+),([^(),]+)\)', lambda m: f'var(--c{pairs.set
 if 'light-dark' in css: sys.exit('light-dark() with a value the build cannot read')
 val = lambda i: ';'.join(f'--c{n}:{k[i]}' for k, n in pairs.items())
 (ROOT / 'css' / 'app.css').write_text('/* made by tools/build.py from src/app.css: change that file */\n' + f':root{{{val(0)}}}\n@media(prefers-color-scheme:dark){{:root:not([data-theme=light]){{{val(1)}}}}}\n:root[data-theme=dark]{{{val(1)}}}\n' + css, 'utf8')
-# the offline copy holds every lecture
-sw = ROOT / 'sw.js'
-sw.write_text(re.sub(r'ids\("([my])",\d+\)', lambda m: f'ids("{m[1]}",{sum(l["id"][0] == m[1] for l in lecs)})', sw.read_text('utf8')), 'utf8')
 # each css/js address carries a mark of its content, so a phone never keeps an old copy after an update
 page = ROOT / 'index.html'
 if page.exists():
@@ -164,3 +161,9 @@ if page.exists():
     h = re.sub(r'<!--data-->.*?<!--/data-->', lambda m: '<!--data-->' + ''.join(f'<script defer src="data/{l["id"]}.js"></script>' for l in lecs) + '<!--/data-->', h, flags=re.S)
     mark = lambda m: f'{m[1]}?v={hashlib.sha256((ROOT / m[1]).read_bytes()).hexdigest()[:8]}"'
     page.write_text(re.sub(r'((?:css|js|data)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', mark, h), 'utf8')
+# the offline copy: every file with its mark, and one version for all of them
+h = page.read_text('utf8')
+files = re.findall(r'"((?:css|js|data)/[^"]+\?v=\w+)"', h) + ['manifest.webmanifest', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png'] + sorted(f'fonts/{f.name}' for f in (ROOT / 'fonts').glob('*.woff2'))
+ver = hashlib.sha256(h.encode() + b''.join((ROOT / f.split('?')[0]).read_bytes() for f in files)).hexdigest()[:10]
+sw = ROOT / 'sw.js'
+sw.write_text(re.sub(r'const VER="\w*",FILES=\[.*?\];', lambda m: f'const VER="{ver}",FILES={js(files)};', sw.read_text('utf8')), 'utf8')

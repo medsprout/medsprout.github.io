@@ -1,5 +1,10 @@
 @ m06 | Patient with Chest Problems | ضيق التنفس والسعال ونفث الدم وألم الصدر | pulm
 > 4 أجزاء: كيف يحدث الـ dyspnoea وكيف نقيسه، ثم أمراضه، ثم الـ cough، ثم الـ haemoptysis والـ chest pain.
+$ off ; 10, 26, 42
+$ see ; 29-30
+$ heads ; 31
+$ und ; 32-38
+$ past ; 52-57
 # p1 | Dyspnoea: المعنى والآلية والـ MRC scale | 2-7, 21
 ~ Dyspnoea has ==no defined receptors== {3}
 ~ Dyspnoea has ==no localised area== in the brain {3}
@@ -12,7 +17,8 @@
 | الآلية | أمثلة
 | تحفيز ==intrapulmonary sensory nerves== | Pneumothorax, interstitial inflammation, pulmonary embolus
 | زيادة ==mechanical load== على العضلات | Airflow obstruction, pulmonary fibrosis
-| تحفيز الـ ==chemoreceptors== | Hypoxia, hypercapnia, acidosis
+| تحفيز الـ ==chemoreceptors== | Hypoxia, hypercapnia (زيادة CO2), acidosis
+الـ chemoreceptors نوعان: ==peripheral== و==central==.
 ## وكيف يحدث في الـ heart failure؟ {6}
 - ==Pulmonary congestion== يقلل الـ lung compliance وقد يسد الـ small airways.
 - ==Reduced cardiac output== يقلل الـ oxygen في العضلات أثناء الجهد ← lactic acidaemia ← تحفيز التنفس عبر الـ central chemoreceptors.
@@ -77,53 +83,59 @@ N الـ MRC grade لمن يضيق تنفسه عند اللبس ; Grade 5 ; 21
 N الـ MRC grade لمن يضيق تنفسه عند صعود تلة ; Grade 2 ; 21
 N كم receptor محددًا للـ dyspnoea؟ ; None (no defined receptors) ; 3
 # p2 | أمراض تسبب الـ dyspnoea | 8-20
-~ ST elevation + raised troponin = ==STEMI== {10}
-~ Raised markers without ST elevation = ==NSTEMI== {10}
+~ ACS can present with ==dyspnoea alone== {8}
+~ Asthma affects about ==5-8%== of the population {15}
 ~ Asthma is the top cause of dyspnoea in the ==ER== {15}
 ~ Heart failure: ==25-50%== die within 5 years {11}
 ~ ==COPD== is a risk factor for pneumothorax {14}
-## Acute coronary syndrome {8-10}
-أعراض بسبب ==acute myocardial ischaemia==. يأتي غالبًا مع retrosternal chest discomfort، وقد يأتي بـ dyspnoea ==وحدها==.
+## Acute coronary syndrome {8-9}
+أعراض بسبب ==acute myocardial ischaemia==. يأتي غالبًا مع retrosternal chest discomfort، وقد يأتي بـ ==dyspnoea وحدها==.
+- ==3 أنواع==: unstable angina (UA), NSTEMI, STEMI. إذا حدث myocardial injury صار اسمه ==myocardial infarction==.
+- ==Risk factors==: old age, smoking, hypertension, hyperlipidaemia, diabetes.
+- ==التشخيص==: ECG مع cardiac enzymes، وعليهما يعتمد العلاج أيضًا.
+- ==العلاج==: تقليل حاجة القلب إلى الـ oxygen وزيادة تدفق الدم.
+%off 10 | تشخيص أنواع الـ ACS
 | النوع | ECG | Troponin / CK-MB
 | ==STEMI== | ST elevation | مرتفع
 | ==NSTEMI== | ST depression or T inversion | مرتفع
 | ==Unstable angina== | Nonspecific changes | ==طبيعي==
-- ==Risk factors==: old age, smoking, hypertension, hyperlipidaemia, diabetes.
-- ==العلاج==: تقليل حاجة القلب إلى الـ oxygen وزيادة تدفق الدم.
+%end
 ## Congestive cardiac failure {11-12}
 - ==LVF + RVF معًا==. الـ cardiac output لا يكفي حاجة الجسم.
-- الأعراض: exertional dyspnoea, ==orthopnoea, PND==.
+- الأعراض: exertional dyspnoea، و==orthopnoea== (يختنق عندما يستلقي)، و==PND== (يستيقظ في الليل مختنقًا).
 - ==25–50%== من المرضى يموتون خلال 5 years من التشخيص.
+- العلاج: تقليل الـ lung congestion.
 - ما يسبب acute decompensation: ملح كثير، ترك الدواء، ischaemia, dysrhythmia, renal failure, PE, hypertension, infection.
 ## COPD أم asthma؟ {13-15}
 ^ COPD ; little or no reversibility ; bad ; Emphysema or chronic bronchitis. ==Chronic productive cough== مع dyspnoea مزمن. الـ exacerbation: ==anticholinergics + beta2-agonists + steroids==، وربما positive pressure ventilation.
-^ Asthma ; reversible obstruction ; ok ; نوبات dyspnoea وwheeze وchest tightness مع ==non-productive cough==. أكثر سبب لـ dyspnoea في الـ ER. العلاج: ==short-acting bronchodilators + steroid==.
+^ Asthma ; reversible obstruction ; ok ; نوبات dyspnoea وwheeze وchest tightness مع ==non-productive cough==. أكثر سبب لـ dyspnoea في الـ ER، ويصيب ==5–8%== من الناس. العلاج: ==short-acting bronchodilators + steroid==.
+- الـ COPD ==يزيد خطر الـ pneumothorax==: في الـ emphysema تتكون bullae، وإذا تمزقت دخل الهواء إلى الـ pleural space.
 ## Pneumothorax وPneumonia وPE {16-18}
 | المرض | القصة | العلامة أو الفحص
-| ==Pneumothorax== | Pleuritic pain مفاجئ، وdyspnoea ==لا يتحسن بالـ oxygen== | ==Absent breath sounds== في جهة واحدة، JVD, tracheal deviation
-| ==Pneumonia== | Fever, productive cough, pleuritic pain | ==Inspiratory crackles==، وchest X-ray
-| ==Pulmonary embolism== | Dyspnoea ==مفاجئ== بعد DVT أو surgery أو cancer | العلاج: ==anticoagulants==
+| ==Pneumothorax== | هواء في الـ pleural space. Pleuritic pain مفاجئ، وdyspnoea ==لا يتحسن بالـ oxygen== | ==Absent breath sounds== في جهة واحدة، JVD, tracheal deviation
+| ==Pneumonia== | Fever, productive cough, pleuritic pain | ==Inspiratory crackles==. الـ chest X-ray يفرقها عن الـ CHF. العلاج: ==antibiotics==
+| ==Pulmonary embolism== | Dyspnoea ==مفاجئ== مع pleuritic pain وhaemoptysis وfever، بعد DVT أو surgery أو cancer | العلاج: ==anticoagulants==
 ! كل dyspnoea مفاجئ: فكّر في ==pulmonary embolism== لأن خطر الموت فيه عالٍ.
 ## أسباب أخرى {19-20}
-- ==Anaemia==: خصوصًا مع menstruation غزيرة. قد يرافقها headache وblurred vision.
+- ==Anaemia==: خصوصًا مع menstruation غزيرة. قد يرافقها headache وblurred vision وnumbness في الرأس وfatigue وضعف في التركيز والذاكرة.
 - ==Interstitial lung disease==: بداية تدريجية مع environmental exposure.
 - ==Panic attack==: hyperventilation, sweating, numbness.
 - ==Anaphylaxis==: خلال دقائق، مع urticaria, throat swelling, GI upset.
 => البداية تحدد السبب: مفاجئ = PE أو pneumothorax، نوبات = asthma، تدريجي مع سعال منتج = COPD.
-Q C2 10 ~ A 60-year-old man has crushing chest pain. His ECG shows {ST depression}, and his {troponin is raised}. What is the diagnosis?
-+ NSTEMI
-- STEMI // يحتاج إلى ST elevation
-- Unstable angina // الـ troponin فيها طبيعي
-- Pericarditis // ألم pleuritic يتحسن بالانحناء للأمام
-- Stable angina // الـ troponin طبيعي والألم مع الجهد فقط
-= ==Raised troponin بلا ST elevation== = ==NSTEMI==.
-Q C2 10 ~ A woman has chest pain at rest with {nonspecific ECG changes}. Repeated {troponin and CK-MB are normal}. This is most consistent with:
-+ Unstable angina
-- STEMI // فيه ST elevation وmarkers مرتفعة
-- NSTEMI // الـ markers فيه مرتفعة
-- Myocarditis // الـ troponin يرتفع غالبًا
-- Aortic dissection // ألم ممزق مفاجئ ينتقل إلى الظهر
-= ACS مع markers طبيعية = ==unstable angina==.
+Q C2 17 ~ A 45-year-old man has {fever, productive cough and pleuritic pain}. {Inspiratory crackles} are heard over one lung base. What is the usual treatment?
++ Antibiotics
+- Anticoagulants // للـ pulmonary embolism
+- Anticholinergics with beta2-agonists // لـ COPD exacerbation
+- Measures to decrease lung congestion // للـ heart failure
+- Iced saline // للـ haemoptysis
+= fever مع productive cough و==inspiratory crackles== = ==pneumonia==. السبب غالبًا bacterial، لذلك ==antibiotics==.
+Q D2 8 ~ Chest discomfort is usual in acute coronary syndrome. In an atypical presentation, which symptom may appear alone?
++ Shortness of breath
+- Productive cough // في الـ pneumonia والـ COPD
+- Urticaria // في الـ anaphylaxis
+- Wheezing at night // في الـ asthma
+- Hyperventilation with numbness // في الـ panic attack
+= السلايد: قد يأتي الـ ACS بشكل atypical، أي ==shortness of breath وحدها==.
 Q C2 16 ~ A tall 20-year-old man has {sudden pleuritic pain} and dyspnoea {not improved by oxygen}. {Breath sounds are absent on the right}. The most likely diagnosis is:
 + Pneumothorax
 - Lobar pneumonia // فيها fever وcrackles وبداية أبطأ
@@ -159,7 +171,7 @@ Q X2 12 ~ Acute decompensation of heart failure may be precipitated by all of th
 - Renal failure // عامل مذكور
 - Infection // عامل مذكور
 = السبب هو ==medication non-compliance==، أي ترك الدواء وليس الالتزام به.
-N الفرق بين NSTEMI وunstable angina ; Troponin raised in NSTEMI, normal in unstable angina ; 10
+N كم نسبة الناس المصابين بالـ asthma؟ ; 5–8% ; 15
 N نسبة الوفاة في الـ CCF خلال 5 سنوات ; 25–50% ; 11
 N أكثر سبب للـ dyspnoea في الـ ER ; Asthma ; 15
 N علاج الـ pulmonary embolism ; Anticoagulants ; 18
@@ -168,15 +180,20 @@ N علاج الـ pulmonary embolism ; Anticoagulants ; 18
 ~ ==10-25%== of ACE inhibitor users get a cough {37}
 ~ Chronic bronchitis: sputum ==3 months, 2 years== {36}
 ~ GERD can cause cough ==without heartburn== {33}
-~ Chronic cough: ==PNDS, asthma, GERD== in order {26}
+~ ==Oesophageal pH monitor== confirms GERD {34}
 ## الـ cough reflex {29-30}
+%dr see
+الـ cough هو reflex متكرر ينظف الـ airways من secretions وirritants وmicrobes. قد يكون ==voluntary أو involuntary==.
 3 مراحل: ==inhalation== ← ==forced exhalation against a closed glottis== ← ==violent release of air==.
 تبدأ من نوعين من الـ afferent nerves: ==myelinated rapidly adapting receptors== و==non-myelinated C-fibres==.
-## حسب المدة {24, 31}
+## حسب المدة والـ sputum والوقت {24, 31}
+%dr heads
 | المدة | الاسم | أسباب شائعة
 | أقل من 3 weeks | ==Acute== | Infection, foreign body إذا كان مفاجئًا
 | 3–8 weeks | ==Subacute== | Post-infectious cough
 | أكثر من 8 weeks | ==Chronic== | PNDS, asthma, GERD, chronic bronchitis
+- ==Sputum==: dry (non-productive) أو productive.
+- ==Timing==: في الليل فقط (nocturnal)، أو في النهار فقط، أو في الاثنين.
 * سلايد 31 يقول إن الـ chronic cough أكثر من 8 weeks، لكن سلايد 23 ومحاضرة الـ respiratory problems تقولان أكثر من 3 weeks. التعريف المستعمل اليوم هو ==8 weeks== للبالغين. اقرأ الخيارات قبل أن تختار.
 ## أين مصدر السعال؟ {28}
 | المكان | المرض وشكل السعال
@@ -185,22 +202,32 @@ N علاج الـ pulmonary embolism ; Anticoagulants ; 18
 | Trachea | Tracheitis: ==retrosternal pain==
 | Bronchi | COPD: productive ==صباحًا==. Asthma: dry و==أسوأ ليلًا==. Carcinoma: persistent مع haemoptysis
 | Parenchyma | Bronchiectasis or abscess: sputum كثير ==مع تغيير الوضعية==. Pulmonary oedema: ==pink frothy==. Fibrosis: dry ومزعج
-## Chronic cough: كيف نبحث عن السبب؟ {25-26}
-في المريض الـ immunocompetent، ==95%== من الحالات سببها: postnasal drip, asthma, GERD, chronic bronchitis من التدخين، bronchiectasis, ACE inhibitors.
-- الخطوة 1: هل يأخذ ==ACE inhibitor==؟ أوقفه.
-- الخطوة 2: ==Chest X-ray==.
-- إذا كان طبيعيًا: ابحث بالترتيب عن ==PNDS ثم asthma ثم GERD==.
+## أسباب الـ chronic cough {25}
+في المريض الـ immunocompetent، ==95%== من الحالات سببها واحد من هذه:
+- ==Postnasal drip, asthma, GERD==.
+- Chronic bronchitis من التدخين، أو bronchiectasis، أو ==ACE inhibitors==.
+%off 26 | خطوات البحث عن سبب الـ chronic cough
+- هل يأخذ ACE inhibitor؟ أوقفه. ثم chest X-ray.
+- إذا كان الـ X-ray طبيعيًا: ابحث بالترتيب عن PNDS ثم asthma ثم GERD.
 - إذا كان غير طبيعي: sputum cytology, HRCT, bronchoscopy, cardiac studies.
-## أسباب يجب أن تعرفها {33-37}
-- ==GERD==: أكثر من نصف من لديهم cough بسببه ليست لديهم أعراض أخرى. يؤكده ==oesophageal pH monitor==.
-- ==Cough-variant asthma==: السعال هو العرض الأساسي.
-- ==Atopic cough==: eosinophils في الـ sputum لكن الـ airway function ==طبيعية==.
-- ==Chronic bronchitis==: سعال مع sputum لمدة ==3 أشهر في سنتين متتاليتين==.
-- ==ACE inhibitors==: سعال عند ==10–25%==. الحل الوحيد هو ==إيقاف الدواء==.
-## العلاج {38-39}
-حسب السبب. الـ workup: labs, X-ray, spirometry, CT. قد نجرب antibiotics للـ protracted bacterial bronchitis، أو inhaled corticosteroids للـ asthma.
+%end
+## أسباب يجب أن تفهمها {32-37}
+%dr und
+- ==Infection==: أكثر سبب للـ acute والـ subacute cough. بعد الـ viral infection قد يبقى ==postinfectious cough==: جاف، مع tightness وtickle، ويستمر أسابيع.
+- ==GERD==: acid يرجع من الـ stomach إلى الـ oesophagus. أكثر من نصف من لديهم cough بسببه ليست لديهم أعراض أخرى. يؤكده ==oesophageal pH monitor==. العلاج: antacids وlifestyle، ثم surgery إذا لم ينفع ذلك.
+- ==Cough-variant asthma==: السعال هو العرض الأساسي، مع hyper-responsiveness وreversibility.
+- ==Atopic cough==: family history of atopy مع eosinophils في الـ sputum، لكن الـ airway function ==طبيعية==.
+- ==Chronic bronchitis==: سعال مع sputum لمدة ==3 أشهر على الأقل في سنتين متتاليتين==. اسمه أيضًا smoker's cough، لأن الدخان يزيد الـ mucus ويصعّب إخراجه.
+- ==ACE inhibitors==: سعال عند ==10–25%==. الـ ACE يكسر الـ ==bradykinin==، فإذا منعناه تراكم الـ bradykinin وحفّز السعال الجاف. الحل الوحيد هو ==إيقاف الدواء==.
+## كيف نفحص السعال؟ {38}
+%dr und
+- ==Specific cough==: معه أعراض أخرى، وهي تحدد الفحوصات.
+- ==Nonspecific cough==: بلا أعراض أو علامات أخرى.
+- الـ workup: labs, X-ray, spirometry, CT.
+## العلاج {39}
+==حسب السبب==. أدوية السعال نوعان: suppressant (يوقف السعال) وexpectorant (يطرد البلغم). في الـ chronic cough قد نجرب ==antibiotics== للـ protracted bacterial bronchitis، أو ==inhaled corticosteroids== للـ asthma.
 ! سعال جاف عند مريض hypertension: أول سؤال هو ==ramipril أو quinapril أو أي ACE inhibitor==.
-=> أوقف الـ ACE inhibitor، ثم chest X-ray، ثم PNDS ثم asthma ثم GERD.
+=> حدد المدة أولًا، ثم ابحث عن السبب: infection, postnasal drip, asthma, GERD, chronic bronchitis, ACE inhibitor. والعلاج حسب السبب.
 Q C2 37 ~ A 55-year-old woman started {ramipril} two months ago and now has a {dry tickling cough}. Her chest X-ray is normal. What is the best step?
 + Stop ramipril
 - Add a cough suppressant // لا يعالج السبب
@@ -222,13 +249,13 @@ Q C2 31 ~ A man has had a cough for {5 weeks} after a viral infection. By durati
 - Psychogenic // ليس تصنيفًا حسب المدة
 - Nocturnal // تصنيف حسب الوقت وليس المدة
 = بين ==3 و8 weeks== = ==subacute==.
-Q C3 26 ~ A non-smoker who takes no medicines has coughed for {3 months}. Her {chest radiograph is normal}. Which cause should be evaluated first?
-+ Postnasal drip syndrome
-- Gastro-oesophageal reflux // الثالث في الترتيب
-- Asthma // الثاني في الترتيب
-- Bronchial carcinoma // يُبحث عنه إذا كان الـ X-ray غير طبيعي
-- Pulmonary fibrosis // يُبحث عنه إذا كان الـ X-ray غير طبيعي
-= الترتيب في السلايد: ==PNDS ثم asthma ثم GERD==.
+Q C3 35 ~ A woman with a {family history of atopy} has a persistent cough. Her {sputum is rich in eosinophils}, but her {airway function and responsiveness are normal}. What is the diagnosis?
++ Atopic cough
+- Cough-variant asthma // فيه hyper-responsiveness وreversibility
+- Chronic bronchitis // sputum لمدة 3 أشهر في سنتين
+- Reflux cough // من GERD، ولا يزيد الـ eosinophils
+- Drug-induced cough // من ACE inhibitors
+= eosinophils في الـ sputum مع airway function ==طبيعية== = ==atopic cough==. في الـ cough-variant asthma تكون الـ airways شديدة الاستجابة.
 Q C2 28 ~ A man coughs up {large amounts of sputum when he changes position} in bed each morning. The most likely site and disease is:
 + Lung tissue: bronchiectasis
 - Larynx: acute viral laryngitis // سعال خشن مع تغير الصوت
@@ -236,13 +263,13 @@ Q C2 28 ~ A man coughs up {large amounts of sputum when he changes position} in 
 - Pharynx: postnasal drip // مع rhinitis مزمن
 - Pleura: pleurisy // سعال جاف مع ألم
 = ==Productive cough with postural change== = ==bronchiectasis or lung abscess==.
-Q M2 29 ~ Which event comes directly after the inhalation phase of the cough reflex?
-+ Forced exhalation against a closed glottis
-- Opening of the upper oesophageal sphincter // جزء من البلع
-- Sudden opening of the glottis // المرحلة الثالثة
-- Relaxation of the expiratory muscles // العكس، فهي تنقبض
-- Closure of the tricuspid valve // لا علاقة له
-= الترتيب: inhalation ثم ==forced exhalation against a closed glottis== ثم فتح الـ glottis.
+Q C2 32 ~ A student's {cold cleared two weeks ago}, but he still has a {dry cough with chest tightness and a tickle}. What is the most likely cause?
++ Postinfectious cough
+- Bronchiectasis // sputum كثير مع تغيير الوضعية
+- Lung abscess // sputum قيحي كثير
+- Bronchial carcinoma // persistent مع haemoptysis
+- Pulmonary oedema // sputum وردي frothy
+= بعد انتهاء الـ viral infection يبقى سعال ==جاف== لأسابيع = ==postinfectious cough==.
 Q D2 34 ~ Which test can confirm that reflux is the cause of an unexplained cough?
 + Oesophageal pH monitoring
 - Spirometry // للـ asthma والـ COPD
@@ -253,22 +280,25 @@ Q D2 34 ~ Which test can confirm that reflux is the cause of an unexplained coug
 N الـ chronic cough حسب سلايد 31 ; > 8 weeks ; 31
 N نسبة السعال مع الـ ACE inhibitors ; 10–25% ; 37
 N تعريف الـ chronic bronchitis ; Productive cough ≥ 3 months in 2 consecutive years ; 36
-N ترتيب البحث إذا كان الـ chest X-ray طبيعيًا ; PNDS → asthma → GERD ; 26
+N لماذا يسبب الـ ACE inhibitor السعال؟ ; Bradykinin accumulates ; 37
 N السعال الأسوأ ليلًا والجاف ; Asthma ; 28
 # p4 | Haemoptysis وChest pain | 40-60
-~ Haemoptysis is ==alkaline== and frothy {42}
-~ Haematemesis is ==acidic==, like coffee grounds {42}
+~ Goodpasture's syndrome bleeds in the ==lungs and kidneys== {45}
+~ In haemoptysis, ==surgery== is usually the last resort {49}
 ~ Treat chest pain as a ==medical emergency== {53}
 ~ Non-cardiac pain is a ==diagnosis of exclusion== {53}
 ~ ==D-dimer== helps when suspicion of PE is low {59}
-## Haemoptysis أم haematemesis؟ {41-42}
+## ما هو الـ haemoptysis؟ {41}
+خروج ==دم أو sputum فيه دم مع السعال==، من الـ bronchi أو الـ larynx أو الـ trachea أو الـ lungs. مثلًا في TB أو respiratory infections أو أمراض القلب.
+%off 42 | الفرق بين haemoptysis وhaematemesis
 | الصفة | Haemoptysis | Haematemesis
-| قبلها | ==cough==، بلا nausea | ==Nausea and vomiting==
+| قبلها | cough، بلا nausea | Nausea and vomiting
 | المرض | Lung disease | Gastric or hepatic disease
-| الشكل | ==Frothy==, liquid or clotted | ==Coffee ground==
+| الشكل | Frothy, liquid or clotted | Coffee ground
 | اللون | Bright red or pink | Brown to black
-| التفاعل | ==Alkaline== | ==Acidic==
+| التفاعل | Alkaline | Acidic
 | تحت المجهر | Macrophages, neutrophils | Food particles
+%end
 ## أسباب الـ haemoptysis {43-46}
 | المجموعة | الأسباب
 | Bronchial | ==Carcinoma==, bronchiectasis, acute bronchitis, foreign body
@@ -276,14 +306,21 @@ N السعال الأسوأ ليلًا والجاف ; Asthma ; 28
 | Vascular | ==Pulmonary infarction==, PAN, Goodpasture's syndrome
 | CVS | Acute LVF, ==mitral stenosis==, aortic aneurysm
 | Blood | Leukaemia, haemophilia, anticoagulants
+- ==PAN== (polyarteritis nodosa): التهاب في الـ medium-sized arteries.
+- ==Goodpasture's==: مرض autoimmune يصيب capillaries الـ lungs والـ kidneys.
+- ==Haemophilia A==: نقص factor VIII. ==Haemophilia B==: نقص factor IX.
 ## التقييم والعلاج {47-49}
-- اسأل عن: duration, frequency, amount، وهل الدم من cough أم vomiting.
+- اسأل عن: TB, bronchiectasis, mitral stenosis, smoking, silica dust.
+- واسأل عن الدم: duration, frequency, amount، وهل خرج مع cough أم vomiting. وما شكله: blood-streaked, fresh, frothy pink, gelatinous.
 - ==Chest X-ray, CT, bronchial angiography, sputum, bronchoscopy==.
 - لإيقاف النزف: iced saline, ==adrenaline or vasopressin== موضعيًا، selective intubation, laser, ==bronchial artery embolization==.
 - ==Surgery آخر خيار==: lobectomy or pneumonectomy.
 ## Chest pain: الأسباب الخطيرة {52}
+%dr past
 ==Aortic dissection, oesophageal rupture, ACS, pulmonary embolus, tension pneumothorax.==
 ## باقي أسباب الـ chest pain {51, 54-57}
+%dr past
+- ==Unstable angina==: emergency، لكن بلا primary intervention كما في الـ MI.
 - ==CVS==: stable angina, pericarditis, tamponade, arrhythmia, myocarditis, mitral valve prolapse.
 - ==Respiratory==: pneumonia, pleurisy, bronchitis, tracheitis, haemothorax.
 - ==GI==: GERD, hiatus hernia, achalasia, functional dyspepsia.
@@ -294,22 +331,24 @@ N السعال الأسوأ ليلًا والجاف ; Asthma ; 28
 | Pulmonary embolism, شك ==قوي== | CT pulmonary angiogram or V/Q scan
 | Pulmonary embolism, شك ==ضعيف== | ==D-dimer==
 | Acute pancreatitis | ==Serum lipase==
+- الـ ==CT== يفيد عندما يبقى الألم unexplained بعد الفحوصات. الـ routine X-ray غير ضروري.
+- علاج الـ chest pain ==حسب السبب==.
 ! الألم الـ non-cardiac هو ==diagnosis of exclusion==: استبعد الأسباب الخطيرة أولًا.
-=> Alkaline وfrothy من الرئة، وacidic وcoffee ground من المعدة. وكل chest pain خطير حتى تستبعد 5 أسباب.
-Q C2 42 ~ A man brings a cup of {dark brown, acidic} material with {food particles} that came up after {nausea}. This is:
-+ Haematemesis
-- Haemoptysis // alkaline وfrothy ويسبقه cough
-- Epistaxis // نزف من الأنف
-- Pulmonary oedema // sputum وردي frothy
-- Lung abscess // sputum قيحي كثير
-= ==Acidic + food particles + nausea== = ==haematemesis==.
-Q C2 42 ~ After a bout of coughing, a woman produces {bright red, frothy, alkaline} blood. The source is most likely the:
-+ Lungs
-- Stomach // الدم فيه acidic وبني
-- Oesophagus // يأتي مع vomiting
-- Duodenum // يأتي مع vomiting أو melaena
-- Colon // يخرج مع الـ stool
-= ==Frothy, bright red, alkaline== = ==haemoptysis== من الرئة.
+=> الـ haemoptysis دم مع السعال، وعلاجه حسب السبب، والـ surgery آخر خيار. وكل chest pain خطير حتى تستبعد 5 أسباب.
+Q C2 45 ~ A young man has {haemoptysis and blood in his urine}. An {autoimmune disease} is attacking the {capillaries of his lungs and kidneys}. What is it?
++ Goodpasture's syndrome
+- Polyarteritis nodosa // يصيب medium-sized arteries
+- Haemophilia A // نقص factor VIII
+- Mitral stenosis // مرض valve وليس autoimmune capillaritis
+- Actinomycosis // infection في الـ parenchyma
+= autoimmune في ==lungs وkidneys معًا== = ==Goodpasture's syndrome==.
+Q C2 58 ~ A patient has sudden dyspnoea and chest pain, and {pulmonary embolism is suspected}. Which test should be requested?
++ CT pulmonary angiogram
+- Abdominal X-ray // لا يظهر الـ pulmonary arteries
+- Liver enzymes // لا تفيد في الـ PE
+- Spirometry // للـ asthma والـ COPD
+- Sputum culture // للـ infection
+= عند الشك في الـ PE: ==CT pulmonary angiogram أو V/Q scan==. أما إذا كان الشك ضعيفًا فنبدأ بالـ D-dimer.
 Q D2 45,46 ~ Which cardiovascular disease is a recognised cause of haemoptysis?
 + Mitral stenosis
 - Aortic regurgitation // ليس في قائمة المحاضرة
@@ -345,7 +384,7 @@ Q D2 49 ~ In massive haemoptysis, which option is usually kept as the last resor
 - Iced saline // خيار موضعي مبكر
 - Laser photocoagulation // أثناء الـ bronchoscopy
 = ==Surgery== (lobectomy or pneumonectomy) هو ==آخر خيار==.
-N الـ pH في الـ haemoptysis ; Alkaline ; 42
-N الـ pH في الـ haematemesis ; Acidic ; 42
+N نقص factor VIII ; Haemophilia A ; 46
+N مرض autoimmune يصيب الـ lungs والـ kidneys ; Goodpasture's syndrome ; 45
 N الفحص عند شك ضعيف في الـ PE ; D-dimer ; 59
 N الأسباب الخمسة الخطيرة لألم الصدر ; ACS, aortic dissection, PE, oesophageal rupture, tension pneumothorax ; 52

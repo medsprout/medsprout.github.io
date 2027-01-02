@@ -11,6 +11,7 @@ Medicine and psychology revision site for third-year medical students (Al-Ameed 
 - "Review today": a question comes back after 1, 3, 7, 14 and 30 days, a card on the day FSRS gives it; the steps get shorter near the exam date
 - Mock exams: 60 questions in 2 hours or 30 in 1 hour, from everything, Medicine only or Psychology only
 - Study mode (explanation after each answer) and exam mode (clock, results at the end, weakest lectures first)
+- Patient with Chest Problems follows the slides marked by the lecturer: deleted slides are closed and have no questions or cards (`$`, `%off` and `%dr` lines in src/m06.txt)
 - Every slide reference opens its explanation in a sheet; the weakest slides have their own list; each lecture shows what is new, being learned and mastered
 - Mistake log, saved questions, progress copy in a file, light and dark mode, works offline first (sw.js, its file list is written by tools/build.py)
 

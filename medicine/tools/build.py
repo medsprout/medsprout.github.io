@@ -7,6 +7,7 @@ SRC, OUT = ROOT / 'src', ROOT / 'data'
 art = ''.join(f.read_text('utf8') for f in sorted((ROOT / 'js').glob('art*.js')))
 FIGS = set(re.findall(r'^([a-z]\w*):\{t:', art, re.M))
 TOOLS = {'gcs'}
+MARKS = ('off', 'see', 'heads', 'und', 'past')
 ORDER = 'ym'  # psychology first, then medicine
 bad, warn = [], []
 err = lambda w, m: bad.append(f'{w}: {m}')
@@ -45,6 +46,18 @@ def parse(path):
             a = [x.strip() for x in r.split('|')]
             if a[0] != path.stem: err(w, 'id differs from the file name')
             lec = dict(id=a[0], title=a[1], ar=a[2], sec=a[3], intro='', parts=[])
+        elif t == '$':  # what the lecturer marked: a kind and its slides
+            a = [x.strip() for x in r.split(' ; ')]
+            if len(a) != 2 or a[0] not in MARKS: err(w, 'bad mark'); continue
+            slides(a[1]); lec.setdefault('dr', []).append(a)
+        elif t == '%off':  # deleted by the lecturer: closed on the page, never in a question, a card or a fact
+            a = [x.strip() for x in r.split('|')]; text_ok(w, a[1]); back = part['body']; box = dict(off=a[0], t=a[1], b=[])
+            if not slides(a[0]) <= slides(part['sl']): err(w, 'deleted slide outside the part')
+            back.append(box); part['body'] = box['b']
+        elif t == '%end': part['body'] = back
+        elif t == '%dr':
+            if r not in MARKS: err(w, 'bad mark')
+            part['body'].append(dict(dr=r))
         elif t == '>': lec['intro'] = r; text_ok(w, r)
         elif t == '#':
             a = [x.strip() for x in r.split('|')]
@@ -108,6 +121,12 @@ lecs = [parse(p) for p in sorted(SRC.glob('[my][0-9][0-9].txt'), key=lambda p: (
 seen, longest, total, kinds, lv = {}, 0, 0, {}, {}
 plain = lambda x: re.sub(r'==|[{}]', '', x)
 for l in lecs:
+    gone = set().union(*[slides(s) for k, s in l.get('dr', []) if k == 'off'])
+    if gone:
+        for p in l['parts']:
+            for x in [q['s'] for q in p['quiz']] + [c[2] for c in p['cards']] + [m for h in p['body'] if isinstance(h, str) and h.startswith('## ') for m in re.findall(r'\{([\d, -]+)\}$', h)]:
+                if slides(x) & gone: err(l['id'] + ' ' + p['id'], 'uses a deleted slide: ' + x)
+for l in lecs:
     for p in l['parts']:
         here = l['id'] + ' ' + p['id']
         if not p.get('facts'): err(here, 'no fact')
@@ -154,6 +173,12 @@ css = re.sub(r'light-dark\(([^(),]+),([^(),]+)\)', lambda m: f'var(--c{pairs.set
 if 'light-dark' in css: sys.exit('light-dark() with a value the build cannot read')
 val = lambda i: ';'.join(f'--c{n}:{k[i]}' for k, n in pairs.items())
 (ROOT / 'css' / 'app.css').write_text('/* made by tools/build.py from src/app.css: change that file */\n' + f':root{{{val(0)}}}\n@media(prefers-color-scheme:dark){{:root:not([data-theme=light]){{{val(1)}}}}}\n:root[data-theme=dark]{{{val(1)}}}\n' + css, 'utf8')
+# the scripts share one scope: a name declared in two files stops the whole page
+import shutil, subprocess
+if shutil.which('node'):
+    names = re.findall(r'src="(js/[\w.-]+)', (ROOT / 'index.html').read_text('utf8'))
+    both = subprocess.run(['node', '--check', '-'], input='\n;'.join((ROOT / f).read_text('utf8') for f in names), text=True, capture_output=True)
+    if both.returncode: sys.exit('the scripts do not run together:\n' + both.stderr[:400])
 # each css/js address carries a mark of its content, so a phone never keeps an old copy after an update
 page = ROOT / 'index.html'
 if page.exists():

@@ -11,10 +11,16 @@ const SIZES=[[60,120,"امتحان كامل","ساعتان"],[30,60,"نصف ام
 const MIN=Object.fromEntries(SIZES.flatMap(([n,m])=>SCOPE.map(x=>[n+x[0],m])));
 /* a contact for "report a mistake", for example https://t.me/NAME. While it is empty the student picks the chat */
 const REPORT="";
-const KEY="medStudy.v1",QKEY="medStudy.quiz.v1",LKEY="medStudy.log.v1",FKEY="medStudy.saved.v1",CKEY="medStudy.fsrs.v1",HKEY="medStudy.facts.v1";
+const KEY="medStudy.v1",QKEY="medStudy.quiz.v1",LKEY="medStudy.log.v1",FKEY="medStudy.saved.v1",CKEY="medStudy.fsrs.v1",XKEY="medStudy.fix.v1",HKEY="medStudy.facts.v1";
 const load=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return {}}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let S=load(KEY),QS=load(QKEY),LOG=load(LKEY),FL=load(FKEY),CD=load(CKEY);
+/* questions and cards that were replaced by others: what the student did with the old ones is forgotten once, the rest stays */
+const GONE={m06a:{q:["m06/p2/0","m06/p2/1","m06/p3/3","m06/p3/5","m06/p4/0","m06/p4/1"],c:["m06/p2/0","m06/p3/3","m06/p4/0","m06/p4/1"]}};
+function fixOld(){const X=load(XKEY);let n=0;for(const k in GONE){if(X[k])continue;X[k]=1;n++;const {q,c}=GONE[k];q.forEach(i=>{delete LOG[i];delete FL[i]});c.forEach(i=>delete CD[i]);
+  for(const z in QS){const o=QS[z];if(o&&Array.isArray(o.items)&&o.items.some(i=>Array.isArray(i)&&q.includes((i[3]||o.l)+"/"+i[0]+"/"+i[1])))delete QS[z]}}
+ if(n){put(XKEY,X);[[LKEY,LOG],[FKEY,FL],[CKEY,CD],[QKEY,QS]].forEach(([k,v])=>{if(localStorage.getItem(k))put(k,v)})}}
+try{fixOld()}catch(e){}
 /* review days: a day number, so a date in any time zone stays one whole day */
 const dayOf=t=>{const d=new Date(t);return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)},today=()=>dayOf(Date.now());
 const app=document.getElementById("app"),live=document.getElementById("live"),root=document.documentElement;
@@ -107,10 +113,15 @@ const PARTS=["جزء واحد","جزآن","أجزاء","جزءًا","جزء"],QN
 const slides=s=>{const v=String(s).split(/\s*,\s*/);return "Slide"+(v.length>1||/[-–]/.test(v[0])?"s":"")+" "+v.join(", ").replace(/-/g,"–")};
 const head=s=>{const m=s.match(/^(.*?)\s*\{([^}]+)\}\s*$/);return m?inlH(m[1])+`<span class="sl">${slides(m[2])}</span>`:inlH(s)};
 function table(r){const [h,...b]=r,st=h.length>2||b.some(x=>x.some(c=>/[^\s،]{18,}/.test(plain(c))));return `<div class="tbl"><table${st?' class="stack"':""}><thead><tr>${h.map(c=>`<th>${c?inl(c):""}</th>`).join("")}</tr></thead><tbody>${b.map(x=>`<tr>${x.map((c,i)=>c?`<td${st&&i?` data-l="${esc(plain(h[i]))}"`:""}>${inlS(c.replace(/^(\d+)\. /,"$1.\u00A0"),1)}</td>`:'<td class="no">—</td>').join("")}</tr>`).join("")}</tbody></table></div>`}
+/* what the lecturer marked on the slides: name, and what it means for the student */
+const DMK={off:["محذوف","حذفه الدكتور، ولا توجد عنه أسئلة أو بطاقات هنا"],see:["اطلاع","للقراءة فقط"],heads:["رؤوس أقلام","احفظ العناوين الرئيسية"],und:["افهم","المطلوب هو الفهم"],past:["مرّ عليه بسرعة","لأن هذه الأمراض شُرحت من قبل"]};
+const drPan=l=>l.dr?`<h2 class="gh">تعليمات الدكتور على السلايدات</h2><div class="sheet sm"><ul class="drl">${l.dr.map(([k,s])=>`<li><span class="dr ${k}"><b>${DMK[k][0]}</b></span><span>${en(slides(s))}<small>${DMK[k][1]}</small></span></li>`).join("")}</ul></div>`:"";
 function md(lines){let h="",ul=false;const close=()=>{if(ul){h+="</ul>";ul=false}};
  for(const x of lines){
   if(x&&x.fig){close();h+=figure(x.fig);continue}
   if(x&&x.tool){close();h+=TOOL[x.tool].html();continue}
+  if(x&&x.dr){close();h+=`<p class="dr ${x.dr}"><b>${DMK[x.dr][0]}</b><span>${DMK[x.dr][1]}</span></p>`;continue}
+  if(x&&x.off){close();h+=`<details class="offd"><summary><span class="dr off"><b>${DMK.off[0]}</b></span><span>${inlH(x.t)}<span class="sl">${slides(x.off)}</span></span></summary>${md(x.b)}</details>`;continue}
   if(x&&x.cmp){close();h+='<div class="cmp"><div class="row2">'+x.cmp.map(c=>`<div class="cc ${c[2]||"n"}"><h4><bdi>${inlL(c[0])}</bdi></h4>${c[1]?`<span class="tag"><bdi>${inlL(c[1])}</bdi></span>`:""}<p>${inlS(c[3]||"")}</p></div>`).join("")+"</div></div>";continue}
   if(Array.isArray(x)){close();h+=table(x);continue}
   if(x.startsWith("- ")){if(!ul){h+="<ul>";ul=true}h+=`<li>${inlS(x.slice(2))}</li>`;continue}
@@ -211,7 +222,7 @@ function lecView(l){
  app.innerHTML=`${nav("",en(secOf(l.id)[2]+" "+noOf(l.id)))}<main class="wrap two-col"><div class="lh stick">${lens(l.id)}<h1>${en(esc(l.title))}</h1><p class="in">${inl(l.intro||"")}</p><div class="mst">${mixBar(mast(l))}${mastLeg(mast(l))}</div></div>
  <div class="main"><h2 class="gh">الأجزاء</h2><div class="rows">${l.parts.map((p,i)=>`<a class="cell" ${lnk(`${l.id}/${p.id}`)}>${numOf(i+1+"",isDone([l,p])?" ok":"")}<span><h3>${inlH(p.title)}</h3>${partTags(l,p)}</span>${FWD}</a>`).join("")}</div>
  <h2 class="gh">راجع المحاضرة كلها</h2><div class="rows g2">${way(l.id+"/sum",PAGE,"ملخص","أهم النقاط في صفحة واحدة")}${nc?way("cards/"+l.id,DECK,"بطاقات الحفظ",cnt(nc,CN)):""}${way(l.id+"/x/quiz",TICK,"امتحان قصير",`${cnt(sh,QN)}، مختلفة في كل مرة`,at(x)+best(xr,xr.n||sh))}${way(l.id+"/all/quiz",TICK,"كل الأسئلة",cnt(all,QN),at(sv)+best(a,a.n||all))}</div>${x||sv?`<div class="row">${again(x,"x","امتحان قصير جديد")}${again(sv,"all","كل الأسئلة من البداية")}</div>`:""}
- <div class="pan set">${modeSw("ml",0)}</div></div></main>`;
+ <div class="pan set">${modeSw("ml",0)}</div>${drPan(l)}</div></main>`;
 }
 /* the whole lecture on one page, for the last hour before the exam: the facts, the high yield boxes and the takeaway of each part */
 function sumView(l){
@@ -575,7 +586,7 @@ function searchView(){app.innerHTML=`<main class="wrap"><div class="ph"><h1>ال
 /* after opening a result, go to the line that has the words */
 function goSeek(){const w=seek.split(" ");seek=null;const a=[...app.querySelectorAll("article li,article p,article tr,article h2,.box,.cc")].filter(x=>!x.closest(".caps")).map(x=>[x,fold(x.textContent)]),e=(a.find(x=>every1(x[1],w))||a.find(x=>x[1].includes(w[0]))||[])[0];if(!e)return;e.scrollIntoView({block:"center",behavior:"instant"});e.classList.add("hit")}
 /* ---------- a copy of the progress: a file to keep or to open on another device ---------- */
-const KEYS=[KEY,QKEY,LKEY,FKEY,CKEY,HKEY],IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;
+const KEYS=[KEY,QKEY,LKEY,FKEY,CKEY,HKEY,XKEY],IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;
 function backupView(){const n=Object.keys(LOG).length,inst=matchMedia("(display-mode:standalone)").matches||navigator.standalone;
  app.innerHTML=`${nav("","تقدمك")}<main class="wrap"><div class="ph"><h1>احفظ تقدمك</h1><p class="in">${inlS("يبقى تقدمك في هذا المتصفح فقط. إذا مسحت بيانات المتصفح أو غيّرت الهاتف، ضاع. احفظ نسخة كل أسبوع.")}</p></div>
  <div class="bx"><p><b>${ALL.filter(isDone).length}</b><span>من ${cnt(ALL.length,PARTS)}</span></p><p><b>${n}</b><span>سؤال أجبت عنه</span></p><p><b>${CARDS.filter(known).length}</b><span>بطاقة حفظتها</span></p></div>
@@ -584,8 +595,8 @@ function backupView(){const n=Object.keys(LOG).length,inst=matchMedia("(display-
  ${inst?"":`<h2 class="gh">أضف الموقع إلى شاشة الهاتف</h2><div class="sheet sm"><p>${inlS(IOS?"في Safari اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». يفتح الموقع كتطبيق، ويعمل بلا إنترنت، ويبقى تقدمك محفوظًا مدة أطول. التطبيق يبدأ بتقدم فارغ، لذلك احفظ نسخة هنا ثم استرجعها فيه.":"في Chrome افتح القائمة ⋮ ثم اختر «إضافة إلى الشاشة الرئيسية». يفتح الموقع كتطبيق، ويعمل بلا إنترنت.")}</p></div>`}
  <h2 class="gh">ابدأ من الصفر</h2><button class="btn no3" data-wipe>امسح كل التقدم على هذا الجهاز</button></main>`;
  app.querySelector("input[type=file]").addEventListener("change",e=>{const f=e.target.files[0],m=app.querySelector("[data-msg]");if(!f)return;f.text().then(t=>{const d=JSON.parse(t);if(d.app!=="medicine-study"||!d.data||typeof d.data!=="object")throw 0;
-   KEYS.forEach(k=>{const v=d.data[k];if(v&&typeof v==="object"&&!Array.isArray(v))put(k,v)});reloadAll();backupView();app.querySelector("[data-msg]").textContent="تم. رجع تقدمك من الملف."}).catch(()=>{m.textContent="هذا الملف ليس نسخة من هذا الموقع."})})}
-const reloadAll=()=>{S=load(KEY);QS=load(QKEY);LOG=load(LKEY);FL=load(FKEY);CD=load(CKEY);SHOWN=null;FACTS=null;deck=null;Q=null};
+   KEYS.forEach(k=>{const v=d.data[k];if(v&&typeof v==="object"&&!Array.isArray(v))put(k,v)});put(XKEY,d.data[XKEY]&&typeof d.data[XKEY]==="object"?d.data[XKEY]:{});reloadAll();backupView();app.querySelector("[data-msg]").textContent="تم. رجع تقدمك من الملف."}).catch(()=>{m.textContent="هذا الملف ليس نسخة من هذا الموقع."})})}
+const reloadAll=()=>{S=load(KEY);QS=load(QKEY);LOG=load(LKEY);FL=load(FKEY);CD=load(CKEY);try{fixOld()}catch(e){}SHOWN=null;FACTS=null;deck=null;Q=null};
 function exportAll(){const t=JSON.stringify({app:"medicine-study",v:1,at:new Date().toISOString().slice(0,10),data:Object.fromEntries(KEYS.map(k=>[k,load(k)]))}),name=`medicine-progress-${new Date().toISOString().slice(0,10)}.json`,m=app.querySelector("[data-msg]");
  const file=typeof File==="function"?new File([t],name,{type:"application/json"}):null,down=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3);m.textContent="حُفظ الملف في مجلد التنزيلات."};
  if(file&&IOS&&navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({files:[file]}).then(()=>{m.textContent="تم."}).catch(e=>{if(e&&e.name!=="AbortError")down()});else down()}

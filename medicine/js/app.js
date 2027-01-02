@@ -9,7 +9,7 @@ const LENS={int:["soc",1,"190 20 250 250"],m07:["scope",2,"200 92 176 176"],m08:
 /* mock exams: size, minutes, and what they cover */
 const SIZES=[[60,120,"امتحان كامل","ساعتان"],[30,60,"نصف امتحان","ساعة واحدة"]],SCOPE=[["a","الكل"],["m",'<bdi dir="ltr" lang="en">Medicine</bdi>'],["y",'<bdi dir="ltr" lang="en">Psych</bdi>']];
 const MIN=Object.fromEntries(SIZES.flatMap(([n,m])=>SCOPE.map(x=>[n+x[0],m])));
-/* a contact for "report a mistake", for example https://t.me/NAME. While it is empty the button is hidden */
+/* a contact for "report a mistake", for example https://t.me/NAME. While it is empty the student picks the chat */
 const REPORT="";
 const KEY="medStudy.v1",QKEY="medStudy.quiz.v1",LKEY="medStudy.log.v1",FKEY="medStudy.saved.v1",CKEY="medStudy.fsrs.v1",HKEY="medStudy.facts.v1";
 const load=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return {}}};
@@ -24,7 +24,7 @@ const en=s=>`<bdi dir="ltr" lang="en">${s}</bdi>`;
 const svgI=d=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const TICK=svgI('<path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/>'),HAND=svgI('<path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/>'),FWD=svgI('<path d="M15 5l-7 7 7 7"/>'),BCK=svgI('<path d="M9 5l7 7-7 7"/>'),
  FIND=svgI('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'),STAR=svgI('<path d="M7 3.5h10v17l-5-4-5 4z"/>'),HASH=svgI('<path d="M9.5 4l-2 16M16.5 4l-2 16M4.5 9h15.5M4 15h15.5"/>'),LINES=svgI('<path d="M5 7.5h14M5 12h14M5 16.5h14"/>'),SUN=svgI('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'),
- DOC=svgI('<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>'),DOWN=svgI('<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>'),UP=svgI('<path d="M12 20V9M7 13l5-5 5 5M5 4h14"/>'),REDO=svgI('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L20 9.2M20 4.5v4.7h-4.7"/>'),PAGE=svgI('<path d="M6 3.5h12v17H6zM9 8h6M9 12h6M9 16h3.5"/>'),SAFE=svgI('<path d="M12 3.5l7 2.6v5.4c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6.1zM9 12l2.2 2.2L15.2 10"/>'),OKI=svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),NOI=svgI('<path d="M7 7l10 10M17 7L7 17"/>'),FLAG=svgI('<path d="M6 21V4h11l-2 4 2 4H6"/>'),HOME=svgI('<path d="M4 11l8-7 8 7v9h-5.5v-5.5h-5V20H4z"/>'),DECK=svgI('<path d="M4 8h12v12H4zM8 8V4h12v12h-4"/>'),UNDO=svgI('<path d="M9 7L4.5 11.5 9 16M5 11.5h9a5 5 0 0 1 0 10h-2"/>'),NEWF=svgI('<path d="M4 7h3.5c5 0 5 10 9.500 10H20M4 17h3.500c1.700 0 2.800-1.200 3.800-2.700M20 7h-3c-1.700 0-2.800 1.200-3.800 2.700M17.500 4.500L20 7l-2.500 2.500M17.500 14.500L20 17l-2.500 2.500"/>'),CAL=svgI('<path d="M4 6h16v14H4zM4 10h16M8 3.5V7M16 3.5V7"/>');
+ DOC=svgI('<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>'),DOWN=svgI('<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>'),UP=svgI('<path d="M12 20V9M7 13l5-5 5 5M5 4h14"/>'),REDO=svgI('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L20 9.2M20 4.5v4.7h-4.7"/>'),SEND=svgI('<path d="M20.5 4L3.5 10.8l5.7 2.3M20.5 4l-3 15.5-8.3-6.4M20.5 4L9.2 13.1v6l3-3.7"/>'),PAGE=svgI('<path d="M6 3.5h12v17H6zM9 8h6M9 12h6M9 16h3.5"/>'),SAFE=svgI('<path d="M12 3.5l7 2.6v5.4c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6.1zM9 12l2.2 2.2L15.2 10"/>'),OKI=svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),NOI=svgI('<path d="M7 7l10 10M17 7L7 17"/>'),HOME=svgI('<path d="M4 11l8-7 8 7v9h-5.5v-5.5h-5V20H4z"/>'),DECK=svgI('<path d="M4 8h12v12H4zM8 8V4h12v12h-4"/>'),UNDO=svgI('<path d="M9 7L4.5 11.5 9 16M5 11.5h9a5 5 0 0 1 0 10h-2"/>'),NEWF=svgI('<path d="M4 7h3.5c5 0 5 10 9.500 10H20M4 17h3.500c1.700 0 2.800-1.200 3.800-2.700M20 7h-3c-1.700 0-2.800 1.200-3.800 2.700M17.500 4.500L20 7l-2.500 2.500M17.500 14.500L20 17l-2.500 2.500"/>'),CAL=svgI('<path d="M4 6h16v14H4zM4 10h16M8 3.5V7M16 3.5V7"/>');
 
 /* ---------- motion: one spring, retargetable mid-flight, keeps its speed ---------- */
 const calmQ=matchMedia("(prefers-reduced-motion:reduce)");const calm=()=>calmQ.matches||document.hidden;
@@ -300,10 +300,13 @@ const clue=q=>{const s=q.q.toLowerCase(),r=(q.k||[]).map(k=>[s.indexOf(k.toLower
 const cite=(id,s,cls="")=>`<button class="cite ${cls}" data-cite="${id}" data-s="${esc(s)}" aria-haspopup="dialog">${PAGE}<span>الشرح: <bdi dir="ltr" lang="en">${esc(lec(id.split("/")[0]).title)}, ${slides(s).toLowerCase()}</bdi></span></button>`;
 const wrongs=(q,ord,pick)=>`<ul class="why">${ord.map((k,j)=>[k,j]).filter(([k])=>k!==q.a&&q.w&&q.w[k]).map(([k,j])=>`<li${k===pick?' class="y"':""}><span class="l">${L5[j]}</span><div><b><bdi lang="en">${esc(q.o[k])}</bdi></b><p>${inlS(q.w[k])}</p></div></li>`).join("")}</ul>`;
 const srcOf=(it,l)=>{const q=ques(it,l),[L]=home2(it,l);return cite(L.id+"/"+it[0],q.s)};
-function why(q,it,pick,cls){const ok=pick===q.a,[L]=home2(it,Q.l);
+/* Telegram with the question written in it: to the contact in REPORT if there is one, otherwise the student picks the chat */
+const tele=(L,p,q,it)=>{const t=[q.q,it[2].map((k,j)=>`${L5[j]}) ${q.o[k]}`).join("\n"),`الجواب في الموقع: ${q.o[q.a]}`,`${L.title}, ${slides(q.s)}`].join("\n\n"),u=location.origin+location.pathname+toHash(L.id+"/"+p.id),e=encodeURIComponent;
+ return `<a class="rpt" target="_blank" rel="noopener" href="${esc(REPORT?REPORT+(REPORT.includes("?")?"&":"?")+"text="+e(t+"\n\n"+u):`https://t.me/share/url?url=${e(u)}&text=${e(t)}`)}">${SEND}<span>${REPORT?"أبلغ عن خطأ على Telegram":"أرسل السؤال على Telegram"}</span></a>`};
+function why(q,it,pick,cls){const ok=pick===q.a,[L,p]=home2(it,Q.l);
  return `<div class="exp ${ok?"ok":"bad"}${cls}"><strong>${ok?"إجابة صحيحة، أحسنت":`خطأ. الصحيح: <bdi class="en" dir="auto" lang="en">${esc(q.o[q.a])}</bdi>`}</strong><div>${inlS(q.e)}</div>
  <h2>لماذا الخيارات الأخرى خاطئة</h2>${wrongs(q,it[2],pick)}
- <div class="tags"><span class="tg">${KIND[kind(q)]}</span>${LEVEL[q.v]?`<span class="tg">${LEVEL[q.v]}</span>`:""}</div>${srcOf(it,Q.l)}${REPORT?`<a class="rpt" target="_blank" rel="noopener" href="${esc(REPORT+(REPORT.includes("?")?"":"?text=")+encodeURIComponent(`${L.title} (${secOf(L.id)[2]} ${noOf(L.id)}), ${slides(q.s)}: ${q.q}`))}">${FLAG}أبلغ عن خطأ في هذا السؤال</a>`:""}</div>`}
+ <div class="tags"><span class="tg">${KIND[kind(q)]}</span>${LEVEL[q.v]?`<span class="tg">${LEVEL[q.v]}</span>`:""}</div>${srcOf(it,Q.l)}${tele(L,p,q,it)}</div>`}
 const starB=it=>{const on=!!FL[key(it,Q.l)];return `<button class="star" data-f aria-pressed="${on}">${STAR}<span>${on?"محفوظ":"احفظ"}</span></button>`};
 const clock=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s/60)%60,z=x=>String(x).padStart(2,"0");return h?`${h}:${z(m)}:${z(s%60)}`:`${z(m)}:${z(s%60)}`};
 /* a screen with room for two columns: a tablet on its side, a computer */
@@ -413,20 +416,23 @@ function weakView(){const a=weakS(),n=k=>a.filter(o=>o[k]).length,q=weak().lengt
  <div class="rows wkl">${L.slice(0,60).map(weakRow).join("")}</div>`:`<p class="empty">لا سلايدات ضعيفة بعد. كل سؤال تخطئ فيه وكل بطاقة تنساها يظهران هنا مع السلايد الذي يشرحهما.</p>`}</main>`}
 
 /* ---------- the explanation of a slide, in a sheet over the card or the question ---------- */
-const pk=document.getElementById("peek");let pkF=[],pkS=null,pkOut=false;
+const pk=document.getElementById("peek");let fwd=false,pkF=[],pkS=null,pkOut=false;
 function peek(id,s){const [a,b]=id.split("/"),l=lec(a),p=l&&l.parts.find(x=>x.id===b);if(!p)return;const h=sect(p,s);
- pk.innerHTML=`<div class="dim"></div><section class="pks"><header><i class="grip" aria-hidden="true"></i><div><h2 id="pkt">${inlH(p.title)}</h2><small>${en(`${esc(l.title)}, ${slides(s).toLowerCase()}`)}</small></div><button class="ib" data-x aria-label="إغلاق الشرح">${NOI}</button></header><div class="pkb" tabindex="-1"><article>${md(p.body.slice(0,h.i))}<div class="here">${md(p.body.slice(h.i,h.to))}</div>${md(p.body.slice(h.to))}</article></div><footer><a class="btn sec2" ${lnk(id)}>افتح الجزء كاملًا</a></footer></section>`;
+ pk.innerHTML=`<div class="dim"></div><section class="pks"><header><i class="grip" aria-hidden="true"></i><div><h2 id="pkt">${inlH(p.title)}</h2><small>${en(`${esc(l.title)}, ${slides(s).toLowerCase()}`)}</small></div><button class="ib" data-x aria-label="إغلاق الشرح">${NOI}</button></header><div class="pkb" tabindex="-1"><article>${md(p.body.slice(0,h.i))}<div class="here">${md(p.body.slice(h.i,h.to))}</div>${md(p.body.slice(h.to))}</article></div><footer><a class="btn sec2" ${lnk(id)}>افتح كل الجزء</a></footer></section>`;
  pkOut=false;pk.showModal();pk.querySelectorAll("[data-fig]").forEach(f=>pkF.push(mountFig(f,f.dataset.fig)));pk.querySelectorAll("[data-tool]").forEach(t=>TOOL[t.dataset.tool].mount(t));
- const box=pk.querySelector(".pks"),dim=pk.querySelector(".dim"),body=pk.querySelector(".pkb"),hd=pk.querySelector("header"),H=box.offsetHeight;body.scrollTop=Math.max(0,pk.querySelector(".here").offsetTop-6);body.focus({preventScroll:true});
+ const box=pk.querySelector(".pks"),dim=pk.querySelector(".dim"),body=pk.querySelector(".pkb"),hd=pk.querySelector("header"),H=box.offsetHeight;body.scrollTop=Math.max(0,pk.querySelector(".here").offsetTop-6);
+ /* focus while the sheet is still in its place: Safari scrolls the dialog towards a focused part that is off the screen, and the sheet jumped up */
+ body.focus({preventScroll:true});pk.scrollTop=0;
  pkS=spring([H],([y])=>{box.style.transform=`translateY(${n1(y)}px)`;dim.style.opacity=n1(100*clamp(1-y/H))/100;if(pkOut&&y>=H-1&&pk.open)pk.close()},{r:.42,e:[.4],end(){if(pkOut)pk.close()}});pkS.set([H]);pkS.to([0]);
  /* pull the head of the sheet down to close it: far enough, or with a flick */
  let D=null;hd.addEventListener("pointerdown",e=>{if(e.button||e.target.closest("button"))return;D={y:e.clientY,y0:pkS.x[0],h:[[e.clientY,e.timeStamp]],id:e.pointerId};try{hd.setPointerCapture(e.pointerId)}catch(_){}});
  hd.addEventListener("pointermove",e=>{if(!D||e.pointerId!==D.id)return;const y=D.y0+e.clientY-D.y;D.h.push([e.clientY,e.timeStamp]);while(D.h.length>2&&e.timeStamp-D.h[0][1]>100)D.h.shift();pkS.set([y<0?rubber(y,H):y])});
  const up=e=>{if(!D||e.pointerId!==D.id)return;const a=D.h[0],b=D.h[D.h.length-1],v=b[1]>a[1]&&e.timeStamp-b[1]<80?(b[0]-a[0])/(b[1]-a[1])*1000:0;D=null;if(e.type==="pointerup"&&v>-120&&(v>500||pkS.x[0]>H*.3))unpeek(v);else pkS.to([0],[v])};hd.addEventListener("pointerup",up);hd.addEventListener("pointercancel",up)}
 const unpeek=v=>{if(!pk.open||pkOut)return;pkOut=true;pkS.to([pk.querySelector(".pks").offsetHeight*1.15],v?[v]:undefined)};
+pk.addEventListener("scroll",()=>{if(pk.scrollTop)pk.scrollTop=0});
 pk.addEventListener("cancel",e=>{e.preventDefault();unpeek()});
 pk.addEventListener("close",()=>{pkS&&pkS.stop();pkF.forEach(f=>f.stop());pkF=[];pkS=null;pk.innerHTML=""});
-pk.addEventListener("click",e=>{const t=e.target.closest("[data-x],[data-b],.dim");if(!t)return;if(!t.dataset.b)return unpeek();if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const to=t.dataset.b;pk.close();go(to,false,null)});
+pk.addEventListener("click",e=>{const t=e.target.closest("[data-x],[data-b],.dim");if(!t)return;if(!t.dataset.b)return unpeek();if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const to=t.dataset.b;pk.close();fwd=true;try{go(to,false,null)}finally{fwd=false}});
 
 /* ---------- saved questions ---------- */
 function savedView(){
@@ -594,7 +600,9 @@ function lift(){const y=scrollY,u=document.createElement("div"),c=document.creat
  u.style.width=document.documentElement.clientWidth+"px";while(app.firstChild)c.appendChild(app.firstChild);u.appendChild(c);const n=c.querySelector(".nav");if(n){n.style.position="relative";n.style.top=y+"px"}document.body.appendChild(u);return u}
 function settle(){if(!M)return;const m=M;M=null;m.sp&&m.sp.stop();clearTimeout(m.tm);m.u.remove();app.removeAttribute("style");app.querySelectorAll("[data-mv]").forEach(e=>{e.style.opacity=e.style.transform="";e.removeAttribute("data-mv")});root.classList.remove("mv")}
 const tabs2=(a,b)=>a!==b&&[a,b].every(x=>DOCK.some(d=>d[0]===x)||x==="cards/list");
-const gone=p=>n1(100*clamp(1-p*3))/100,come=p=>n1(100*clamp((p-.32)/.45))/100;
+const gone=p=>n1(100*clamp(1-p*3))/100,
+ /* Safari keeps the last faint frame of a layer whose opacity reaches 0, and the old page stayed behind the new one like a shadow. So it leaves the page for good */
+ out=(u,p)=>{const d=gone(p)?"":"none";if(u.style.display!==d)u.style.display=d},come=p=>n1(100*clamp((p-.32)/.45))/100;
 function move(from,to,src,draw){
  /* the places of the bottom bar change at once, as in any app. Elsewhere the old page is gone before the new one shows, so two texts never lie over each other */
  if(tabs2(from,to)){settle();draw();return}
@@ -608,17 +616,17 @@ function move(from,to,src,draw){
  if(down&&s0&&seen(s0)){
   /* open: the new page grows from the row, over the old one */
   app.style.zIndex=2;u.style.zIndex=1;const [x,y]=mid(s0),uc=u.firstChild;app.style.transformOrigin=`${n1(x)}px ${n1(y+scrollY)}px`;
-  m.sp=spring([0],([p])=>{app.style.opacity=come(p);app.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;uc.style.opacity=gone(p)},{r:.42,e:[.0015],end});
+  m.sp=spring([0],([p])=>{app.style.opacity=come(p);app.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;uc.style.opacity=gone(p);out(u,p)},{r:.42,e:[.0015],end});
   m.sp.set([back?clamp(back.p):0]);m.sp.to([1],back?[back.v]:null);
  }else if(upw&&(()=>{let t=app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *):not(.next)`)||app.querySelector(`[data-b="${esc2(from)}"]:not(.toc *)`);if(!t)return false;let r=box(t);if(r.b<70||r.t>H-20){t.scrollIntoView({block:"center"});r=box(t)}m.r=r;return seen(r)})()){
   /* close: the old page shrinks into its row */
   u.style.zIndex=2;app.style.zIndex=1;const [x,y]=mid(m.r);u.style.transformOrigin=`${n1(x)}px ${n1(y)}px`;
-  u.style.background="none";m.sp=spring([1],([p])=>{u.style.opacity=gone(1-p);u.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;app.style.opacity=come(1-p)},{r:.38,e:[.0015],end});
+  u.style.background="none";m.sp=spring([1],([p])=>{u.style.opacity=gone(1-p);u.style.transform=`scale(${n1(1000*lerp(.94,1,p))/1000})`;app.style.opacity=come(1-p);out(u,1-p)},{r:.38,e:[.0015],end});
   m.sp.set([back?clamp(back.p):1]);m.sp.to([0],back?[back.v]:null);
  }else{
   /* beside each other: next goes left, previous comes from the right */
   const dir=to.endsWith("<")||backing||order2(to)<order2(from)?1:-1,x0=swX,v0=swV,go0=x0?-dir*W*.7:-30*dir,in0=x0?dir*W*.45:44*dir;swX=swV=0;const F=[...app.children].filter(e=>!e.matches(".nav,.qbar"));F.forEach(e=>e.setAttribute("data-mv",""));u.style.zIndex=2;app.style.zIndex=1;const un=[...u.firstChild.children].filter(e=>!e.matches(".nav,.qbar"));u.style.background="none";u.querySelectorAll(".nav,.qbar").forEach(e=>e.style.visibility="hidden");
-  m.sp=spring([0],([p])=>{const q=clamp(p);F.forEach(e=>{e.style.opacity=come(q);e.style.transform=`translateX(${n1(in0*(1-p))}px)`});un.forEach(e=>{e.style.opacity=gone(q);e.style.transform=`translateX(${n1(x0+go0*p)}px)`})},{r:x0?.46:.42,e:[.002],end});
+  m.sp=spring([0],([p])=>{const q=clamp(p);F.forEach(e=>{e.style.opacity=come(q);e.style.transform=`translateX(${n1(in0*(1-p))}px)`});un.forEach(e=>{e.style.opacity=gone(q);e.style.transform=`translateX(${n1(x0+go0*p)}px)`});out(u,q)},{r:x0?.46:.42,e:[.002],end});
   m.sp.set([0]);m.sp.to([1],x0?[clamp(Math.abs(v0)/(W*.7),0,7)]:null)}
 }
 const order2=r=>{const [a,b,c]=r.split("/"),i=a==="cards"?95:a==="exam"?96:a==="saved"?97:a==="search"?98:a==="weak"?96.5:a==="facts"||a==="backup"?99:LECS.findIndex(x=>x.id===a);return i*1000+(b?(b==="all"?500:b==="x"?490:b==="sum"?480:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
@@ -700,11 +708,12 @@ function go(r,fresh,src){
 const twin=(a,b)=>[a,b].every(x=>x==="cards"||x==="cards/list");
 /* "رجوع" goes back to the page the reader came from: the same words, tab and place. Inside one lecture it goes up a level */
 let backing=false,at0=0;
-function goBack(up,src){const p=(history.state||{}).prev;if(pend||p==null||p===route||p.split("/")[0]===route.split("/")[0])return go(up,false,src);backing=true;try{jump(p,route,src)}finally{backing=false}}
+function goBack(up,src){const p=(history.state||{}).prev;/* opened from a question about this part: back to that question */const ask=p!=null&&/\/quiz$/.test(p)&&(p.startsWith(route+"/")||p.split("/")[1]==="x");if(pend||p==null||p===route||!ask&&p.split("/")[0]===route.split("/")[0])return go(up,false,src);backing=true;try{jump(p,route,src)}finally{backing=false}}
+/* a part opened from the sheet is always a step forward, also when the question was opened from that part */
 function jump(r,old,src){
- pos[old]=scrollY;note2({y:scrollY});const y=backing||isIn(r,old)?pos[r]||0:0;
+ const ret=backing||!fwd&&isIn(r,old);pos[old]=scrollY;note2({y:scrollY});const y=ret?pos[r]||0:0;
  const hs=history.state;
- if(old!==r&&(backing||isIn(r,old))&&hs&&hs.prev===r&&history.length<50){pend={t:setTimeout(()=>{try{history.replaceState(null,"",toHash(route)||location.pathname+location.search)}catch(e){}popped()},500)};history.back();at0--}
+ if(old!==r&&ret&&hs&&hs.prev===r&&history.length<50){pend={t:setTimeout(()=>{try{history.replaceState(null,"",toHash(route)||location.pathname+location.search)}catch(e){}popped()},500)};history.back();at0--}
  else if(old!==r)try{history.pushState({prev:old,n:++at0},"",toHash(r)||location.pathname+location.search)}catch(e){try{location.hash=toHash(r)}catch(_){}}
  route=r;if(old!==r&&deck&&!deck.q.length)deck=null;old===r||twin(old,r)?(settle(),paint(y)):move(old,r,src,()=>paint(y))}
 const arrive=e=>{const r=parse(location.hash);if(pend&&r===route)return popped();if(r===route){if(r==="search"&&tail().toString()!==look().slice(1)){readLook();paint(0)}return}
